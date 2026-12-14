@@ -496,12 +496,6 @@ If you find our repository and survey useful for your research, please consider 
   - Paper: [APM-Bench: Benchmarking Cross-session Persistent Memory for Egocentric Streaming Video Assistants](https://arxiv.org/abs/2609.37559) [![GitHub Repo stars](https://img.shields.io/github/stars/Jianguo-Huang11/APM-Bench)](https://github.com/Jianguo-Huang11/APM-Bench)
   - Paper: [VideoLoop: Looped Working Memory Against Semantic Thrashing in Long-Form Video Agents](https://arxiv.org/abs/2609.38119)
 
-- **[2026.09.02]**
-  - Paper: [ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding](https://arxiv.org/abs/2609.02780) [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/ShallowStream)](https://github.com/CURRENTF/ShallowStream)
-
-- **[2026.02.08]**
-  - Paper: [ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference](https://arxiv.org/abs/2602.08005) [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/DeltaKV)](https://github.com/CURRENTF/DeltaKV) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://currentf.github.io/papers/deltakv-residual-kv-cache-compression.html)
-
 </details>
 
 ## 📜 Papers
