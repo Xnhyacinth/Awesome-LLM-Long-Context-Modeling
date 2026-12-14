@@ -249,3 +249,5 @@
 29. [**Measuring and Charging for Retained Context in Long-Context LLM Services.**](https://arxiv.org/abs/2611.24071) _Yi Lu, Qianshi Lin, Yumeng Yang, Hongxia Wang._ Arxiv 2026.
 
 30. [**Contexture: Runtime Context Eviction for High-Throughput Agent Serving.**](https://arxiv.org/abs/2611.26980) _Colin Hong, Bryan Shan, Wei Siong Pang, Chengzhi Lu, Xu Guo, Nitin Shivaraman, Tao Luo, Esha Choukse, Kisson Lin, Dmitrii Ustiugov._ Arxiv 2026.
+
+31. [**Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving.**](https://arxiv.org/abs/2610.06597) _Jiaqi Zhao, Haodong Chen, Jitai Hao, Wei Zhao, Jinghao Pang, Qiang Huang, Jun Yu._ Arxiv 2026.

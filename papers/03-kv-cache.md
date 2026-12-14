@@ -489,6 +489,9 @@
 
 74. [**Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them.**](https://arxiv.org/abs/2611.30027) _Jian Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/thomaszhang2661/kv4-hopper)](https://github.com/thomaszhang2661/kv4-hopper)
 
+75. [**ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference.**](https://arxiv.org/abs/2602.08005) _Jitai Hao, Qiang Huang, Yaowei Wang, Min Zhang, Jun Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/DeltaKV)](https://github.com/CURRENTF/DeltaKV)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://currentf.github.io/papers/deltakv-residual-kv-cache-compression.html)
+
 #### 3.3 Offloading / Hierarchical Cache
 
 1. [**InstInfer: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference.**](https://arxiv.org/abs/2409.04992) _Xiurui Pan, Endian Li, Qiao Li, Shengwen Liang, Yizhou Shan, Ke Zhou, Yingwei Luo, Xiaolin Wang, Jie Zhang._ Arxiv 2024.

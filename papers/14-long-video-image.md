@@ -269,6 +269,7 @@
 30. [**ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning.**](https://arxiv.org/abs/2607.19547) _Santiram Tiwari, Nishant Sinha, Kunal Kislay._ Arxiv 2026.
 
 31. [**OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction.**](https://arxiv.org/abs/2610.01762) _Xiangyu Zeng, Yuandong Yang, Zhiqiu Zhang, Yuhan Zhu, Xinhao Li, Qingyi Si, Dingyu Yao, Changlian Ma, Haoran Chen, Xinyu Chen, Yansong Shi, Junhao Zhou, Yifei Li, Jun Zhang, Chuanyu Qin, Chenxu Yang, Xinlei Yu, Kun Ouyang, Yuchen Shao, Qianshan Wei, Changhai Zhou, Jun Gao, Jiaqi Wang, Limin Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/MCG-NJU/OneStreamer)](https://github.com/MCG-NJU/OneStreamer)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/OneStreamer/)
 
 32. [**ReMem: Streaming Video Understanding With Long Context Retention.**](https://arxiv.org/abs/2610.05940) _Li Yiheng, He Xu, Wang Shaobo, Shao Ling, Lu Shijian._ Arxiv 2026.
 
@@ -279,6 +280,7 @@
 35. [**Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding.**](https://arxiv.org/abs/2609.04131) _Hongyu Qu, Guangming Yao, Ling Xing, Xiaobin Hu, Rongxing Ding, Guibin Zhang, Fan Zhang, Yi Yuan, Xiangbo Shu, Shuicheng Yan._ Arxiv 2026.
 
 36. [**MOSS-VL Technical Report.**](https://arxiv.org/abs/2608.15045) _Pengyu Wang, Chenkun Tan, Shaojun Zhou, Qirui Zhou, Yanxin Chen, Xingyang He, Huazheng Zeng, Jijun Cheng, Chenghao Wang, Xiaomeng Qian, Pengfei Wang, Zhan Huang, Shanqing Gao, Wei Huang, Longjun Cao, Wu Ran, Jie Liu, Changtai Zhu, Hongkai Wang, Yixian Tian, Chenghao Liu, Zhen Ye, Xinghao Wang, Botian Jiang, Guoguo Feng, Zhaoye Fei, Ruixiao Li, Mingshu Chen, Yang Gao, Qinyuan Cheng, Shimin Li, Xipeng Qiu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/OpenMOSS/MOSS-VL)](https://github.com/OpenMOSS/MOSS-VL)
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://openmoss.github.io/MOSS-VL/)
 
 37. [**ReactVAU: A Slow-Fast Decoupled Framework for Streaming Video Anomaly Understanding.**](https://arxiv.org/abs/2609.07941) _Chia-Hui Chen, Shih-Ying Yeh, Fu-En Yang, Min-Hung Chen, Shang-Hong Lai._ Arxiv 2026.
 
@@ -290,9 +292,7 @@
 
 41. [**Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models.**](https://arxiv.org/abs/2611.33687) _Junseok Kim, Kyungmin Min, Kyomin Jung._ Arxiv 2026.
 
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://openmoss.github.io/MOSS-VL/)
-
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/OneStreamer/)
+42. [**ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding.**](https://arxiv.org/abs/2609.02780) _Jitai Hao, Ke Yang, Di Yan, Fan Liu, Qiang Huang, Jun Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/ShallowStream)](https://github.com/CURRENTF/ShallowStream)
 
 #### 14.3 Frame / Token Selection & Visual Compression
 
