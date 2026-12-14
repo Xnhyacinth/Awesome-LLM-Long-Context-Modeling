@@ -282,6 +282,8 @@
 
 41. [**When Does Optical Context Compression Pay Off? A Decode-Aware Cost Analysis of Reasoning VLMs.**](https://arxiv.org/abs/2611.30130) _Ziqing Ge._ Arxiv 2026.
 
+42. [**LensVLM: Selective Context Expansion for Compressed Visual Representation of Text.**](https://arxiv.org/abs/2605.07019) _Roy Xie, Dan Friedman, Donghan Yu, Bowen Pan, Christopher Fifty, Jang-Hyun Kim, Xianzhi Du, Zhe Gan, Vivek Rathod, Bhuwan Dhingra._ NeurIPS 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/apple-aiml-research/ml-lensvlm)](https://github.com/apple-aiml-research/ml-lensvlm)
+
 ##### 11.1.4 RAG / KV-Aware Compression
 
 1. [**Compressing Long Context for Enhancing RAG with AMR-based Concept Distillation.**](https://arxiv.org/abs/2405.03085) _Kaize Shi, Xueyao Sun, Qing Li, Guandong Xu._ Arxiv 2024.
