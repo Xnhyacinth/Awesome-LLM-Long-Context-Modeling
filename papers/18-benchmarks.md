@@ -618,3 +618,7 @@
 9. [**BOS Summary: The First Token Matters.**](https://arxiv.org/abs/2611.23508) _Hui Zhu, Saleh Zare Zade, Rafi Ibn Sultan, Deng Pan, Arun Ross, Dongxiao Zhu._ Arxiv 2026.
 
 10. [**When Exact Token Importance Is Not Enough: Limits of Top-K Selection in LLM Attention.**](https://arxiv.org/abs/2611.32324) _Irmaan Mirzanejad._ Arxiv 2026.
+
+11. [**Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load.**](https://arxiv.org/abs/2610.36095) _Hennadii Kutomanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kutomanovhennadii/instruction-capacity)](https://github.com/kutomanovhennadii/instruction-capacity)
+
+12. [**Degradation of Language Models under Controlled Load: Synchronization, Rule Execution and Misfires on the Background.**](https://arxiv.org/abs/2611.27404) _Hennadii Kutomanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kutomanovhennadii/instruction-capacity)](https://github.com/kutomanovhennadii/instruction-capacity)
