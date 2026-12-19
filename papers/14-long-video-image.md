@@ -204,6 +204,28 @@
 
 92. [**LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding.**](https://arxiv.org/abs/2611.28635) _Chengzhong Wang, Lang Lin, Xinyang Liu, YueQin Yin, Mingyuan Zhou, Shengwei An._ Arxiv 2026.
 
+93. [**VideoDispatch: Global Planning and Local Searching for Long Video Understanding.**](https://arxiv.org/abs/2611.35368) _Chenwei Xu, Rahul Ghosh, Han Liu._ Arxiv 2026.
+
+94. [**PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos.**](https://arxiv.org/abs/2611.37686) _Lorenzo Venturoli, Nikola Popovic, Alessio Tonioni, Yongqin Xian, Luc Van Gool, Federico Tombari, Danda Pani Paudel._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](http://prep.insait.ai)
+
+95. [**Native Scalable Memory Models with Transformers.**](https://arxiv.org/abs/2611.37432) _Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu, Xinggang Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/hustvl/MeT)](https://github.com/hustvl/MeT) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://hustvl.github.io/MeT)
+
+96. [**ReViM: Rethinking the Memory Lifecycle through Associative Memory and Experience Learning for Agentic Long Video Understanding.**](https://arxiv.org/abs/2611.38744) _Junbo Wang, Yuhao Qin, Yuke Li, Yining Zhu._ Arxiv 2026.
+
+97. [**BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning.**](https://arxiv.org/abs/2611.39242) _Jiangwen Dong, Hao Lan, Wanyu Lin._ Arxiv 2026.
+
+98. [**Programmatic Multimodal Memory: Learning to Read Long Videos with Code.**](https://arxiv.org/abs/2611.41408) _Xuanming Shang, Yuhang Han, Yan Shu, Dingning Liu, Li Ding, Tao Qiang, Zhiqi Shao, Zequn Yang, Yanfeng Wang._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://shadow-weave.github.io/PMM/) [![GitHub Repo stars](https://img.shields.io/github/stars/Shadow-Weave/PMM)](https://github.com/Shadow-Weave/PMM)
+
+99. [**VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding.**](https://arxiv.org/abs/2612.01732) _Yuelin Zhang, Li Zhao, ShuaiHang Sun, Yihao Sun, Xingyu Qian, Yuanxing Xu, Ruijin Jin, Han Zhu, Wenbing Huang._ Arxiv 2026.
+
+100. [**EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization.**](https://arxiv.org/abs/2612.07317) _Yisen Feng, Haoyu Zhang, Meng Liu, Qiaohui Chu, Weili Guan, Liqiang Nie._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Yisen-Feng/EpiSelect)](https://github.com/Yisen-Feng/EpiSelect)
+
+101. [**Reflective Dual-level Memory-augmented Agent for Long Video Comprehension.**](https://arxiv.org/abs/2612.10379) _Chulun Zhou, Chunkang Zhang, Xingjie Zhuang, Jialong Tang, Baosong Yang, Wai Lam._ Arxiv 2026.
+
+102. [**CausalViT: A Native Causal Vision Encoder at Million-Token Scale.**](https://arxiv.org/abs/2612.11463) _Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen, Jiapeng Chen, Xiaohui Chen, Yulong Chen, Yuzhe Chen, Anran Ding, Haonan Fan, Yiyang Fan, Hongyi Fu, Xujie Han, Yufei Han, Wentao Hong, Kaiyu Jiang, Shixin Jiang, Bingyi Li, Chunyang Li, Xiaowei Li, Yingxin Li, Zihan Lin, Changyi Liu, Mingqiao Liu, Xikai Liu, Xinwei Long, Yancheng Long, Zeyi Lu, Na Nie, Yijie Nie, et al.._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://causalvit.github.io/)
+
+103. [**VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces.**](https://arxiv.org/abs/2612.12509) _Zetong Zhao, Pengyu Wang, Benfeng Xu, Shaohan Wang, Zheren Fu, Licheng Zhang._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/zhaozetong/videofs)](https://github.com/zhaozetong/videofs)
+
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/VideoJev/)
 
 #### 14.2 Streaming / Online Video
@@ -293,6 +315,44 @@
 41. [**Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models.**](https://arxiv.org/abs/2611.33687) _Junseok Kim, Kyungmin Min, Kyomin Jung._ Arxiv 2026.
 
 42. [**ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding.**](https://arxiv.org/abs/2609.02780) _Jitai Hao, Ke Yang, Di Yan, Fan Liu, Qiang Huang, Jun Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/ShallowStream)](https://github.com/CURRENTF/ShallowStream)
+
+43. [**Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs.**](https://arxiv.org/abs/2611.35456) _Ahmadreza Jeddi, Enming Zhang, Jasper Gerigk, Shivam Chandhok, Mozhgan Nasr Azadani, Hakki Can Karaimer, Yize Liu, Leonid Sigal, Igor Gilitschenski, Konstantinos G. Derpanis, Marco Pavone, Babak Taati._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/armenjeddi/memryoshka)](https://github.com/armenjeddi/memryoshka)
+
+44. [**StreamWeave: Curating Multi-Timescale Visual Evidence for Streaming Video Understanding.**](https://arxiv.org/abs/2611.35833) _Hewen Pan, Chao Yuan, Jiyang Qi, Daoxin Zhang, Cheng Chen._ Arxiv 2026.
+
+45. [**Remembering with Foresight: Pseudo-Query Guided Memory for Streaming Video Understanding.**](https://arxiv.org/abs/2611.36475) _Shuning Wang, Zhiheng Wu, Naiming Liu, YiNuo LU, Bowen Liu, Xiao Tan, Kunbin Chen, Wei He, Yumeng Zhang._ Arxiv 2026.
+
+46. [**StreamDLM: Streaming Video Understanding with Diffusion Large Language Model.**](https://arxiv.org/abs/2611.38688) _Zifeng Wang, Jiangtao Wu, Junkun Chen, Jiacong Fang, Jingyi Liu, Haojie Zheng, Kaiqi Liu, Peixuan Zhang, Si Li, Boxin Shi, Shuchen Weng._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://streamdlm.github.io/)
+
+47. [**SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding.**](https://arxiv.org/abs/2611.39323) _Yaoyu Zhu, Yudi Xie, Zhengru Fang, Jun Zhang._ Arxiv 2026.
+
+48. [**EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams.**](https://arxiv.org/abs/2611.40515) _Kaize Tan, Ran Zhang, Yichao Feng, Matthew Heng Yujie, Dong Fang._ NeurIPS 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/BryanTan0619/EpiStream)](https://github.com/BryanTan0619/EpiStream)
+
+49. [**LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant.**](https://arxiv.org/abs/2611.40933) _Yuandong Yang, Xiangyu Zeng, Yuhan Zhu, Zhiqiu Zhang, Guowei Tang, Haoran Chen, Qingyi Si, Jiaqi Wang, Limin Wang._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/LiveCue)
+
+50. [**Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos.**](https://arxiv.org/abs/2612.02863) _Shehreen Azad, Mo Zhou, Shan Lu, Wei Wang, Noranart Vesdapunt, Sowndarya Sundar, Jim Thomas, Kah Kuen Fu._ Arxiv 2026.
+
+51. [**Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning.**](https://arxiv.org/abs/2612.04928) _Xiaokun Sun, Shida Wang, Zhou Tao, Xiang Chen, Yalong Guan, Haoke Xiao, Xiangyu Wu, Linli Xu._ Arxiv 2026.
+
+52. [**REMAIN: Remembering Past the Context in Streaming Egocentric Video.**](https://arxiv.org/abs/2612.05562) _An-Kai Chen, Yi-Chun Chang, Cheng-Han Chiang, Chi-Wei Lee, Wingwa Fu, Po-Chih Kuo, Shang-Hong Lai._ Arxiv 2026.
+
+53. [**ReMind: Selective Memory Access for Streaming Video Understanding.**](https://arxiv.org/abs/2612.07124) _Yi Lu, Yutong Feng, Tong Bu, Zhebo Wang, Zhaofei Yu, Ge Li._ Arxiv 2026.
+
+54. [**MIRAGE: Unlocking Proactive Video Understanding from Image Streams.**](https://arxiv.org/abs/2612.11602) _Moritz Böhle, Hedi Ben Younes, Hala Chafik, Amélie Royer._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://kyutai.org/mirage)
+
+55. [**Long-Term Textual-Visual Memory for Streaming Video Understanding.**](https://arxiv.org/abs/2612.12581) _Haijun Xiong, Junjie Zhou, Hao Wang, Minghui Liao, Ya-Qi Yu, Wenyu Liu, Bin Feng._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/Haijun-Xiong/TriMem)](https://github.com/Haijun-Xiong/TriMem)
+
+56. [**EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices.**](https://arxiv.org/abs/2612.17232) _Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ahmedheakl/EfficientStream)](https://github.com/ahmedheakl/EfficientStream) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://ahmedheakl.github.io/EfficientStream/)
+
+57. [**StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning.**](https://arxiv.org/abs/2612.18304) _Xin Tang, Lei Ji, Xiao Liu, Yeyun Gong, Yuntao Wang, Yuanchun Shi._ AAAI 2027.
+
+58. [**VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding.**](https://arxiv.org/abs/2612.22519) _Yikun Liu, Haicheng Wang, Fan Zhang, Zequn Yang, Yuan Liu, Zhongyin Zhao, Le Tian, Xiao Zhou, Jiangchao Yao, Yanfeng Wang, Weidi Xie._ Arxiv 2026.
+
+59. [**UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction.**](https://arxiv.org/abs/2612.24193) _Weisong Liu, Zheng Chang, Yin Xie, Feilong Tang, Zhangquan Chen, Xiang An, Xiangru Chen, Zheyu Yang, Ziyong Feng, Jiankang Deng, Zhaoxiang Zhang._ Arxiv 2026.
+
+60. [**TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding.**](https://arxiv.org/abs/2612.24502) _Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kcz358/TileStream)](https://github.com/kcz358/TileStream) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://kcz358.github.io/TileStream/)
+
+61. [**Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation.**](https://arxiv.org/abs/2612.26075) _Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/PolyU-VCLab/StreamDuo)](https://github.com/PolyU-VCLab/StreamDuo) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://polyu-vclab.github.io/StreamDuo-page/)
 
 #### 14.3 Frame / Token Selection & Visual Compression
 
@@ -444,7 +504,7 @@
 
 74. [**PCA: Persistence-Aware Compression and Aggregation for Fast Video Large Language Models.**](https://arxiv.org/abs/2607.22726) _Zihan Song, Shuo Ye, Bo Zhao, Ruixin Zhang, Jiayu Zhang, Shouhong Ding, Zitong Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Heisenberg10110/PCA)](https://github.com/Heisenberg10110/PCA)
 
-75. [**Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors.**](https://arxiv.org/abs/2607.15689) _Yilin Wang, Xiangxi Zheng, Dongxing Mao, Linjie Li, Zhengyuan Yang, Ping Yu, Rui Yan, Yuan Yao, Alex Jinpeng Wang._ Arxiv 2026.
+75. [**Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors.**](https://arxiv.org/abs/2607.15689) _Yilin Wang, Xiangxi Zheng, Dongxing Mao, Linjie Li, Zhengyuan Yang, Ping Yu, Rui Yan, Yuan Yao, Alex Jinpeng Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/fengxin-zhxx/DAFS)](https://github.com/fengxin-zhxx/DAFS)
 
 76. [**QCA: Query- and Content-Aware Keyframe Selection for Long Video Understanding.**](https://arxiv.org/abs/2607.00983) _Jun Peng, Baiyang Song, Jie Li, Hui Li, Yiyi Zhou, Rongrong Ji, Yonghong Tian._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/hktk07/QCA)](https://github.com/hktk07/QCA)
 
@@ -468,6 +528,10 @@
 
 86. [**TESS: Query-Guided Temporal Event-Structured Frame Selection for Long-Video Understanding.**](https://arxiv.org/abs/2611.32410) _Qi Lu, Shiyan Tong, Shujie Li, Sen Li, Likun shi, Maofei Que, Xiaolong Jiang, Yao Hu._ Arxiv 2026.
 
+87. [**Think Before Watching: Planning to Select Frames for Video Understanding.**](https://arxiv.org/abs/2611.39331) _Heng Yu, Yue Zhao, Mohammad Abbasi, Juze Zhang, Ehsan Adeli._ WACV 2027.
+
+88. [**SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos.**](https://arxiv.org/abs/2612.26210) _Yiming Zhang, Yixiang Hu, Peijun Dong, Shaofeng Zhang, Yuan Liu, Hongjie Zhang, Xue Yang, Zhihang Zhong._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Visionary-Laboratory/SceneCompiler)](https://github.com/Visionary-Laboratory/SceneCompiler) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://visionary-laboratory.github.io/SceneCompiler/)
+
 #### 14.4 Long Document & Image OCR
 
 Long-document understanding, multi-page OCR, and visually-rich-document papers (poster generation, image-text alignment, multi-image OCR) are collected here. Document-grounded benchmarks remain in §18.
@@ -486,6 +550,10 @@ Long-document understanding, multi-page OCR, and visually-rich-document papers (
 
 7. [**Xiaomi-OCR-0 Technical Report.**](https://arxiv.org/abs/2609.36136) _Xin Chen, Anan Du, Feng Feng, Pei Fu, Jian Luan, Longwei Xu, Shaojie Zhang, Hang Li, Heng Qu, Cheng Tan._ Arxiv 2026.
 
+8. [**AdaNav: Query-Adaptive Multi-Granularity Navigation for Long Document Understanding.**](https://arxiv.org/abs/2611.41129) _Yiming Xu, Eric López, Artemis Llabrés, Maximiliano Hormazábal, Ernest Valveny, Dimosthenis Karatzas._ ICDAR 2026.
+
+9. [**Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding.**](https://arxiv.org/abs/2612.21852) _Jiajun Pan, Qi Zhu, Xiaoling Gu, Jinpeng Chen, Haobo Wang, Binhui Yao, Huan Li._ KDD 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/SuDIS-ZJU/ATOM)](https://github.com/SuDIS-ZJU/ATOM)
+
 #### 14.5 Vision-Language-Action & Embodied Long Horizon
 
 1. [**SlowFast-VGen: Slow-Fast Learning for Action-Driven Long Video Generation.**](https://arxiv.org/abs/2410.23277) _Yining Hong, Beide Liu, Maxine Wu, Yuanhao Zhai, Kai-Wei Chang, Lingjie Li, Kevin Lin, Chung-Ching Lin, Jianfeng Wang, Zhengyuan Yang, Yingnian Wu, Lijuan Wang._ Arxiv 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/slowfast-vgen/slowfast-vgen)](https://github.com/slowfast-vgen/slowfast-vgen)
@@ -500,6 +568,12 @@ Long-document understanding, multi-page OCR, and visually-rich-document papers (
 5. [**Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning.**](https://arxiv.org/abs/2601.09708) _Chi-Pin Huang, Yunze Man, Zhiding Yu, Min-Hung Chen, Jan Kautz, Yu-Chiang Frank Wang, Fu-En Yang._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jasper0314-huang.github.io/fast-thinkact/)
 
 6. [**BFA++: Hierarchical Best-Feature-Aware Token Prune for Multi-View Vision Language Action Model.**](https://arxiv.org/abs/2602.20566) _Haosheng Li, Weixin Mao, Zihan Lan, Hongwei Xiong, Hongan Wang, Chenyang Si, Ziwei Liu, Xiaoming Deng, Hua Chen._ Arxiv 2026.
+
+7. [**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training.**](https://arxiv.org/abs/2611.35793) _Mingzhe Ye, Xiao Xia, Congsheng Xu, Zhongxi Chen, Jianbo Zhou, Wenchao Yue, Xinjun Sheng, Zhijie Deng._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mem-ttt.github.io/)
+
+8. [**ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies.**](https://arxiv.org/abs/2611.38435) _Jike Zhong, Yuxiang Lai, Ke Wang, Ming Li, Qianzhong Chen, Xi Xiao, Ethan Y. Don, Arpita Chowdhury, Shao-Yuan Lo, Konstantinos Psounis, Zheda Mai._ Arxiv 2026.
+
+9. [**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning.**](https://arxiv.org/abs/2612.03534) _Ji Woong Kim, Ke Wang, Ajay Sridhar, Aneesh Muppidi, Marcel Torne, Chelsea Finn._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jwbkim.github.io/longcontextvla/)
 
 #### 14.6 Long Video Generation
 
@@ -562,3 +636,13 @@ Long-document understanding, multi-page OCR, and visually-rich-document papers (
 29. [**Cheap Memory Costs Future Compute: Co-Designing Persistent KV and GPU Execution for Efficient Streaming Video Diffusion.**](https://arxiv.org/abs/2611.31892) _Jian Yang, Zhizhuo Kou, Qiyuan Zhu, Han Chen, Sirui Han, Yike Guo._ Arxiv 2026.
 
 30. [**Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation.**](https://arxiv.org/abs/2611.34907) _Shaoteng Liu, Shuai Yang, Wei Huang, Luozhou Wang, Song Han, Yukang Chen._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://nvlabs.github.io/LongLive/Agentic-LongLive/)
+
+31. [**StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation.**](https://arxiv.org/abs/2611.40451) _Junwei Zhou, Yuyao Zhang, Yu-Wing Tai._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://colezwhy.github.io/statestream-page/)
+
+32. [**EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation.**](https://arxiv.org/abs/2612.00098) _Yifei Jia, Pengjun Fang, Yazhou Xing, Jingyi Fa, Junhong Ruan, Runtao Liu, Yingqing He, Yaguang Wu, Xiangjun Huang, Qifeng Chen._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://yfbacc.github.io/EvoMA/)
+
+33. [**Agent-Controlled Visual Memory for Video Generation.**](https://arxiv.org/abs/2612.09161) _Sungheon Jeong, Ryozo Masukawa, Sanggeon Yun, Mohsen Imani._ Arxiv 2026.
+
+34. [**Spatially-Grounded Long Video Generation with Self Geometry Forcing.**](https://arxiv.org/abs/2612.21014) _Chenguo Lin, Panwang Pan, Bowen Xue, Ruijie Lu, Yuchen Lin, Chenxin Li, Brandon Y. Feng, Yadong Mu._ NeurIPS 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://chenguolin.github.io/projects/jag)
+
+35. [**EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation.**](https://arxiv.org/abs/2612.08518) _Zongli Ye, Youyu Chen, Mingyuan Zhang, Dave Zhenyu Chen, Xiangyu Yue._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Goya-ye/Everworld_main)](https://github.com/Goya-ye/Everworld_main)

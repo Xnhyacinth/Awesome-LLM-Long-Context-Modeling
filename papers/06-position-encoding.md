@@ -84,6 +84,12 @@
 
 37. [**ConvPE: Convolutional Position Embedding Improves Transformers.**](https://arxiv.org/abs/2611.07749) _Zehao Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/wzhagi/convpe)](https://github.com/wzhagi/convpe)
 
+38. [**Native Position Reindexing for Sparse Attention.**](https://arxiv.org/abs/2611.37952) _Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Tencent-Hunyuan/RiRoPE)](https://github.com/Tencent-Hunyuan/RiRoPE)
+
+39. [**One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning.**](https://arxiv.org/abs/2612.20186) _Hanzhen Zhao, Zhisheng Tao, Zhaochen Yu, Liqun Cao, Ah-Hwee Tan, Anji Liu, Shuicheng Yan, Pan Zhou._ Arxiv 2026.
+
+40. [**IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition.**](https://arxiv.org/abs/2612.24572) _Zhongping Ji._ Arxiv 2026.
+
 #### 6.2 YaRN / NTK / Position Interpolation
 
 1. [**Extending Context Window of Large Language Models via Positional Interpolation.**](https://arxiv.org/abs/2306.15595) _Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian._ Arxiv 2023.
@@ -193,3 +199,9 @@
 43. [**Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs.**](https://arxiv.org/abs/2611.15029) _Gaurav Sarkar, Syed Affan Daimi._ Arxiv 2026.
 
 44. [**Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve.**](https://arxiv.org/abs/2611.28638) _Qingsen Ma, Dianyun Wang, Jiahong Liu, Irwin King._ Arxiv 2026.
+
+45. [**Large Learning Rates Impair Length Generalization.**](https://arxiv.org/abs/2611.35584) _Anil Kamber, Rahul Parhi._ Arxiv 2026.
+
+46. [**Explaining Length Extrapolation Across Attention Architectures.**](https://arxiv.org/abs/2611.40623) _Xinying Hu, Xiang Hu, Xinyu Wei, Kewei Tu._ Arxiv 2026.
+
+47. [**Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids.**](https://arxiv.org/abs/2612.18111) _Vansh Bhatia, Mehdi Rezagholizadeh, Aref Jafari, Vikram Appia, Zhenyu Gu, Emad Barsoum._ Arxiv 2026.

@@ -202,6 +202,36 @@
 
 95. [**Semantic Context Handoff with On-Demand Evidence for Long-Horizon Agents.**](https://arxiv.org/abs/2611.24357) _Guolong Zheng, Chen Hou, Xu Yang, Jianshan Zhang, Tao Huang._ Arxiv 2026.
 
+96. [**MMPact: Autonomous Multimodal Context Compaction for LLM Agents.**](https://arxiv.org/abs/2611.36644) _Feng Luo, Yang Zhang, Yujian Liu, Shiyu Chang, Mayank Darbari, Liangjie Hong, Liang Wu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact)](https://github.com/UCSB-NLP-Chang/MMPact)
+
+97. [**Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen.**](https://arxiv.org/abs/2611.36988) _Tao Yu, Xinyu Zhang, Kwangyang Chia, Zhiwen Huang, Xiaoneng Xiang, Yangkai Ding, Ruifeng Shi, Zheng Wang, Bingzheng Gan, Lan Hu, Tuo Xu, Hongbo Wang, Qi Ye, Xuefeng Jin, Zhangchun Zhao._ Arxiv 2026.
+
+98. [**You Don't Need Long Context, You Need the Record.**](https://arxiv.org/abs/2611.39334) _Adarsh Srivastava._ Arxiv 2026.
+
+99. [**Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness.**](https://arxiv.org/abs/2611.40368) _Hejian Sang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/HJSang/git-harness)](https://github.com/HJSang/git-harness)
+
+100. [**SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation.**](https://arxiv.org/abs/2611.41420) _Xiangyuan Xue, Yifan Zhou, Shengji Tang, Zidong Wang, Zeyu Lu, Zhenfei Yin, Wanli Ouyang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xxyQwQ/SuffiCE)](https://github.com/xxyQwQ/SuffiCE)
+
+101. [**Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents.**](https://arxiv.org/abs/2612.01681) _Ziheng Wang, Chengyi Yang, Renxu Bao, Zhishang Xiang, Chengsong Huang, Wenhao Li, Junnan Zhu, Delai Qiu, Yining Wang, Shengping Liu, Jinsong Su._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/XMUDeepLIT/Self-Context)](https://github.com/XMUDeepLIT/Self-Context) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://self-context.github.io)
+
+102. [**RACE: Rule-evolving Agentic Context Engineering.**](https://arxiv.org/abs/2612.03366) _Zihao Chen, Xiangyue Zhao, Peilin Zhao._ Arxiv 2026.
+
+103. [**ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents.**](https://arxiv.org/abs/2612.03336) _Conghao Xiong, Chaofan Tao, Jierun Chen, Yuxin Jiang, Ruoyu Wang, Sidi Yang, Xiao-Hui Li, Lifeng Shang, Hao Chen, Joseph J. Y. Sung, Haoli Bai, Irwin King._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/LegoX/ProgramGen)](https://github.com/LegoX/ProgramGen) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://programgen-public-docs.pages.dev)
+
+104. [**I Told You Not To: Coding Agents Break Owner Rules They Can Still See.**](https://arxiv.org/abs/2612.09551) _Tengku Aideed Amsyar bin Tengku Harizam, Nabilah Aliah binti Adzhan._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Model-blue)](https://huggingface.co/aideedamsyar/chaperone-qwen3-4b)
+
+105. [**Recoverable Context Compression for Long-Horizon LLM Agents.**](https://arxiv.org/abs/2612.12493) _Sungyeon Kim, Kevin Cheang, Murali Krishna Ramanathan, Anoop Deoras._ AAAI 2027.
+
+106. [**ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents.**](https://arxiv.org/abs/2612.18158) _Jinyu Li, Chenhao Hu, Hao Fang, Bin Chen, Shu-Tao Xia._ Arxiv 2026.
+
+107. [**Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness.**](https://arxiv.org/abs/2612.19499) _Ruoling Qi, Yirui Liu, Xuaner Wu, Zimo Zhang, Yuxin Jin, Jiawei Shao, Yin Chen._ Arxiv 2026.
+
+108. [**Let Me Check: Reviewing and Revising LLM Constraints After Context Compaction.**](https://arxiv.org/abs/2612.21553) _Kai Zheng._ Arxiv 2026.
+
+109. [**Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents.**](https://arxiv.org/abs/2612.22220) _Yan Wang, Guo Chen, Yijun Lu, Yichen Xiong, Ziyue Wang, Yifu Xu, Linfeng Zhang, Siheng Chen._ Arxiv 2026.
+
+110. [**Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries.**](https://arxiv.org/abs/2612.23859) _Chenghao Sun, Yingcheng Shi, Yongbin Li, Xinmin Liu, Yihong Dong, Jibao Xie, Xander Xu, Hu Wei, Shiwen Ni, Min Yang, Yu Ding._ Arxiv 2026.
+
 #### 15.2 Video-Centric Agents
 
 1. [**DreamFactory: Pioneering Multi-Scene Long Video Generation with a Multi-Agent Framework.**](https://arxiv.org/abs/2408.11788) _Zhifei Xie, Daniel Tang, Dingwei Tan, Jacques Klein, Tegawend F. Bissyand, Saad Ezzini._ Arxiv 2024.
@@ -251,3 +281,7 @@
 23. [**EgoCITE: Context-Augmented Indexing and Time-Aware Retrieval for Long-Horizon Egocentric Memory.**](https://arxiv.org/abs/2608.12627) _Le Zhang, Ke Sun._ Arxiv 2026.
 
 24. [**PMMC: Prospective Multimodal Memory Compilation for Long-Term LVLM Agents.**](https://arxiv.org/abs/2608.00962) _Jingyu Sun, Yan Lin, Yuyang Xue, Yifan Wang, Zhengtao Yao, Rui Qian, Zefeng Xu, Jiachen Li, Xianyang Liu, Jiancheng Pan, Jingyuan Sun, Syed Murtuza Baker, Hongpeng Zhou._ Arxiv 2026.
+
+25. [**VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding.**](https://arxiv.org/abs/2611.35465) _Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://wywywang.github.io/VideoNPC-demo)
+
+26. [**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding.**](https://arxiv.org/abs/2612.07981) _Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu, Aleksei Timofeev, Zhe Gan, Yu-Xiong Wang, Liang-Yan Gui._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/AlfredLyu/PIVOT)](https://github.com/AlfredLyu/PIVOT)

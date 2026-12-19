@@ -126,6 +126,10 @@
 
 55. [**DMC-5: Dual-Model Collaboration with Cache-aware Context Compression for Long-horizon Agents.**](https://arxiv.org/abs/2611.30412) _Haochen Li, Xiaobing Tu, Yinggui Wang, Jinkui Ren, Xiantao Zhang._ Arxiv 2026.
 
+56. [**DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference.**](https://arxiv.org/abs/2612.08622) _Xiaolong Meng, Junping Du, Zhe Xue, Yingxia Shao, Zeli Guan, Tong Zhao, Di Wang, Ming Weng._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xiaoloongmeng/DAPC)](https://github.com/xiaoloongmeng/DAPC)
+
+57. [**DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression.**](https://arxiv.org/abs/2612.28907) _Yixiang Tang, Qi Hao, Pengyang Wang._ Arxiv 2026.
+
 ##### 11.1.2 Soft Prompt / Gist / Latent Compression
 
 1. [**Adapting Language Models to Compress Contexts.**](https://arxiv.org/abs/2305.14788) _Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen._ Arxiv 2023. [![GitHub Repo stars](https://img.shields.io/github/stars/princeton-nlp/AutoCompressors)](https://github.com/princeton-nlp/AutoCompressors)
@@ -284,6 +288,10 @@
 
 42. [**LensVLM: Selective Context Expansion for Compressed Visual Representation of Text.**](https://arxiv.org/abs/2605.07019) _Roy Xie, Dan Friedman, Donghan Yu, Bowen Pan, Christopher Fifty, Jang-Hyun Kim, Xianzhi Du, Zhe Gan, Vivek Rathod, Bhuwan Dhingra._ NeurIPS 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/apple-aiml-research/ml-lensvlm)](https://github.com/apple-aiml-research/ml-lensvlm)
 
+43. [**Beyond Heuristics: Learning to Compress Visual Tokens for Video Large Language Models.**](https://arxiv.org/abs/2611.36139) _Xiao Zhang, Wang Zeng, Sheng Jin, Yunzhe Liu, Wentao Liu, Chen Qian, Shichao Kan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xiaozhang79/COMPACT)](https://github.com/xiaozhang79/COMPACT)
+
+44. [**Omni-modal Compression can be Surprisingly Simple.**](https://arxiv.org/abs/2611.39519) _Zhiyuan Liang, Pengcheng Wang, Jianyu Zhang, Jiashu Yang, Wangbo Zhao, Yang You._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/jerryliang24/Simple-Omni-Compression)](https://github.com/jerryliang24/Simple-Omni-Compression) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jerryliang24.github.io/SOC/)
+
 ##### 11.1.4 RAG / KV-Aware Compression
 
 1. [**Compressing Long Context for Enhancing RAG with AMR-based Concept Distillation.**](https://arxiv.org/abs/2405.03085) _Kaize Shi, Xueyao Sun, Qing Li, Guandong Xu._ Arxiv 2024.
@@ -323,3 +331,9 @@
 18. [**VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling.**](https://arxiv.org/abs/2608.08630) _Yuqi Zhang, Cheng Chen, Yuyu Guo, Wenjie Yang, Lingchen Meng, Peng Di, Hang Yu, Zuxuan Wu, Yu-Gang Jiang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ShareLab-SII/VLZip)](https://github.com/ShareLab-SII/VLZip)
 
 19. [**Cache-Aware Prompt Compression:A Two-Tier Cost Model for LLM API Caching.**](https://arxiv.org/abs/2607.15516) _Yan Song._ Arxiv 2026.
+
+20. [**How Does Soft Context Compression Adapt to New Knowledge? Test-Time Refinement on Top of Supervised Training.**](https://arxiv.org/abs/2612.00825) _Yu-Chi Lin, Pin-Zu Li, Keng-Chi Liu, Yun-Nung Chen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Yuchi017/soft-compression-new-knowledge)](https://github.com/Yuchi017/soft-compression-new-knowledge)
+
+21. [**LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training.**](https://arxiv.org/abs/2612.03679) _Seungyoon Lee, Seongtae Hong, Sungbin Han, Jungseob Lee, Chanjun Park, Heuiseok Lim._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/dltmddbs100/LEAN)](https://github.com/dltmddbs100/LEAN)
+
+22. [**ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA.**](https://arxiv.org/abs/2612.14415) _Xingjian Zhang._ Findings of EACL 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/XingjianZhang-dev/ProofKV)](https://github.com/XingjianZhang-dev/ProofKV)

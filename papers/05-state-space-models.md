@@ -119,3 +119,25 @@
 58. [**PHBA: Prefix-State Hybrid Block Attention.**](https://arxiv.org/abs/2610.08527) _Ruijie Li, Jiaxi Hu, Shiyu Wang, Yuxuan Liang._ Arxiv 2026.
 
 59. [**Improving the Expressive Power of Hybrid Sequence Models via Multi-Hop Retrieval.**](https://arxiv.org/abs/2610.25250) _Yam Eitan, Gilad Yehudai, Haggai Maron._ Arxiv 2026.
+
+60. [**How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?.**](https://arxiv.org/abs/2612.01267) _Ke Cheng, Xin Xu, Yixiao Chen, Yuan Wang, Yue Liu, Jun Zhang, Jie Jiang, Zhouchen Lin._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ckpassenger/hybrid-gdn-fla)](https://github.com/ckpassenger/hybrid-gdn-fla)
+
+61. [**Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid.**](https://arxiv.org/abs/2612.04818) _Chaoquan Lin, Peixiang Tan, Yihua Yu, Meiqing Zhang._ Arxiv 2026.
+
+62. [**Depth Hybrid Attention.**](https://arxiv.org/abs/2612.09634) _Ziyao Xu, Yanxi Xie, Yanzipeng Gao, Tao Gu, Chen Yang, Zongchao Chen, Ran Le, Yang Song, Tao Zhang, Houfeng Wang._ Arxiv 2026.
+
+63. [**Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs.**](https://arxiv.org/abs/2612.20573) _Qi Lu, Shiyan Tong, Shujie Li, Sen Li, Likun Shi, Xiaolong Jiang._ Arxiv 2026.
+
+64. [**Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models.**](https://arxiv.org/abs/2612.21548) _Yingming Mao, Siyuan Feng._ Arxiv 2026.
+
+65. [**Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse.**](https://arxiv.org/abs/2612.21828) _Xiao Liu, Jiaxiang Liu, Junbin Gao, Yujie Wu, Changshuo Wang, Prayag Tiwari, Liming Zhang, Mingkun Xu._ AAAI 2027.
+
+66. [**Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models.**](https://arxiv.org/abs/2612.23920) _Yihao Liang, Niraj K. Jha._ Arxiv 2026.
+
+67. [**Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory.**](https://arxiv.org/abs/2612.24831) _Yingming Mao, Siyuan Feng._ Arxiv 2026.
+
+68. [**Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs.**](https://arxiv.org/abs/2612.27979) _Byeongho Yu, Juncheol Shin, Eunhyeok Park._ Arxiv 2026.
+
+69. [**How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory.**](https://arxiv.org/abs/2612.28608) _Kirill Dubovikov, Martin Takáč, Salem Lahlou._ Arxiv 2026.
+
+70. [**Kwen: From Post-Trained Qwen to Fixed-State Recurrence.**](https://arxiv.org/abs/2612.28848) _Jiajun Huang, Chengyuan Li, Feiyu Yin, TungYu Yeung._ Arxiv 2026.

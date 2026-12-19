@@ -152,6 +152,12 @@
 70. [**Think Less, Locally: Local Preference Learning for Reasoning Compression.**](https://arxiv.org/abs/2611.04814) _Muyao Yuan, Liyan Xu, Weizhan Zhang, Muyan Jiao, Jiangnan Li, Jinchao Zhang, Jie Zhou._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/MuyaoYuan/LoCo)](https://github.com/MuyaoYuan/LoCo)
 
 71. [**Turnout: Adaptive Attention Switching for Efficient Reasoning.**](https://arxiv.org/abs/2611.27500) _Anna Kuzina, Mart van Baalen, Paul N. Whatmough, Babak Ehteshami Bejnordi._ Arxiv 2026.
+
+72. [**StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL.**](https://arxiv.org/abs/2612.04220) _Qihong Lin, Xinyu Xie, Huabing Yan._ Arxiv 2026.
+
+73. [**Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs.**](https://arxiv.org/abs/2612.10965) _Weiyang Huang, Xuefeng Bai, Kehai Chen, Yibin Chen, Min Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient)](https://github.com/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient)
+
+74. [**Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models.**](https://arxiv.org/abs/2612.11290) _Yee Zhing Liew, Anwar P. P. Abdul Majeed, Andrew Huey Ping Tan._ AAAI 2027.
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thinking-inertia.github.io)
 
 #### 13.2 Policy / Reward Optimization for Long Reasoning
@@ -285,6 +291,10 @@
 19. [**Chained Recursive Language Models for Multi-Iteration Reasoning.**](https://arxiv.org/abs/2608.05124) _Purbesh Mitra, Sennur Ulukus._ Arxiv 2026.
 
 20. [**AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning.**](https://arxiv.org/abs/2608.01980) _Jingqi Tian, Haoji Zhang, Lin Chen, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, Yansong Tang._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://trilarflagz.github.io/AdaThinkV/)
+
+21. [**Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles.**](https://arxiv.org/abs/2612.15943) _Amirhossein Abaskohi, Yuhang He, Neel Joshi, Peter West, Giuseppe Carenini, Vibhav Vineet._ Arxiv 2026.
+
+22. [**Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents.**](https://arxiv.org/abs/2612.24034) _Ines Riahi, Abduljalil Radman, Jorma Laaksonen._ Arxiv 2026.
 
 #### 13.5 Long-CoT Training, Distillation & Analysis
 

@@ -30,6 +30,16 @@
 
 11. [**NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks.**](https://arxiv.org/abs/2611.26157) _Doyeob Kim._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/nari-labs/nari-llama.cpp)](https://github.com/nari-labs/nari-llama.cpp)
 
+12. [**NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding.**](https://arxiv.org/abs/2611.39201) _Simon Kurz, Sebastian Buschjäger, Basile Lewandowski, Lydia Y. Chen, Jian-Jia Chen._ Arxiv 2026.
+
+13. [**Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization.**](https://arxiv.org/abs/2612.01389) _Yun Ye, Zhaoqi Wu, Xueshu Wang, Cong Zhang, Zhonghua Sun, Yongbo Zhu, Beryl Xu._ AACL 2026 Oral. [![GitHub Repo stars](https://img.shields.io/github/stars/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization)](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization)
+
+14. [**Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving.**](https://arxiv.org/abs/2612.12957) _Jeffrey T. H. Wong, Cheng Zhang, Wayne Luk, Yiren Zhao._ Arxiv 2026.
+
+15. [**Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving.**](https://arxiv.org/abs/2612.19178) _John Pezzulli._ Arxiv 2026.
+
+16. [**Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization.**](https://arxiv.org/abs/2612.21533) _Yongkang Yang, Yi Liu, Yangrong Hu, Peijie Dong, Angqing Jiang, Zhiyuan Fan, Zhao Zhang, Hong Zhang._ Arxiv 2026.
+
 #### 12.2 Distillation / Pruning
 
 1. [**DSFormer: Effective Compression of Text-Transformers by Dense-Sparse Weight Factorization.**](https://arxiv.org/abs/2312.13211) _Rahul Chand, Yashoteja Prabhu, Pratyush Kumar._ Arxiv 2023.
@@ -127,3 +137,5 @@
 47. [**Rethinking Kullback-Leibler Divergence in Knowledge Distillation for Large Language Models.**](https://arxiv.org/abs/2404.02657) _Taiqiang Wu, Chaofan Tao, Jiahao Wang, Zhe Zhao, Ngai Wong._ Arxiv 2024.
 
 48. [**AutoCompress: Automated Hardware-Guided Model Compression.**](https://arxiv.org/abs/2611.08290) _Sheldon Liang, Ali Taghibakhshi, Saurav Muralidharan, Sharath Turuvekere Sreenivas, Ashwath Aithal, Pavlo Molchanov, Nima Tajbakhsh._ Arxiv 2026.
+
+49. [**Uncovering the Agentic Cost of Low-Rank Compression.**](https://arxiv.org/abs/2612.27611) _Daniel Agyei Asante, Yang Li._ Arxiv 2026.

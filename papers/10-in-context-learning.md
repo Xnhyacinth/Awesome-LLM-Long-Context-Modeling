@@ -32,3 +32,9 @@
 15. [**MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression.**](https://arxiv.org/abs/2609.29913) _Youpeng Zhao, Tian Tan, Liqian Peng, Jun Wang, Alec Go._ Arxiv 2026.
 
 16. [**Compile, Don't Memorize: A Context Compilation Architecture (CCA) for In-Context Learning.**](https://arxiv.org/abs/2609.00759) _Jinhu Qi, Minda Hu, Wentao Zhang, Weiqiang Jin, Yanyu Chen, Junli Wang, Irwin King._ EMNLP 2026 Findings. [![GitHub Repo stars](https://img.shields.io/github/stars/TonyQJH/cca-emnlp2026)](https://github.com/TonyQJH/cca-emnlp2026)
+
+17. [**ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning.**](https://arxiv.org/abs/2611.37031) _Shi Qiu, Ziwei Yan, Yunkai Dang, Hongguang Zhang, Wenbin Li._ Arxiv 2026.
+
+18. [**Video models are in-context learners.**](https://arxiv.org/abs/2611.40122) _Andreas Hochlehnert, Thaddäus Wiedemer, Paul Hayes, Thomas Kipf, Been Kim, Robert Geirhos._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://video-in-context-learning.github.io)
+
+19. [**Multimodal Temporal Alignment for Video In-Context Learning.**](https://arxiv.org/abs/2612.07131) _Yuan Sheng, Huixia Ben, Shuo Wang._ MMM 2027.

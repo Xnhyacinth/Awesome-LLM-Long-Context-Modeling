@@ -90,6 +90,14 @@
 
 38. [**SMELL: Sparsity-aware Memory Efficient Federated Fine-tuning for Long-context LLMs.**](https://arxiv.org/abs/2611.19349) _Yin Xu, Yongbo Yang, He Sun, Miao Sun, Mingjun Xiao._ Arxiv 2026.
 
+39. [**Lightning Context Parallel.**](https://arxiv.org/abs/2612.04363) _Aryan V S, Guande He, Tianpei Gu, Nan Liu, Chris Rockwell, Yanke Song, Xun Huang._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://a-r-r-o-w.github.io/lightning-context-parallel/)
+
+40. [**Training at Long Context via an Adaptive-Size Refreshable Memory.**](https://arxiv.org/abs/2612.10052) _Farid Adilazuarda, Piotr Nawrot, Edoardo M. Ponti._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/atom-llm/atom)](https://github.com/atom-llm/atom)
+
+41. [**DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training.**](https://arxiv.org/abs/2612.15224) _Zhixin Wang, Junwei Chen, Lantian Zhang, Hanning Wang, Zhaocheng Li, Yaling Liang, Shun Ye, Ruihang Zhang, Tianyi Zhou, Kang Yu, Xiaohe Hu, Siyuan Feng._ Arxiv 2026.
+
+42. [**Composable and Exact Context Parallelism for Million-Token LLM Training.**](https://arxiv.org/abs/2612.28227) _Honghao Ma, Hengmao Zhang._ Arxiv 2026.
+
 ##### 7.1.2 Long-SFT / Data Synthesis / Alignment
 
 1. [**LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models.**](https://arxiv.org/abs/2309.12307) _Yukang Chen, Shengju Qian, Haotian Tang, Xin Lai, Zhijian Liu, Song Han, Jiaya Jia._ ICLR 2024 Oral. [![GitHub Repo stars](https://img.shields.io/github/stars/dvlab-research/LongLoRA)](https://github.com/dvlab-research/LongLoRA)
@@ -182,6 +190,16 @@
 
 21. [**Post-Training Agents for Long-Document Reasoning.**](https://arxiv.org/abs/2611.30090) _Sushant Mehta, Logan Ritchie, Edwin Chen._ NeurIPS 2026 LCFM Workshop.
 
+22. [**CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning.**](https://arxiv.org/abs/2612.16055) _Zhengding Hu, Zaifeng Pan, Chang Chen, Xinwei Qiang, Jiarui Luan, Qinheng Liu, Xiang Fang, Jixuan Ruan, Yue Guan, Steven Swanson, Yufei Ding._ Arxiv 2026.
+
+23. [**Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention.**](https://arxiv.org/abs/2612.16864) _Zihang Ma, Yudong Pan, Da Chen, Yufeng Yang, Zhi Zhang, Qingliang Zhang, Xunhao Lai, Yunan Huang._ Arxiv 2026.
+
+24. [**Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization.**](https://arxiv.org/abs/2612.20740) _Jiyeon Kim, Shuaichen Chang, Dongkyu Lee, Aditya Chattopadhyay, Peng Shi, Hideo Kobayashi, Yi Xiang, Luca Zancato, Jiarong Jiang._ Arxiv 2026.
+
+25. [**Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization.**](https://arxiv.org/abs/2612.23880) _Zhiyuan Gu, Xinxin Hu, Zehan Chen, Maofei Que, Weiyu Ning, Zicun Wang, Zherui Deng, Cen Luo, Yao Hu, Xiaolong Jiang, Pan Li._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/zhyGuGu/Tacit)](https://github.com/zhyGuGu/Tacit)
+
+26. [**Online Context Distillation: Learning from a Single Forward Pass.**](https://arxiv.org/abs/2612.26372) _Jesper Derehag._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/MidbrainAI/online-context-distillation)](https://github.com/MidbrainAI/online-context-distillation)
+
 #### 7.3 Mid-Training: Data, Recipes & Scaling
 
 1. [**Mid-Training of Large Language Models: A Survey.**](https://arxiv.org/abs/2510.06826) _Kaixiang Mo, Yuxin Shi, Weiwei Weng, Zhiqiang Zhou, Shuman Liu, Haibo Zhang, Anxiang Zeng._ Arxiv 2025.
@@ -203,3 +221,7 @@
 9. [**Priming Base Models for Agentic Post-Training: An Open Midtraining Recipe.**](https://arxiv.org/abs/2610.22019) _Soumye Singhal, Joseph Jennings, Ka Shun Shum, Alexander Bukharin, Khushi Bhardwaj, Zirui Liu, Venkat Srinivasan, Jonathan Li, Yash Jain, Kezhi Kong, Markus Kliegl, Olivier Delalleau, Sanjeev Satheesh, Mostofa Patwary._ Arxiv 2026.
 
 10. [**Data Schedules and Learning Rate Schedules Should Be Designed Together.**](https://arxiv.org/abs/2610.29348) _Haodong Wen, Kairong Luo, Tingkai Yan, Wenguang Chen, Kaifeng Lyu._ Arxiv 2026.
+
+11. [**Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference.**](https://arxiv.org/abs/2612.02368) _Marc Neumann._ Arxiv 2026.
+
+12. [**Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction.**](https://arxiv.org/abs/2612.03183) _Sunny Guha._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/sol0invictus/nanoScaling)](https://github.com/sol0invictus/nanoScaling) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://www.sunnyguha.com/blog/critical-sequence-length/)

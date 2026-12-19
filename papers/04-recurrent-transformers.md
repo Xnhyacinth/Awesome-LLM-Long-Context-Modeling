@@ -101,3 +101,39 @@
 47. [**Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders.**](https://arxiv.org/abs/2611.13378) _Jiaqi Leng, Minshen Zhang, Zhaofeng Sun, Yu-Yang Qian, Peng Zhao, Hao Zhang._ Arxiv 2026.
 
 48. [**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models.**](https://arxiv.org/abs/2611.25369) _Kun Zhou, Wenmian Yang, Zhensheng Wang, Yanzeng Li, Weijia Jia._ Arxiv 2026.
+
+49. [**Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals.**](https://arxiv.org/abs/2611.36567) _Yiran Xu, Yawen Luo, Hanwen Jiang, Chongjian Ge, Zefan Cai._ Arxiv 2026.
+
+50. [**Rectifying Latent Dynamics inside Looped Transformers.**](https://arxiv.org/abs/2611.37814) _Jizhihui Liu, Mingyue Guo, Jinpeng Wang, Lu Wang, Yaowei Wang._ Arxiv 2026.
+
+51. [**Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting.**](https://arxiv.org/abs/2611.38273) _Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, Qinglong Zheng, Andy Mao, Xi Zhu, Zetian Li, Tong Wei, Xianrui Zhong, Xizheng Yu, Kaiqu Liang, Ruihan Guo, Chaoran Cheng, Yanchuan Tang, Zhenyu Zhang, Xu Huang, Ge Liu._ Arxiv 2026.
+
+52. [**MoTA: Moment-Tilted Attention for Looped Transformers.**](https://arxiv.org/abs/2611.39477) _Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, Jiajun Zhang, Yingying Chen, Jinqiao Wang._ Arxiv 2026.
+
+53. [**Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents.**](https://arxiv.org/abs/2611.39694) _Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, Zhe Xu, Xuyang Hu, Xinyu Zhang, Zongliang Wu, Zhongzhi Zhang, Yun Luo, Yafu Li, Yu Cheng._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ddshif/TALA)](https://github.com/ddshif/TALA)
+
+54. [**Closing the Loop with Fixed-Point Self-Attention.**](https://arxiv.org/abs/2611.40535) _Mrinal Mathur, Barak A. Pearlmutter, Sergey Plis._ NeurIPS 2026.
+
+55. [**Recurloop Transformer: Superposition Across Depth and Tokens.**](https://arxiv.org/abs/2612.03907) _Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/zgcagi/Recurloop)](https://github.com/zgcagi/Recurloop)
+
+56. [**Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models.**](https://arxiv.org/abs/2612.04683) _Jonathan Williams, Wenhao Chai, Esin Türeci, Karthik R. Narasimhan._ Arxiv 2026.
+
+57. [**Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers.**](https://arxiv.org/abs/2612.12433) _Qizhuo Xie, Fang Niu, Jiaxuan He, Hui Qiu, Qi Zheng, Xiangyu Wu, Bin Chong, Tieke He._ Arxiv 2026.
+
+58. [**Scaling Looped Language Models: Regularization and Efficiency in Depth.**](https://arxiv.org/abs/2612.13385) _Boyi Zeng, Jianyu Wei, Bo Yang, Zekang Li, Shijie Cao, Zhouhan Lin, Fuli Luo._ Arxiv 2026.
+
+59. [**Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model.**](https://arxiv.org/abs/2612.14712) _Ziqi Wei, Kexin Huang, Leheng Sheng, Junkang Wu, Jiancan Wu, Xiang Wang._ Arxiv 2026.
+
+60. [**LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine.**](https://arxiv.org/abs/2612.15928) _Guanxiong Luo, Qianjun Zheng, Tianchi Yu, Junqing Ma._ Arxiv 2026.
+
+61. [**Looped Transformers: From Parameter Efficiency to Inference-Time Scaling.**](https://arxiv.org/abs/2612.21644) _Yulin Li._ Arxiv 2026.
+
+62. [**DeltaLoop: Controlling Residual Writes in Looped Transformers.**](https://arxiv.org/abs/2612.22671) _Yunkai Chai, Jiasong Han, Tong Zhu, Dehong Zheng, Xuyang Hu, Zhe Xu, Zefeng He, Xiaoyang Chen, Xinyu Zhang, Yafu Li, Yun Luo, Yu Cheng._ Arxiv 2026.
+
+63. [**Orthogonal Looped Transformer.**](https://arxiv.org/abs/2612.24410) _Zijie Yu, Teng Long, Yue Song._ Arxiv 2026.
+
+64. [**HelixLoop: Scaling Looped Transformers with Loop Transition Blocks.**](https://arxiv.org/abs/2612.24497) _Muhan Xiao, Shijian Li._ Arxiv 2026.
+
+65. [**Don't Restart the Loop: Carrying State in Looped Diffusion Language Models.**](https://arxiv.org/abs/2612.24815) _Emmanouil Angelis, Tobias Höppe, Vincent Pauline, Kalyan Varma Nadimpalli, Stefan Bauer._ Arxiv 2026.
+
+66. [**Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models.**](https://arxiv.org/abs/2612.25599) _Siqi Zhu, Zhanyang Jin, Suozhi Huang, Jiaxuan You._ Arxiv 2026.

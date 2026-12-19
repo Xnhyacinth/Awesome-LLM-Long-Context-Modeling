@@ -140,5 +140,51 @@
 
 72. [**Toward the Decode Limit: ERNIE 5.5 Flash at 1074 tokens/s on SGLang.**](https://www.lmsys.org/blog/2026-11-23-ernie55-flash-low-latency/) _Baidu ERNIE Team and SGLang Team._ Blog 2026.
 
+73. [**Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2.**](https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2) _Nishant Revur._ Blog 2026.
+
+74. [**SGLang and Miles Add Day-0 Support for Amazon Ergo.**](https://www.lmsys.org/blog/2026-12-01-amazon-ergo) _SGLang & Miles Team, Amazon FMR, NVIDIA._ Blog 2026.
+
+75. [**Day 0 support for Amazon Ergo on vLLM.**](https://vllm.ai/blog/2026-12-01-amazon-ergo) _Inferact and Amazon Frontier Model Research._ Blog 2026.
+
+76. [**Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open.**](https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding) _Helen Zhao and Zixi Qi._ Blog 2026.
+
+77. [**Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang.**](https://www.lmsys.org/blog/2026-12-02-paged-experts) _Jan Schalkamp (bitside), Xiaoyu Zhang (RadixArk), SGLang Team._ Blog 2026.
+
+78. [**Welcome Qwen 4: Cutting-edge intelligence on-device.**](https://huggingface.co/blog/qwen4) _merve, Adina Yakefu, Pedro Cuenca, Albert Villanova del Moral, Jun Kim, Anton Vlasjuk, Xuan-Son Nguyen, ben burtenshaw, Aritra Roy Gosthipaty, Alvaro Bartolome._ Blog 2026.
+
+79. [**How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models.**](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/) _Rajath Narasimha, Arun Venkatesan, Sandeep Agrawal, Donghan Ryu, Anahita Bhiwandiwalla._ Blog 2026.
+
+80. [**Qwen4-35B-A3B on vLLM: Day-0 Support.**](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) _vLLM Team and Inferact._ Blog 2026.
+
+81. [**RefMem, a refreshable memory.**](https://atom-llm.github.io/blog/refmem/) _Farid Adilazuarda, Piotr Nawrot, Edoardo M. Ponti._ Blog 2026.
+
+82. [**The bitter lesson of the bitter lesson for agent memory.**](https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson) _Nicolò Boschi._ Blog 2026.
+
+83. [**Qwen3.8-Flash-Next on AMD Instinct™ MI355X: Fast Serving and Optimization with SGLang.**](https://www.lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x) _Nikolai Protasov, Christian Gilli, Chang Liu, Amanzhol Salykov, Chun Fang, Andy Luo — AMD._ Blog 2026.
+
+84. [**Serving DeepSeek-V4.1-Flash's full 1M-token context on AMD Instinct™ MI355X GPUs.**](https://www.amd.com/en/blogs/2026/deepseek-v4-1-flash-1m-context-on-amd-instinct-mi355x-gpus.html) _Leo Agarwal, Aarne Talman, Krishna Aryasomayajula, Karim Bhalwani, Gabriel Weisz, Jussi Hakanen, Hai Xiao, Hassan Akbari._ Blog 2026.
+
+85. [**Can Your Agent's Memory Find the Answer? Introducing recall-eval.**](https://huggingface.co/blog/recall-eval) _David Corvoysier._ Blog 2026.
+
+86. [**Production Agent Memory Architecture in 2026: Six Core Modules for Multi-Agent and Long-Running Workflows.**](https://huggingface.co/blog/MemTensor/production-agent-memory-architecture-in-2026-six-c) _MemTensor, Archie Ang._ Blog 2026.
+
+87. [**Dropped, never forgotten: the context engine behind the Strands harness.**](https://strandsagents.com/blog/jit-context-retrieval/) _Liz Radway, Thomas Oosterhuis._ Blog 2026.
+
+88. [**Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300.**](https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin) _NVIDIA, Inferact, and the vLLM Team._ Blog 2026.
+
+89. [**Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon.**](https://vllm.ai/blog/2026-12-14-radeon-attention) _AMD and Embedded LLM._ Blog 2026.
+
+90. [**Self-Improving Intelligence for Long-Context Medical Reasoning.**](https://huggingface.co/blog/adaptionlabs/self-improving-intelligence-long-context-medical) _Wilson Marcilio Junior, Sudip Roy._ Blog 2026.
+
+91. [**Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput.**](https://www.lmsys.org/blog/2026-12-16-glm53-mxfp4-h200) _Zhongze Jiang, Zhenkun Yang, Yongxu Ai, Kaixin Shen, Jingtong Wu, Jiangming Yang, Chunmao Zhu — Ant International AI Infra._ Blog 2026.
+
+92. [**Last Layer KV Cache is All You Need.**](https://zefancai.com/en/blog/lastkv/) _Zefan Cai._ Blog 2026.
+
+93. [**Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM.**](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) _Yichao Zhu (AMD, vLLM Community)._ Blog 2026.
+
+94. [**Better Agent Memory Starts Before Retrieval.**](https://huggingface.co/blog/adaptionlabs/better-agent-memory-starts-before-retrieval) _Bargav Jagatha, Sudip Roy._ Blog 2026.
+
+95. [**Zebra-Instella-1M: Million-Token Context for Upcycled Hybrid MoE Models on AMD Instinct™ MI355X GPUs.**](https://rocm.blogs.amd.com/artificial-intelligence/zebra-instella-1m/README.html) _Vansh Bhatia, Aref Jafari, Mehdi Rezagholizadeh, Vikram Appia, Zhenyu Gu, Emad Barsoum._ Blog 2026.
+
 <!-- ### Other Awesome Lists
 _ [LCLM-Survey](https://github.com/LCLM-Space/LCLM-Survey)_  A collection of papers and resources related to Long Context Language Modeling. -->

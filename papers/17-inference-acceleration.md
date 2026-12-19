@@ -75,6 +75,34 @@
 
 32. [**DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity.**](https://arxiv.org/abs/2611.34776) _Hong Liu, Rui Cen, Junhan Shi, Lin Niu, Runzhi Fan, Zhaojing Zhou, Haodi Lei, Jiebin Zhang, Saiyong Yang, Junqiang Zheng, Zhenghai Xue, Guanghua Yu, Jianchen Zhu._ Arxiv 2026.
 
+33. [**SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches.**](https://arxiv.org/abs/2611.35534) _Minsub Kim, Jaeeun Kil, Sungjae Lee, Jiwon Ryu, Jeongtae Lee, Hanbae Seo, Hoseung Kim, Sunghwan Shim, Jaegwang Lee, Hyunjoon Jeong, Junhee Yoo, Sunghyeon Woo._ Arxiv 2026.
+
+34. [**SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding.**](https://arxiv.org/abs/2611.39543) _Aswin Raj R._ Arxiv 2026.
+
+35. [**Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers.**](https://arxiv.org/abs/2611.40037) _Ziyang Ma, Zihong Zhang, Tinghao Dong, Zuchao Li, Lefei Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/whucs21Mzy/loopahead)](https://github.com/whucs21Mzy/loopahead)
+
+36. [**Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers.**](https://arxiv.org/abs/2612.00989) _Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, Zheng Liu, Tao Ma._ Arxiv 2026.
+
+37. [**LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models.**](https://arxiv.org/abs/2612.02985) _Haiyu Wang, Sai Qian Zhang, Steven Li._ Arxiv 2026.
+
+38. [**Far, Not Just Long: What Limits Long-Context Speculative Decoding.**](https://arxiv.org/abs/2612.03576) _Xiaolin Lin, Kai-Chiang Wu, Freddy Gabbay, Shaoyi Huang, Bing Li, Grace Li Zhang._ Arxiv 2026.
+
+39. [**LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs.**](https://arxiv.org/abs/2612.05572) _Zhe Dong, Guanyu Cai, Jiliang Wang._ Arxiv 2026.
+
+40. [**LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models.**](https://arxiv.org/abs/2612.10513) _Muhan Xiao, Shijian Li._ Arxiv 2026.
+
+41. [**LoopMax: Aggressive Speculative Decoding for Looped Transformers.**](https://arxiv.org/abs/2612.11533) _Haiquan Lu, Zigeng Chen, Xinchao Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/haiquanlu/LoopMax)](https://github.com/haiquanlu/LoopMax)
+
+42. [**HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV.**](https://arxiv.org/abs/2612.14420) _Po-Shen Chen, Brian J Chan, Chi-Chih Chang, Yahya Emara, Hen-Hsen Huang, Mohamed Abdelfattah, Kai-Chiang Wu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/sharar-project/HiDraft)](https://github.com/sharar-project/HiDraft)
+
+43. [**Coherent Parallel Drafting for Speculative Decoding in Looped Language Models.**](https://arxiv.org/abs/2612.19421) _Tianyi Zhao, Chen Chen._ Arxiv 2026.
+
+44. [**CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention.**](https://arxiv.org/abs/2612.23679) _Wenfeng Wang, Xiaofeng Hou, Cheng Xu, Jia Chen, Xinfeng Xia, Jiacheng Liu, Minyi Guo, Chao Li._ Arxiv 2026.
+
+45. [**Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding.**](https://arxiv.org/abs/2612.26162) _Hui Zeng, Xinran Wei, Wenxuan Hou, Zixiang Wei, Xuwen Xiang, Hui Li, Tianyang Zheng, Fusong Ju, Huanhuan Xia, Pengfei Yang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/hzeng2000/Ocyroe)](https://github.com/hzeng2000/Ocyroe)
+
+46. [**LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models.**](https://arxiv.org/abs/2612.26350) _Wenshuai Yao, Yuannuo Feng, Yizhe Chen, Wenyong Zhou._ Arxiv 2026.
+
 #### 17.2 Quantization-Aware Long-Context Inference
 
 1. [**Rotate, Clip, and Partition: Towards W2A4KV4 Quantization by Integrating Rotation and Learnable Non-uniform Quantizer.**](https://arxiv.org/abs/2502.15779) _Euntae Choi, Sumin Song, Woosang Lim, Sungjoo Yoo._ Arxiv 2025.
@@ -126,6 +154,12 @@
 24. [**Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference.**](https://arxiv.org/abs/2611.00915) _Boyang Chen, Xiao Wu, Haoran Wu, Yiren Zhao._ Arxiv 2026.
 
 25. [**BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill.**](https://arxiv.org/abs/2611.26657) _Fang Chen, Xuming Chen, Sanmukh Kuppannagari, Gourav Datta._ Arxiv 2026.
+
+26. [**A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal.**](https://arxiv.org/abs/2611.36044) _Pushkar Patel, Romit Jain, Tejesh Bhalla._ Arxiv 2026.
+
+27. [**Outlier-Preserved Quantization for Speculative Decoding.**](https://arxiv.org/abs/2612.16478) _Ziyang Ma, Zihong Zhang, Zuchao Li, Baoyuan Qi._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/whucs21Mzy/OPQSpec)](https://github.com/whucs21Mzy/OPQSpec)
+
+28. [**Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision.**](https://arxiv.org/abs/2612.18060) _Tianle Zhou, Yang Zhang, Tianyu Wu, Zhuohan Wang, William Nixon, Zhaoyuan Su, Juncheng Yang._ Arxiv 2026.
 
 #### 17.3 Prefill & Sparse Attention Acceleration
 
@@ -188,6 +222,26 @@
 
 29. [**ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy.**](https://arxiv.org/abs/2611.30417) _Hyunsu Ye, Hyunmin Choi, Jaehong Cho, Jaeseo Lee, Hyeongseok Gwak, Joohee Lee, Donguk Moon, Woosuk Chung, Hoshik Kim, Kiwan Maeng, Jongse Park._ Arxiv 2026.
 
+30. [**HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference.**](https://arxiv.org/abs/2611.39751) _Tenghao Zhao, Shuzhang Zhong, HongKai Liao, Zizhuo Fu, Tongbin Zhao, Yifan Zhou, Weikai Xu, Meng Li._ Arxiv 2026.
+
+31. [**SparseWafer: Fast Dynamic Sparse Prefill on a Wafer-Scale Accelerator.**](https://arxiv.org/abs/2611.39931) _Jianchang Su, Yifan Zhang, Wei Zhang._ Arxiv 2026.
+
+32. [**SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization.**](https://arxiv.org/abs/2612.05716) _Jianxing Xu, Yuanbo Wen, Yihan Wang, Jun Bi, Jianuo Xin, Xiyue Yu, Zidong Du, Qi Guo._ Arxiv 2026.
+
+33. [**DeltaFlow: Extending Systolic Arrays from GEMM to Gated DeltaNet Attention.**](https://arxiv.org/abs/2612.06791) _Shaowei Gu, Qinyan Zhang, Xuerui Qiu, Jiabo Tong, Anjie Hu, Yu Shi, Bo Xu, Guoqi Li._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/PercyHayes/DeltaFlow)](https://github.com/PercyHayes/DeltaFlow)
+
+34. [**RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference.**](https://arxiv.org/abs/2612.07388) _Haoran Wang, Jie Ren, Nazek El-Atab._ Arxiv 2026.
+
+35. [**Prefill Does Not Need the Full FFN.**](https://arxiv.org/abs/2612.10178) _Zhiyuan Wang, Xuan Luo, Sirui Zeng, Xifeng Yan._ Arxiv 2026.
+
+36. [**A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs.**](https://arxiv.org/abs/2612.12722) _Guowei Zhu._ Arxiv 2026.
+
+37. [**Architecture-aware Kimi Delta Attention Inference on AMX CPUs.**](https://arxiv.org/abs/2612.12960) _Yukun Zhou, Yiming Qiao, Guangxin He._ Arxiv 2026.
+
+38. [**KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs.**](https://arxiv.org/abs/2612.15049) _Zhuoran Li, Wei Kong, Xuxiao Yang, Zhuohang Bian, Yibo Zhao, Ling Liang, Guangyu Sun, Teng Ma, Youwei Zhuo._ Arxiv 2026.
+
+39. [**Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement.**](https://arxiv.org/abs/2612.17562) _Jiayang Shi, Zhichao Sun, Tao Ji, Tao Gui, Qi Zhang, Xuanjing Huang._ Arxiv 2026.
+
 #### 17.4 System & Serving Optimization
 
 1. [**EPIC: Efficient Position-Independent Context Caching for Serving Large Language Models.**](https://arxiv.org/abs/2410.15332) _Junhao Hu, Wenrui Huang, Haoyi Wang, Weidong Wang, Tiancheng Hu, Qin Zhang, Hao Feng, Xusheng Chen, Yizhou Shan, Tao Xie._ Arxiv 2024.
@@ -214,7 +268,7 @@
 
 12. [**Parallel Context Compaction for Long-Horizon LLM Agent Serving.**](https://arxiv.org/abs/2605.23296) _Musa Cim, Burak Topcu, Chita Das, Mahmut Taylan Kandemir._ Arxiv 2026.
 
-13. [**RedKnot: Efficient Long-Context LLM Serving with Head-Aware KV Reuse and SegPagedAttention.**](https://arxiv.org/abs/2606.06256) _Yang Liu, ZhaoKai Luo, HuaYi Jin, ZhiYong Wang, RuoZhou He, BoYu Wang, Guanjie Chen, Junhao Hu._ Arxiv 2026.
+13. [**RedKnot: Efficient Long-Context LLM Serving with Head-Aware KV Reuse and SegPagedAttention.**](https://arxiv.org/abs/2606.06256) _Yang Liu, ZhaoKai Luo, HuaYi Jin, ZhiYong Wang, RuoZhou He, BoYu Wang, Guanjie Chen, Junhao Hu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/rednote-machine-learning/RedKnot)](https://github.com/rednote-machine-learning/RedKnot)
 
 14. [**Runtime Observability for Heterogeneous Attention Memory.**](https://arxiv.org/abs/2608.05863) _Fanzhe Wei, Li Liu, Ziyang Wang, Chenyu Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/metask-ai/witprobe-attention-memory)](https://github.com/metask-ai/witprobe-attention-memory)
 
@@ -251,3 +305,39 @@
 30. [**Contexture: Runtime Context Eviction for High-Throughput Agent Serving.**](https://arxiv.org/abs/2611.26980) _Colin Hong, Bryan Shan, Wei Siong Pang, Chengzhi Lu, Xu Guo, Nitin Shivaraman, Tao Luo, Esha Choukse, Kisson Lin, Dmitrii Ustiugov._ Arxiv 2026.
 
 31. [**Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving.**](https://arxiv.org/abs/2610.06597) _Jiaqi Zhao, Haodong Chen, Jitai Hao, Wei Zhao, Jinghao Pang, Qiang Huang, Jun Yu._ Arxiv 2026.
+
+32. [**RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment.**](https://arxiv.org/abs/2611.35764) _Jiayu Qin, Ankith M S, Harpreet Kaur, Kevin Zhai, Sumit Negi, Changyou Chen._ Arxiv 2026.
+
+33. [**SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services.**](https://arxiv.org/abs/2611.37527) _Xijia Feng, Han Qiu, Jianshuo Dong, Biplab Sikdar._ EACL 2027 Findings.
+
+34. [**IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving.**](https://arxiv.org/abs/2611.41127) _Yuzheng Wang, Yilong Luo, Junhao Hu, Tiancheng Hu, Wenbo Wu, Wenpin Jiao, Zhongzhe Hu, Tao Xie._ Arxiv 2026.
+
+35. [**CED-Loop: Depth Looping for Memory-Bound Decoder Inference.**](https://arxiv.org/abs/2612.07005) _Xinyu Nan, Zinan Wang, He Huang, Zhiyuan Lin, Zhenzhe Sun, Peng Geng._ Arxiv 2026.
+
+36. [**DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving.**](https://arxiv.org/abs/2612.07221) _Hao Zhou, Long Zhou, Mëmëdhe Ibrahimi, Sebastiano Miano, Xin Zhang, Zheng Zhang, Francesco Musumeci, Massimo Tornatore._ Arxiv 2026.
+
+37. [**LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs.**](https://arxiv.org/abs/2612.08874) _Taehwan Park, Joonha Park, Jaeyun Shim, Seonjin Na, Taesik Gong._ Arxiv 2026.
+
+38. [**Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving.**](https://arxiv.org/abs/2612.10091) _Chao Wang, Ye Liu, Siyu Li, Qing Yang, Jin Wei, Gai Liu._ Arxiv 2026.
+
+39. [**SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload.**](https://arxiv.org/abs/2612.11196) _Jie Dai, Meng Hao, Weizhe Zhang, Jiaxi Li, Hongwei Yang, Hui He, Desheng Wang._ Arxiv 2026.
+
+40. [**Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration.**](https://arxiv.org/abs/2612.14422) _Chenxuan Yao, Hua Cheng, Mingqi Li, Feifan Liu, Lin Wang, Yuchong Hu, Chuang Gan, Dan Feng, Shai Aviram Bergman, Ji Zhang._ Arxiv 2026.
+
+41. [**Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU.**](https://arxiv.org/abs/2612.14543) _Chenxuan Yao, Longfei Luo, Erci Xu, Yuchong Hu, Yixiao Gao, Jun Liu, Gong Zhang, Shai Aviram Bergman, Ji Zhang._ Arxiv 2026.
+
+42. [**Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving.**](https://arxiv.org/abs/2612.14893) _Tiancheng Zhang, Yunfeng Zhao, Cheng Zhang, Xiaofei Wang._ Arxiv 2026.
+
+43. [**MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design.**](https://arxiv.org/abs/2612.15467) _Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang, Bernie Wang, Shuai Zhang._ Arxiv 2026.
+
+44. [**LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers.**](https://arxiv.org/abs/2612.17080) _Jiayu Qin, Shipeng Bai, You Wu, Hong Liu, Xili Wang, Pingwei Sun, Jianchao Tan, Jiacheng Li, He Zhang, Yifan Lu, Jiaqi Zhang, Kefeng Zhang, Yuchen Xie, Xunliang Cai._ Arxiv 2026.
+
+45. [**Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model.**](https://arxiv.org/abs/2612.17856) _Divakar Kumar Yadav, Deepak Kumar, Tian Zhao._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/divakar-yadav/qwen4-h100-serving)](https://github.com/divakar-yadav/qwen4-h100-serving)
+
+46. [**LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity.**](https://arxiv.org/abs/2612.20507) _Sukmin Cho, Jihoon Kim, Seungjae Moon, Sangjin Choi, Youngjin Kwon._ Arxiv 2026.
+
+47. [**PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving.**](https://arxiv.org/abs/2612.26609) _Hao Yin, Yichen Wang, Hanrui Zhang, Fangyong Jin, Junping Zhao._ Arxiv 2026.
+
+48. [**Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents.**](https://arxiv.org/abs/2612.28038) _Haoxuan Jia, Yingguang Yang, Yang Liu, Shang Luo, Chenhao Wu, Yangming Li, Yancheng Chen, Kefu Xu, Congjing Ran, Hao Peng, Philip S. Yu, Bin Chong._ Arxiv 2026.
+
+49. [**Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving.**](https://arxiv.org/abs/2612.29390) _Akshat Valse, Mahdi Samani, Ali Jannesari._ Arxiv 2026.

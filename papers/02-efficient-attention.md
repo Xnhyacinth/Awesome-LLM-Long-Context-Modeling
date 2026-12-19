@@ -283,6 +283,36 @@
 
 136. [**Factorized Context Attention: From Emulated to Native Grid Probing.**](https://arxiv.org/abs/2611.32423) _Mohamed Eltahir, Manar Eyad, Yara Alzahrani, Fatimah Albesher, Duaa M. Tahir, Tanveer Hussain, Naeemullah Khan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/mohammad2012191/FCA)](https://github.com/mohammad2012191/FCA)
 
+137. [**Sparse Attention with Entropy-Triggered KV Refresh.**](https://arxiv.org/abs/2611.38285) _Yilin Guan, Sungwon Kim, Tianjian Li, Daniel Khashabi._ Arxiv 2026.
+
+138. [**AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k.**](https://arxiv.org/abs/2612.01233) _Dongfang Zhao._ Arxiv 2026.
+
+139. [**Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation.**](https://arxiv.org/abs/2612.01823) _Zheng Liu, Kaixin Huang, Jiaxi Li, Meng Hao, Weizhe Zhang, Hui He._ Arxiv 2026.
+
+140. [**PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention.**](https://arxiv.org/abs/2612.01902) _Kumar Krishna Agrawal, Vihaan Thaker, Keshaw Ranjan, Prithvi Dixit, Aditya Desai._ Arxiv 2026.
+
+141. [**MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale.**](https://arxiv.org/abs/2612.07395) _Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao._ Arxiv 2026.
+
+142. [**Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs.**](https://arxiv.org/abs/2612.09048) _Yanlin Qi, Jingze Shi, Sijie Dong, Baotong Lu, Guang Liu, Botao Peng, Themis Palpanas._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/amy-77/Scale)](https://github.com/amy-77/Scale)
+
+143. [**Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention.**](https://arxiv.org/abs/2612.09983) _Jianping Hao, Ming Song, Qin Wang, Si Lin, Jian Sun._ Arxiv 2026.
+
+144. [**Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling.**](https://arxiv.org/abs/2612.10092) _Xiaoze Li, Sanye Liu, Ziyan Zhang, Zhi Yang, Yang Wei._ Arxiv 2026.
+
+145. [**Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding.**](https://arxiv.org/abs/2612.21489) _Sanjay Desai, Aditi Joshi, Nikhil Bansal, Kavita Sharma, Shreya Kulkarni._ Arxiv 2026.
+
+146. [**Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers.**](https://arxiv.org/abs/2612.21712) _Zeyu Zhang, Wenhao Chen, Jianping Hao, Jiacheng Liu, Yiming Zhao, Tianyu Wang._ Arxiv 2026.
+
+147. [**Which Evicted Tokens Should a Constant-Memory Model Keep? Heavy-Hitter Guarantees for Streaming Attention.**](https://arxiv.org/abs/2612.23871) _Zhihao Peng, Haotian Liu, Xin Zhang, Jingyi Zhang, Minghao Xu._ Arxiv 2026.
+
+148. [**Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention.**](https://arxiv.org/abs/2612.23910) _Junjie Luo, Zixuan Gao, Wenhao Tang, Yutong He, Sizhe Li, Tianyu Ma, Qing Yang._ Arxiv 2026.
+
+149. [**Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention.**](https://arxiv.org/abs/2612.23927) _Yuchen Wang, Qisong Li, Xinyi Cao, Zihan Liu, Ming Zhang._ Arxiv 2026.
+
+150. [**RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution.**](https://arxiv.org/abs/2612.25912) _Yaoqi Chen, Baotong Lu, Qianxi Zhang, Qi Chen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/RetrievalAttention)](https://github.com/microsoft/RetrievalAttention)
+
+151. [**On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score.**](https://arxiv.org/abs/2612.28503) _Quang Nguyen, Cong Tran._ Arxiv 2026.
+
 #### 2.2 Linear Attention
 
 1. [**Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.**](https://arxiv.org/abs/2006.16236) _Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret._ ICML 2020. [![GitHub Repo stars](https://img.shields.io/github/stars/idiap/fast-transformers)](https://github.com/idiap/fast-transformers)
@@ -413,6 +443,26 @@
 
 64. [**State Space Attention: Learning Context-Dependent Memory Retention.**](https://arxiv.org/abs/2611.33625) _Ege Çakar, Cengiz Pehlevan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Ege-Cakar/State-Space-Attention)](https://github.com/Ege-Cakar/State-Space-Attention)
 
+65. [**WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs.**](https://arxiv.org/abs/2611.36893) _Zedong Liu, Xinyang Ma, Man Liu, Bing Lu, Chen Yuhan, Dingwen Tao, Guangming Tan._ Arxiv 2026.
+
+66. [**Linear Attention Has Superlinear Capacity.**](https://arxiv.org/abs/2612.03155) _Hao Guo, Sudhaunshu Hardikar, Simon Dennis, Rivaan Patil, Kevin Shabahang._ Arxiv 2026.
+
+67. [**Unwrite: Deleting Records from Linear Attention Memory without Replay.**](https://arxiv.org/abs/2612.04321) _Yihao Qiao, Sihao Hu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/yihao-qiao/Unwrite)](https://github.com/yihao-qiao/Unwrite) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://yihao-qiao.github.io/Unwrite)
+
+68. [**Not Every Token Deserves Softmax.**](https://arxiv.org/abs/2612.06276) _Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/goombalab/ark)](https://github.com/goombalab/ark)
+
+69. [**Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention.**](https://arxiv.org/abs/2612.08728) _Sanghoon Kim, Han-Cheol Cho, Sehwan Joo, Seunggu Kang, Taesung Kim, Yunsu Kim, Wonho Song, Seonghoon Yang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/UpstageAI/FlashSDA)](https://github.com/UpstageAI/FlashSDA)
+
+70. [**Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention.**](https://arxiv.org/abs/2612.12939) _Sangheon Lee, Hyuk-Jae Lee._ Arxiv 2026.
+
+71. [**Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps.**](https://arxiv.org/abs/2612.18631) _Hikari Otsuka, Daiki Chijiwa, Daichi Fujiki, Susumu Takeuchi, Masato Motomura._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/Hikari43/RF-for-TFL)](https://github.com/Hikari43/RF-for-TFL)
+
+72. [**Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation.**](https://arxiv.org/abs/2612.26243) _Shubham Barmase._ Arxiv 2026.
+
+73. [**BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet.**](https://arxiv.org/abs/2612.27978) _Jiayi Wang, Minghan Jiang, Chenyu Ni, Yuqi Jiang, Weixin Zhou, Xiaodong Liu, Weihong Xu, Cheng Zhuo, Xunzhao Yin._ Arxiv 2026.
+
+74. [**FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding.**](https://arxiv.org/abs/2612.28739) _Sangheon Lee, Hyuk-Jae Lee._ Arxiv 2026.
+
 #### 2.3 Memory / IO-Aware Kernels
 
 Memory- and IO-aware exact attention kernels (FlashAttention family, PagedAttention, RingAttention, blockwise / tree attention) and architectural kernel-level decoding optimizations are collected here.
@@ -443,6 +493,10 @@ Memory- and IO-aware exact attention kernels (FlashAttention family, PagedAttent
 
 13. [**MassAlloc Attention: Let Attention Allocate Its Own Compute.**](https://arxiv.org/abs/2609.32712) _Jingze Shi, Zhangyang Peng, Xianduo Li, Yanlin Qi, Xiaotian Lin, Haoxian Chen, Liangdong Wang, Guang Liu, Yuyu Luo._ Arxiv 2026.
 
+14. [**cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs.**](https://arxiv.org/abs/2611.36424) _Joshua Park, Jingze Cui, Sherry Jiang, Mengyu Guo, Anerudhan Gopal, Vedaanta Agarwalla, Timmy Liu, Yu-Jung Chen, Yang Xu._ Arxiv 2026.
+
+15. [**Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell.**](https://arxiv.org/abs/2612.14177) _Aman Urumbekov._ Arxiv 2026.
+
 #### 2.4 Latent / Alternative Attention
 
 1. [**Tensor Product Attention Is All You Need.**](https://arxiv.org/abs/2501.06425) _Yifan Zhang, Yifeng Liu, Huizhuo Yuan, Zhen Qin, Yang Yuan, Quanquan Gu, Andrew Chi-Chih Yao._ Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/tensorgi/T6)](https://github.com/tensorgi/T6)
@@ -460,3 +514,15 @@ Memory- and IO-aware exact attention kernels (FlashAttention family, PagedAttent
 7. [**Hybrid Gated Attention.**](https://arxiv.org/abs/2608.11805) _Zekun Zhou, Ruobing Xie, Lanrui Wang, Weixuan Sun._ Arxiv 2026.
 
 8. [**Training-Free Hashing-Based Attention via Binary Principal Components.**](https://arxiv.org/abs/2608.04405) _Daohai Yu, Zhanpeng Zeng, Keyu Chen, Wenhao Li, Zhifeng Shen, Luxi Lin, Ruizhi Qiao, Xing Sun, Rongrong Ji._ ICML 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/yudaohai666/BPC)](https://github.com/yudaohai666/BPC)
+
+9. [**Direct access attention: associative recall at a fraction of the compute of softmax, linear attention and state-space models.**](https://arxiv.org/abs/2611.38402) _Simon Dennis, Rivaan Patil, Hao Guo, Kevin Shabahang._ Arxiv 2026.
+
+10. [**Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling.**](https://arxiv.org/abs/2612.05460) _Jiaquan Zhang, Yunbo Long, Pengze Li, Zihang Zeng, Xi Chen._ Arxiv 2026.
+
+11. [**Async Attention.**](https://arxiv.org/abs/2612.13771) _Jonas Knupp, Sohir Maskey, Philipp Scholl, Kristian Kersting._ Arxiv 2026.
+
+12. [**Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs.**](https://arxiv.org/abs/2612.18616) _Berenger Bramas, Clement Flint._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Code-blue)](https://gitlab.inria.fr/bramas/treecode-attention)
+
+13. [**Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling.**](https://arxiv.org/abs/2612.20844) _Ping Guo, Tiantian Zhang, Rui Zhang, Xiaotian Song, Xi Lin, Mingxuan Yuan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/pgg3/delta-softmax)](https://github.com/pgg3/delta-softmax)
+
+14. [**BCA: Bidirectional Causal Attention.**](https://arxiv.org/abs/2612.22625) _Bailin Wang, Chong Wang._ Arxiv 2026.

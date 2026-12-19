@@ -111,6 +111,365 @@ If you find our repository and survey useful for your research, please consider 
 
 ### Week Papers
 
+- **[2026.12.17]**
+  - Paper: [Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression](https://arxiv.org/abs/2612.27765) [![GitHub Repo stars](https://img.shields.io/github/stars/openkedge/pdds)](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression)
+  - Paper: [BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet](https://arxiv.org/abs/2612.27978)
+  - Paper: [Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs](https://arxiv.org/abs/2612.27979)
+  - Paper: [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](https://arxiv.org/abs/2612.28038)
+  - Paper: [Composable and Exact Context Parallelism for Million-Token LLM Training](https://arxiv.org/abs/2612.28227)
+  - Paper: [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](https://arxiv.org/abs/2612.28503)
+  - Paper: [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](https://arxiv.org/abs/2612.28608)
+  - Paper: [A Compiler for Position-independent KV Cache Reuse](https://arxiv.org/abs/2612.28635)
+  - Paper: [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](https://arxiv.org/abs/2612.28739)
+  - Paper: [Kwen: From Post-Trained Qwen to Fixed-State Recurrence](https://arxiv.org/abs/2612.28848)
+  - Paper: [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390)
+  - Paper: [DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression](https://arxiv.org/abs/2612.28907)
+  - Paper: [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](https://arxiv.org/abs/2612.29028)
+  - Paper: [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://arxiv.org/abs/2612.28044) [![GitHub Repo stars](https://img.shields.io/github/stars/ZJU-REAL/ageval)](https://github.com/ZJU-REAL/ageval) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://zju-real.github.io/ageval/en/)
+  - Paper: [J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking](https://arxiv.org/abs/2612.29110)
+
+- **[2026.12.16]**
+  - Paper: [RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](https://arxiv.org/abs/2612.25912) [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/RetrievalAttention)](https://github.com/microsoft/RetrievalAttention)
+  - Paper: [Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding](https://arxiv.org/abs/2612.26162) [![GitHub Repo stars](https://img.shields.io/github/stars/hzeng2000/Ocyroe)](https://github.com/hzeng2000/Ocyroe)
+  - Paper: [Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation](https://arxiv.org/abs/2612.26243)
+  - Paper: [LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models](https://arxiv.org/abs/2612.26350)
+  - Paper: [Online Context Distillation: Learning from a Single Forward Pass](https://arxiv.org/abs/2612.26372) [![GitHub Repo stars](https://img.shields.io/github/stars/MidbrainAI/online-context-distillation)](https://github.com/MidbrainAI/online-context-distillation)
+  - Paper: [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](https://arxiv.org/abs/2612.26528) [![GitHub Repo stars](https://img.shields.io/github/stars/Joey-Zhang04/SinkLoop)](https://github.com/Joey-Zhang04/SinkLoop)
+  - Paper: [PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving](https://arxiv.org/abs/2612.26609)
+  - Paper: [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](https://arxiv.org/abs/2612.26616)
+  - Paper: [Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)
+  - Paper: [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](https://arxiv.org/abs/2612.27635)
+  - Paper: [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](https://arxiv.org/abs/2612.26010)
+  - Paper: [Fast Weight External Memory](https://arxiv.org/abs/2612.27029) [![GitHub Repo stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM)](https://github.com/sdkyuanpanda/FWEM)
+  - Paper: [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) [![GitHub Repo stars](https://img.shields.io/github/stars/PolyU-VCLab/StreamDuo)](https://github.com/PolyU-VCLab/StreamDuo) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://polyu-vclab.github.io/StreamDuo-page/)
+  - Paper: [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](https://arxiv.org/abs/2612.26210) [![GitHub Repo stars](https://img.shields.io/github/stars/Visionary-Laboratory/SceneCompiler)](https://github.com/Visionary-Laboratory/SceneCompiler) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://visionary-laboratory.github.io/SceneCompiler/)
+
+- **[2026.12.15]**
+  - Paper: [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651)
+  - Paper: [CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention](https://arxiv.org/abs/2612.23679)
+  - Paper: [Which Evicted Tokens Should a Constant-Memory Model Keep? Heavy-Hitter Guarantees for Streaming Attention](https://arxiv.org/abs/2612.23871)
+  - Paper: [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) [![GitHub Repo stars](https://img.shields.io/github/stars/zhyGuGu/Tacit)](https://github.com/zhyGuGu/Tacit)
+  - Paper: [Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](https://arxiv.org/abs/2612.23910)
+  - Paper: [Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models](https://arxiv.org/abs/2612.23920)
+  - Paper: [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927)
+  - Paper: [Orthogonal Looped Transformer](https://arxiv.org/abs/2612.24410)
+  - Paper: [HelixLoop: Scaling Looped Transformers with Loop Transition Blocks](https://arxiv.org/abs/2612.24497)
+  - Paper: [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572)
+  - Paper: [Don't Restart the Loop: Carrying State in Looped Diffusion Language Models](https://arxiv.org/abs/2612.24815)
+  - Paper: [Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](https://arxiv.org/abs/2612.24831)
+  - Paper: [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](https://arxiv.org/abs/2612.25599)
+  - Paper: [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](https://arxiv.org/abs/2612.23512)
+  - Paper: [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859)
+  - Paper: [Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents](https://arxiv.org/abs/2612.24034)
+  - Paper: [UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction](https://arxiv.org/abs/2612.24193)
+  - Paper: [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625) [![GitHub Repo stars](https://img.shields.io/github/stars/EonHao/CertMem)](https://github.com/EonHao/CertMem)
+  - Paper: [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) [![GitHub Repo stars](https://img.shields.io/github/stars/kcz358/TileStream)](https://github.com/kcz358/TileStream) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://kcz358.github.io/TileStream/)
+  - Paper: [Memory Enables Continual Improvement of Biomedical AI Agents](https://arxiv.org/abs/2612.24873) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://astrazeneca.github.io/dime-web/)
+
+- **[2026.12.14]**
+  - Paper: [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](https://arxiv.org/abs/2612.21308)
+  - Paper: [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489)
+  - Paper: [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](https://arxiv.org/abs/2612.21533)
+  - Paper: [Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models](https://arxiv.org/abs/2612.21548)
+  - Paper: [LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs](https://arxiv.org/abs/2612.21564)
+  - Paper: [Looped Transformers: From Parameter Efficiency to Inference-Time Scaling](https://arxiv.org/abs/2612.21644)
+  - Paper: [Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers](https://arxiv.org/abs/2612.21712)
+  - Paper: [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](https://arxiv.org/abs/2612.21735) [![Static Badge](https://img.shields.io/badge/Code-blue)](https://gitlab.inria.fr/bramas/treecode-attention)
+  - Paper: [Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse](https://arxiv.org/abs/2612.21828)
+  - Paper: [BCA: Bidirectional Causal Attention](https://arxiv.org/abs/2612.22625)
+  - Paper: [DeltaLoop: Controlling Residual Writes in Looped Transformers](https://arxiv.org/abs/2612.22671)
+  - Paper: [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688)
+  - Paper: [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714)
+  - Paper: [KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](https://arxiv.org/abs/2612.22802)
+  - Paper: [Let Me Check: Reviewing and Revising LLM Constraints After Context Compaction](https://arxiv.org/abs/2612.21553)
+  - Paper: [Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding](https://arxiv.org/abs/2612.21852) [![GitHub Repo stars](https://img.shields.io/github/stars/SuDIS-ZJU/ATOM)](https://github.com/SuDIS-ZJU/ATOM)
+  - Paper: [Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](https://arxiv.org/abs/2612.22220)
+  - Paper: [VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding](https://arxiv.org/abs/2612.22519)
+  - Paper: [Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling](https://arxiv.org/abs/2612.21802)
+
+- **[2026.12.13]**
+  - Paper: [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](https://arxiv.org/abs/2612.20507)
+  - Paper: [Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs](https://arxiv.org/abs/2612.20573)
+  - Paper: [Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization](https://arxiv.org/abs/2612.20740)
+  - Paper: [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](https://arxiv.org/abs/2612.20844) [![GitHub Repo stars](https://img.shields.io/github/stars/pgg3/delta-softmax)](https://github.com/pgg3/delta-softmax)
+  - Paper: [WorkMem: Evolving Workspace Memory for Long-Horizon Agents](https://arxiv.org/abs/2612.20547)
+  - Paper: [Spatially-Grounded Long Video Generation with Self Geometry Forcing](https://arxiv.org/abs/2612.21014) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://chenguolin.github.io/projects/jag)
+
+- **[2026.12.12]**
+  - Paper: [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709)
+  - Paper: [ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches](https://arxiv.org/abs/2612.20134) [![GitHub Repo stars](https://img.shields.io/github/stars/bosungan/ScaleShift)](https://github.com/bosungan/ScaleShift)
+  - Paper: [One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning](https://arxiv.org/abs/2612.20186)
+
+- **[2026.12.11]**
+  - Paper: [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856) [![GitHub Repo stars](https://img.shields.io/github/stars/divakar-yadav/qwen4-h100-serving)](https://github.com/divakar-yadav/qwen4-h100-serving)
+  - Paper: [Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision](https://arxiv.org/abs/2612.18060)
+  - Paper: [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111)
+  - Paper: [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](https://arxiv.org/abs/2612.18227)
+  - Paper: [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](https://arxiv.org/abs/2612.18616) [![Static Badge](https://img.shields.io/badge/Code-blue)](https://gitlab.inria.fr/bramas/treecode-attention)
+  - Paper: [Coherent Parallel Drafting for Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.19421)
+  - Paper: [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](https://arxiv.org/abs/2612.18117) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://beyond-recall.github.io/)
+  - Paper: [ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents](https://arxiv.org/abs/2612.18158)
+  - Paper: [StrataMem: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning](https://arxiv.org/abs/2612.18304)
+  - Paper: [Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness](https://arxiv.org/abs/2612.19499)
+  - Paper: [Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps](https://arxiv.org/abs/2612.18631) [![GitHub Repo stars](https://img.shields.io/github/stars/Hikari43/RF-for-TFL)](https://github.com/Hikari43/RF-for-TFL)
+
+- **[2026.12.10]**
+  - Paper: [LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928)
+  - Paper: [CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning](https://arxiv.org/abs/2612.16055)
+  - Paper: [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](https://arxiv.org/abs/2612.16196)
+  - Paper: [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](https://arxiv.org/abs/2612.16206)
+  - Paper: [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](https://arxiv.org/abs/2612.16243)
+  - Paper: [Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](https://arxiv.org/abs/2612.16389)
+  - Paper: [Outlier-Preserved Quantization for Speculative Decoding](https://arxiv.org/abs/2612.16478) [![GitHub Repo stars](https://img.shields.io/github/stars/whucs21Mzy/OPQSpec)](https://github.com/whucs21Mzy/OPQSpec)
+  - Paper: [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](https://arxiv.org/abs/2612.16864)
+  - Paper: [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080)
+  - Paper: [Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement](https://arxiv.org/abs/2612.17562)
+  - Paper: [Premix: Towards Optimal Caching for Hybrid LLM Serving](https://arxiv.org/abs/2612.17776)
+  - Paper: [Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](https://arxiv.org/abs/2612.15943)
+  - Paper: [EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://arxiv.org/abs/2612.17232) [![GitHub Repo stars](https://img.shields.io/github/stars/ahmedheakl/EfficientStream)](https://github.com/ahmedheakl/EfficientStream) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://ahmedheakl.github.io/EfficientStream/)
+  - Paper: [Stepwise Semantic Uncertainty in Long-Form Language Generation](https://arxiv.org/abs/2612.16743)
+
+- **[2026.12.09]**
+  - Paper: [Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell](https://arxiv.org/abs/2612.14177)
+  - Paper: [AuthorityKV: Preventing Authority Reversals in KV-Cache Compression](https://arxiv.org/abs/2612.14376) [![GitHub Repo stars](https://img.shields.io/github/stars/XingjianZhang-dev/AuthorityKV)](https://github.com/XingjianZhang-dev/AuthorityKV)
+  - Paper: [HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV](https://arxiv.org/abs/2612.14420) [![GitHub Repo stars](https://img.shields.io/github/stars/sharar-project/HiDraft)](https://github.com/sharar-project/HiDraft)
+  - Paper: [Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration](https://arxiv.org/abs/2612.14422)
+  - Paper: [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](https://arxiv.org/abs/2612.14543)
+  - Paper: [Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model](https://arxiv.org/abs/2612.14712)
+  - Paper: [Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving](https://arxiv.org/abs/2612.14893)
+  - Paper: [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](https://arxiv.org/abs/2612.15049)
+  - Paper: [UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197)
+  - Paper: [DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training](https://arxiv.org/abs/2612.15224)
+  - Paper: [SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash](https://arxiv.org/abs/2612.15728)
+  - Paper: [Healing Unlocks Deep Cross-Layer KV Cache Compression](https://arxiv.org/abs/2612.15818)
+  - Paper: [Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving](https://arxiv.org/abs/2612.19178)
+  - Paper: [Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents](https://arxiv.org/abs/2612.14626)
+  - Paper: [CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents](https://arxiv.org/abs/2612.15367)
+  - Paper: [Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/abs/2612.15489) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thaoshibe.github.io/multimodal-personal-agent/)
+  - Paper: [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467)
+  - Paper: [ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA](https://arxiv.org/abs/2612.14415) [![GitHub Repo stars](https://img.shields.io/github/stars/XingjianZhang-dev/ProofKV)](https://github.com/XingjianZhang-dev/ProofKV)
+  - Paper: [Learning to Reason over Long-Horizon Personal Visual Data](https://arxiv.org/abs/2612.15482) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thaoshibe.github.io/multimodal-personal-agent/)
+  - Paper: [CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval](https://arxiv.org/abs/2612.14996)
+
+- **[2026.12.08]**
+  - Paper: [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](https://arxiv.org/abs/2612.12433)
+  - Paper: [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](https://arxiv.org/abs/2612.12722)
+  - Paper: [Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention](https://arxiv.org/abs/2612.12939)
+  - Paper: [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](https://arxiv.org/abs/2612.12957)
+  - Paper: [Architecture-aware Kimi Delta Attention Inference on AMX CPUs](https://arxiv.org/abs/2612.12960)
+  - Paper: [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385)
+  - Paper: [TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale](https://arxiv.org/abs/2612.13607)
+  - Paper: [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](https://arxiv.org/abs/2612.13790)
+  - Paper: [Recoverable Context Compression for Long-Horizon LLM Agents](https://arxiv.org/abs/2612.12493)
+  - Paper: [VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces](https://arxiv.org/abs/2612.12509) [![GitHub Repo stars](https://img.shields.io/github/stars/zhaozetong/videofs)](https://github.com/zhaozetong/videofs)
+  - Paper: [Long-Term Textual-Visual Memory for Streaming Video Understanding](https://arxiv.org/abs/2612.12581) [![GitHub Repo stars](https://img.shields.io/github/stars/Haijun-Xiong/TriMem)](https://github.com/Haijun-Xiong/TriMem)
+  - Paper: [Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](https://arxiv.org/abs/2612.14093) [![GitHub Repo stars](https://img.shields.io/github/stars/crajah/post-graph-rag)](https://github.com/crajah/post-graph-rag) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://crajah.github.io/post-graph-rag/)
+
+- **[2026.12.07]**
+  - Paper: [Prefill Does Not Need the Full FFN](https://arxiv.org/abs/2612.10178)
+  - Paper: [A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference](https://arxiv.org/abs/2612.10360)
+  - Paper: [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513)
+  - Paper: [CrossReplay: Prefix Caching Across Hybrid Language Models](https://arxiv.org/abs/2612.10955)
+  - Paper: [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](https://arxiv.org/abs/2612.11196)
+  - Paper: [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://arxiv.org/abs/2612.11484) [![GitHub Repo stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-M4)](https://github.com/MiniMax-AI/MiniMax-M4)
+  - Paper: [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) [![GitHub Repo stars](https://img.shields.io/github/stars/haiquanlu/LoopMax)](https://github.com/haiquanlu/LoopMax)
+  - Paper: [Rearchitecting the KV Cache for On-CPU LLM Serving](https://arxiv.org/abs/2612.12029) [![GitHub Repo stars](https://img.shields.io/github/stars/GyuyeongKim/TileKV-public)](https://github.com/GyuyeongKim/TileKV-public)
+  - Paper: [Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents](https://arxiv.org/abs/2612.10320)
+  - Paper: [Reflective Dual-level Memory-augmented Agent for Long Video Comprehension](https://arxiv.org/abs/2612.10379)
+  - Paper: [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/abs/2612.10884)
+  - Paper: [Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs](https://arxiv.org/abs/2612.10965) [![GitHub Repo stars](https://img.shields.io/github/stars/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient)](https://github.com/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient)
+  - Paper: [Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It](https://arxiv.org/abs/2612.11030) [![GitHub Repo stars](https://img.shields.io/github/stars/R0k1e/vendor-onboarding)](https://github.com/R0k1e/vendor-onboarding)
+  - Paper: [Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models](https://arxiv.org/abs/2612.11290)
+  - Paper: [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](https://arxiv.org/abs/2612.11982) [![GitHub Repo stars](https://img.shields.io/github/stars/kvcache-ai/FlashMEM)](https://github.com/kvcache-ai/FlashMEM)
+  - Paper: [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://arxiv.org/abs/2612.11463) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://causalvit.github.io/)
+  - Paper: [MIRAGE: Unlocking Proactive Video Understanding from Image Streams](https://arxiv.org/abs/2612.11602) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://kyutai.org/mirage)
+  - Paper: [What Learned KV-Cache Compensation Actually Repairs](https://arxiv.org/abs/2612.11620) [![GitHub Repo stars](https://img.shields.io/github/stars/Kyouma45/CalKV)](https://github.com/Kyouma45/CalKV)
+
+- **[2026.12.06]**
+  - Paper: [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](https://arxiv.org/abs/2612.09588) [![GitHub Repo stars](https://img.shields.io/github/stars/MiniMax-AI/MFlashKV)](https://github.com/MiniMax-AI/MFlashKV)
+  - Paper: [Depth Hybrid Attention](https://arxiv.org/abs/2612.09634)
+  - Paper: [Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention](https://arxiv.org/abs/2612.09983)
+  - Paper: [Training at Long Context via an Adaptive-Size Refreshable Memory](https://arxiv.org/abs/2612.10052) [![GitHub Repo stars](https://img.shields.io/github/stars/atom-llm/atom)](https://github.com/atom-llm/atom)
+  - Paper: [Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving](https://arxiv.org/abs/2612.10091)
+  - Paper: [Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling](https://arxiv.org/abs/2612.10092)
+  - Paper: [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105)
+  - Paper: [I Told You Not To: Coding Agents Break Owner Rules They Can Still See](https://arxiv.org/abs/2612.09551) [![Static Badge](https://img.shields.io/badge/Model-blue)](https://huggingface.co/aideedamsyar/chaperone-qwen3-4b)
+  - Paper: [From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs](https://arxiv.org/abs/2612.09789)
+
+### Month Papers
+
+<details><summary>Month Papers</summary>
+
+- **[2026.12.05]**
+  - Paper: [QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](https://arxiv.org/abs/2612.08713) [![GitHub Repo stars](https://img.shields.io/github/stars/nguyenngocbaocmt02/QUILL)](https://github.com/nguyenngocbaocmt02/QUILL)
+  - Paper: [Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention](https://arxiv.org/abs/2612.08728) [![GitHub Repo stars](https://img.shields.io/github/stars/UpstageAI/FlashSDA)](https://github.com/UpstageAI/FlashSDA)
+  - Paper: [LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](https://arxiv.org/abs/2612.08874)
+  - Paper: [Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs](https://arxiv.org/abs/2612.09048) [![GitHub Repo stars](https://img.shields.io/github/stars/amy-77/Scale)](https://github.com/amy-77/Scale)
+  - Paper: [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://arxiv.org/abs/2612.08451) [![GitHub Repo stars](https://img.shields.io/github/stars/HolaYan/EffiMem_Code)](https://github.com/HolaYan/EffiMem_Code)
+  - Paper: [DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference](https://arxiv.org/abs/2612.08622) [![GitHub Repo stars](https://img.shields.io/github/stars/xiaoloongmeng/DAPC)](https://github.com/xiaoloongmeng/DAPC)
+  - Paper: [Agent-Controlled Visual Memory for Video Generation](https://arxiv.org/abs/2612.09161)
+  - Paper: [Long-Form Knowledge Graph-to-Text Generation](https://arxiv.org/abs/2612.09093)
+  - Paper: [EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation](https://arxiv.org/abs/2612.08518) [![GitHub Repo stars](https://img.shields.io/github/stars/Goya-ye/Everworld_main)](https://github.com/Goya-ye/Everworld_main)
+
+- **[2026.12.04]**
+  - Paper: [DeltaFlow: Extending Systolic Arrays from GEMM to Gated DeltaNet Attention](https://arxiv.org/abs/2612.06791) [![GitHub Repo stars](https://img.shields.io/github/stars/PercyHayes/DeltaFlow)](https://github.com/PercyHayes/DeltaFlow)
+  - Paper: [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005)
+  - Paper: [DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving](https://arxiv.org/abs/2612.07221)
+  - Paper: [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](https://arxiv.org/abs/2612.07388)
+  - Paper: [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395)
+  - Paper: [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](https://arxiv.org/abs/2612.07418)
+  - Paper: [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](https://arxiv.org/abs/2612.07603)
+  - Paper: [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](https://arxiv.org/abs/2612.06745) [![GitHub Repo stars](https://img.shields.io/github/stars/Collab-Gen/RoleMemo)](https://github.com/Collab-Gen/RoleMemo)
+  - Paper: [Beyond Source Records: Benchmarking Memory Control in LLM Agents](https://arxiv.org/abs/2612.06827)
+  - Paper: [ReMind: Selective Memory Access for Streaming Video Understanding](https://arxiv.org/abs/2612.07124)
+  - Paper: [EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization](https://arxiv.org/abs/2612.07317) [![GitHub Repo stars](https://img.shields.io/github/stars/Yisen-Feng/EpiSelect)](https://github.com/Yisen-Feng/EpiSelect)
+  - Paper: [PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding](https://arxiv.org/abs/2612.07981) [![GitHub Repo stars](https://img.shields.io/github/stars/AlfredLyu/PIVOT)](https://github.com/AlfredLyu/PIVOT)
+  - Paper: [How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation](https://arxiv.org/abs/2612.06975)
+  - Paper: [Multimodal Temporal Alignment for Video In-Context Learning](https://arxiv.org/abs/2612.07131)
+
+- **[2026.12.03]**
+  - Paper: [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818)
+  - Paper: [Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling](https://arxiv.org/abs/2612.05460)
+  - Paper: [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](https://arxiv.org/abs/2612.05572)
+  - Paper: [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](https://arxiv.org/abs/2612.05716)
+  - Paper: [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](https://arxiv.org/abs/2612.05921)
+  - Paper: [Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276) [![GitHub Repo stars](https://img.shields.io/github/stars/goombalab/ark)](https://github.com/goombalab/ark)
+  - Paper: [Async Attention](https://arxiv.org/abs/2612.13771)
+  - Paper: [LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents](https://arxiv.org/abs/2612.04831) [![GitHub Repo stars](https://img.shields.io/github/stars/LongmemOS/longmemos-benchmarks)](https://github.com/LongmemOS/longmemos-benchmarks)
+  - Paper: [Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning](https://arxiv.org/abs/2612.04928)
+  - Paper: [Mem-$\infty$: Test-time Evolving Memory Embedding Models](https://arxiv.org/abs/2612.05129)
+  - Paper: [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://arxiv.org/abs/2612.05164) [![GitHub Repo stars](https://img.shields.io/github/stars/xrose3159/GameStation)](https://github.com/xrose3159/GameStation)
+  - Paper: [REMAIN: Remembering Past the Context in Streaming Egocentric Video](https://arxiv.org/abs/2612.05562)
+  - Paper: [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](https://arxiv.org/abs/2612.05645)
+  - Paper: [NetHack+: A Configurable Environment for Long-Horizon Agent Research](https://arxiv.org/abs/2612.06161) [![GitHub Repo stars](https://img.shields.io/github/stars/liujonathan24/NetHack-hub)](https://github.com/liujonathan24/NetHack-hub)
+  - Paper: [Agent Memory Scaling Laws for Verified Trainium Kernel Generation](https://arxiv.org/abs/2612.04978)
+
+- **[2026.12.02]**
+  - Paper: [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](https://arxiv.org/abs/2612.02985)
+  - Paper: [DLA: Decomposed Latent Attention for Looped Language Models](https://arxiv.org/abs/2612.02990)
+  - Paper: [Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error](https://arxiv.org/abs/2612.03029)
+  - Paper: [Linear Attention Has Superlinear Capacity](https://arxiv.org/abs/2612.03155)
+  - Paper: [Far, Not Just Long: What Limits Long-Context Speculative Decoding](https://arxiv.org/abs/2612.03576)
+  - Paper: [Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907) [![GitHub Repo stars](https://img.shields.io/github/stars/zgcagi/Recurloop)](https://github.com/zgcagi/Recurloop)
+  - Paper: [Unwrite: Deleting Records from Linear Attention Memory without Replay](https://arxiv.org/abs/2612.04321) [![GitHub Repo stars](https://img.shields.io/github/stars/yihao-qiao/Unwrite)](https://github.com/yihao-qiao/Unwrite) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://yihao-qiao.github.io/Unwrite)
+  - Paper: [Lightning Context Parallel](https://arxiv.org/abs/2612.04363) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://a-r-r-o-w.github.io/lightning-context-parallel/)
+  - Paper: [Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models](https://arxiv.org/abs/2612.04683)
+  - Paper: [RACE: Rule-evolving Agentic Context Engineering](https://arxiv.org/abs/2612.03366)
+  - Paper: [LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jwbkim.github.io/longcontextvla/)
+  - Paper: [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](https://arxiv.org/abs/2612.03541)
+  - Paper: [LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training](https://arxiv.org/abs/2612.03679) [![GitHub Repo stars](https://img.shields.io/github/stars/dltmddbs100/LEAN)](https://github.com/dltmddbs100/LEAN)
+  - Paper: [DUNE: Keeping Derived Memories Consistent with Changing Facts](https://arxiv.org/abs/2612.03740)
+  - Paper: [StratEdit: Curbing Overthinking Across 8B-550B LLMs via <0.3% Static Weight Edits Without RL](https://arxiv.org/abs/2612.04220)
+  - Paper: [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) [![GitHub Repo stars](https://img.shields.io/github/stars/LegoX/ProgramGen)](https://github.com/LegoX/ProgramGen) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://programgen-public-docs.pages.dev)
+  - Paper: [Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction](https://arxiv.org/abs/2612.03183) [![GitHub Repo stars](https://img.shields.io/github/stars/sol0invictus/nanoScaling)](https://github.com/sol0invictus/nanoScaling) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://www.sunnyguha.com/blog/critical-sequence-length/)
+
+- **[2026.12.01]**
+  - Paper: [Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt](https://arxiv.org/abs/2612.00909) [![GitHub Repo stars](https://img.shields.io/github/stars/hriday1231/agent-kv-eviction)](https://github.com/hriday1231/agent-kv-eviction)
+  - Paper: [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](https://arxiv.org/abs/2612.00989)
+  - Paper: [AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k](https://arxiv.org/abs/2612.01233)
+  - Paper: [How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?](https://arxiv.org/abs/2612.01267) [![GitHub Repo stars](https://img.shields.io/github/stars/ckpassenger/hybrid-gdn-fla)](https://github.com/ckpassenger/hybrid-gdn-fla)
+  - Paper: [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](https://arxiv.org/abs/2612.01389) [![GitHub Repo stars](https://img.shields.io/github/stars/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization)](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization)
+  - Paper: [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](https://arxiv.org/abs/2612.01782)
+  - Paper: [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](https://arxiv.org/abs/2612.01823)
+  - Paper: [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](https://arxiv.org/abs/2612.01902)
+  - Paper: [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](https://arxiv.org/abs/2612.02036) [![GitHub Repo stars](https://img.shields.io/github/stars/Dao-AILab/sealkv-kv-quant-inference)](https://github.com/Dao-AILab/sealkv-kv-quant-inference)
+  - Paper: [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](https://arxiv.org/abs/2612.02368)
+  - Paper: [How Does Soft Context Compression Adapt to New Knowledge? Test-Time Refinement on Top of Supervised Training](https://arxiv.org/abs/2612.00825) [![GitHub Repo stars](https://img.shields.io/github/stars/Yuchi017/soft-compression-new-knowledge)](https://github.com/Yuchi017/soft-compression-new-knowledge)
+  - Paper: [From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation](https://arxiv.org/abs/2612.01078)
+  - Paper: [Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents](https://arxiv.org/abs/2612.01681) [![GitHub Repo stars](https://img.shields.io/github/stars/XMUDeepLIT/Self-Context)](https://github.com/XMUDeepLIT/Self-Context) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://self-context.github.io)
+  - Paper: [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](https://arxiv.org/abs/2612.01732)
+  - Paper: [Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos](https://arxiv.org/abs/2612.02863)
+
+- **[2026.11.30]**
+  - Paper: [PrefixChain: Compact Prefix Caching for Hybrid LLMs](https://arxiv.org/abs/2611.40264)
+  - Paper: [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](https://arxiv.org/abs/2611.40469)
+  - Paper: [A Shared Future-Attention Direction in Key Space for KV Cache Eviction](https://arxiv.org/abs/2611.40486)
+  - Paper: [Closing the Loop with Fixed-Point Self-Attention](https://arxiv.org/abs/2611.40535)
+  - Paper: [Explaining Length Extrapolation Across Attention Architectures](https://arxiv.org/abs/2611.40623)
+  - Paper: [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](https://arxiv.org/abs/2611.41127)
+  - Paper: [Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models](https://arxiv.org/abs/2611.41720)
+  - Paper: [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](https://arxiv.org/abs/2611.41874) [![GitHub Repo stars](https://img.shields.io/github/stars/llmsforall/millie-runtime)](https://github.com/llmsforall/millie-runtime)
+  - Paper: [LFM3 Technical Report](https://arxiv.org/abs/2612.00514) [![Static Badge](https://img.shields.io/badge/Model-blue)](https://huggingface.co/collections/LiquidAI/lfm3)
+  - Paper: [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](https://arxiv.org/abs/2612.00550)
+  - Paper: [Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness](https://arxiv.org/abs/2611.40368) [![GitHub Repo stars](https://img.shields.io/github/stars/HJSang/git-harness)](https://github.com/HJSang/git-harness)
+  - Paper: [StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation](https://arxiv.org/abs/2611.40451) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://colezwhy.github.io/statestream-page/)
+  - Paper: [EpiStream: Utility-Aware Temporal Abstraction for Dense-Action Streams](https://arxiv.org/abs/2611.40515) [![GitHub Repo stars](https://img.shields.io/github/stars/BryanTan0619/EpiStream)](https://github.com/BryanTan0619/EpiStream)
+  - Paper: [When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift](https://arxiv.org/abs/2611.40585)
+  - Paper: [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844)
+  - Paper: [LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant](https://arxiv.org/abs/2611.40933) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/LiveCue)
+  - Paper: [PRISM: A Personalized Dual-Memory Self-Evolving Framework](https://arxiv.org/abs/2611.41123)
+  - Paper: [AdaNav: Query-Adaptive Multi-Granularity Navigation for Long Document Understanding](https://arxiv.org/abs/2611.41129)
+  - Paper: [StreamDR: Benchmarking Deep Research on Streaming Video](https://arxiv.org/abs/2611.41405) [![GitHub Repo stars](https://img.shields.io/github/stars/DuowenC/StreamDR)](https://github.com/DuowenC/StreamDR)
+  - Paper: [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://shadow-weave.github.io/PMM/) [![GitHub Repo stars](https://img.shields.io/github/stars/Shadow-Weave/PMM)](https://github.com/Shadow-Weave/PMM)
+  - Paper: [SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation](https://arxiv.org/abs/2611.41420) [![GitHub Repo stars](https://img.shields.io/github/stars/xxyQwQ/SuffiCE)](https://github.com/xxyQwQ/SuffiCE)
+  - Paper: [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580) [![GitHub Repo stars](https://img.shields.io/github/stars/jshmshijh/OmniMemBench)](https://github.com/jshmshijh/OmniMemBench) [![Static Badge](https://img.shields.io/badge/Data-blue)](https://huggingface.co/datasets/jshmsjh/OmniMemBench)
+  - Paper: [FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work](https://arxiv.org/abs/2611.41685)
+  - Paper: [EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation](https://arxiv.org/abs/2612.00098) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://yfbacc.github.io/EvoMA/)
+  - Paper: [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](https://arxiv.org/abs/2611.41446) [![GitHub Repo stars](https://img.shields.io/github/stars/KAIST-Visual-AI-Group/ReSQue)](https://github.com/KAIST-Visual-AI-Group/ReSQue) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://resque-streaming-kv.github.io/)
+  - Paper: [Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](https://arxiv.org/abs/2611.40926)
+
+- **[2026.11.29]**
+  - Paper: [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](https://arxiv.org/abs/2611.39201)
+  - Paper: [MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477)
+  - Paper: [SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding](https://arxiv.org/abs/2611.39543)
+  - Paper: [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) [![GitHub Repo stars](https://img.shields.io/github/stars/ddshif/TALA)](https://github.com/ddshif/TALA)
+  - Paper: [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](https://arxiv.org/abs/2611.39751)
+  - Paper: [SparseWafer: Fast Dynamic Sparse Prefill on a Wafer-Scale Accelerator](https://arxiv.org/abs/2611.39931)
+  - Paper: [Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.40037) [![GitHub Repo stars](https://img.shields.io/github/stars/whucs21Mzy/loopahead)](https://github.com/whucs21Mzy/loopahead)
+  - Paper: [BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning](https://arxiv.org/abs/2611.39242)
+  - Paper: [SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding](https://arxiv.org/abs/2611.39323)
+  - Paper: [Think Before Watching: Planning to Select Frames for Video Understanding](https://arxiv.org/abs/2611.39331)
+  - Paper: [You Don't Need Long Context, You Need the Record](https://arxiv.org/abs/2611.39334)
+  - Paper: [Omni-modal Compression can be Surprisingly Simple](https://arxiv.org/abs/2611.39519) [![GitHub Repo stars](https://img.shields.io/github/stars/jerryliang24/Simple-Omni-Compression)](https://github.com/jerryliang24/Simple-Omni-Compression) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jerryliang24.github.io/SOC/)
+  - Paper: [Video models are in-context learners](https://arxiv.org/abs/2611.40122) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://video-in-context-learning.github.io)
+
+- **[2026.11.28]**
+  - Paper: [Direct access attention: associative recall at a fraction of the compute of softmax, linear attention and state-space models](https://arxiv.org/abs/2611.38402)
+  - Paper: [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](https://arxiv.org/abs/2611.38968) [![GitHub Repo stars](https://img.shields.io/github/stars/skytinstone/hybridquant)](https://github.com/skytinstone/hybridquant)
+  - Paper: [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](https://arxiv.org/abs/2611.39144) [![GitHub Repo stars](https://img.shields.io/github/stars/wrencanfly/ZenMargin)](https://github.com/wrencanfly/ZenMargin)
+  - Paper: [WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants](https://arxiv.org/abs/2611.38397)
+  - Paper: [ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies](https://arxiv.org/abs/2611.38435)
+  - Paper: [StreamDLM: Streaming Video Understanding with Diffusion Large Language Model](https://arxiv.org/abs/2611.38688) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://streamdlm.github.io/)
+  - Paper: [ReViM: Rethinking the Memory Lifecycle through Associative Memory and Experience Learning for Agentic Long Video Understanding](https://arxiv.org/abs/2611.38744)
+
+- **[2026.11.27]**
+  - Paper: [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](https://arxiv.org/abs/2611.36893)
+  - Paper: [SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services](https://arxiv.org/abs/2611.37527)
+  - Paper: [Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814)
+  - Paper: [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952) [![GitHub Repo stars](https://img.shields.io/github/stars/Tencent-Hunyuan/RiRoPE)](https://github.com/Tencent-Hunyuan/RiRoPE)
+  - Paper: [TesseraKV: KV Paging via Co-retrieval](https://arxiv.org/abs/2611.38220)
+  - Paper: [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273)
+  - Paper: [Sparse Attention with Entropy-Triggered KV Refresh](https://arxiv.org/abs/2611.38285)
+  - Paper: [Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget](https://arxiv.org/abs/2612.02487)
+  - Paper: [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988)
+  - Paper: [Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments](https://arxiv.org/abs/2611.37136)
+  - Paper: [MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization](https://arxiv.org/abs/2611.37442)
+  - Paper: [PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos](https://arxiv.org/abs/2611.37686) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](http://prep.insait.ai)
+  - Paper: [Native Scalable Memory Models with Transformers](https://arxiv.org/abs/2611.37432) [![GitHub Repo stars](https://img.shields.io/github/stars/hustvl/MeT)](https://github.com/hustvl/MeT) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://hustvl.github.io/MeT)
+  - Paper: [ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning](https://arxiv.org/abs/2611.37031)
+
+- **[2026.11.26]**
+  - Paper: [SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches](https://arxiv.org/abs/2611.35534)
+  - Paper: [Large Learning Rates Impair Length Generalization](https://arxiv.org/abs/2611.35584)
+  - Paper: [RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment](https://arxiv.org/abs/2611.35764)
+  - Paper: [A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal](https://arxiv.org/abs/2611.36044)
+  - Paper: [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424)
+  - Paper: [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567)
+  - Paper: [Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs](https://arxiv.org/abs/2612.04377)
+  - Paper: [VideoDispatch: Global Planning and Local Searching for Long Video Understanding](https://arxiv.org/abs/2611.35368)
+  - Paper: [Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs](https://arxiv.org/abs/2611.35456) [![GitHub Repo stars](https://img.shields.io/github/stars/armenjeddi/memryoshka)](https://github.com/armenjeddi/memryoshka)
+  - Paper: [VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding](https://arxiv.org/abs/2611.35465) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://wywywang.github.io/VideoNPC-demo)
+  - Paper: [LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control](https://arxiv.org/abs/2611.35645)
+  - Paper: [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707)
+  - Paper: [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](https://arxiv.org/abs/2611.35793) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mem-ttt.github.io/)
+  - Paper: [StreamWeave: Curating Multi-Timescale Visual Evidence for Streaming Video Understanding](https://arxiv.org/abs/2611.35833)
+  - Paper: [PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution](https://arxiv.org/abs/2611.36134)
+  - Paper: [Beyond Heuristics: Learning to Compress Visual Tokens for Video Large Language Models](https://arxiv.org/abs/2611.36139) [![GitHub Repo stars](https://img.shields.io/github/stars/xiaozhang79/COMPACT)](https://github.com/xiaozhang79/COMPACT)
+  - Paper: [Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models](https://arxiv.org/abs/2611.36401) [![GitHub Repo stars](https://img.shields.io/github/stars/Radmo3/memgate)](https://github.com/Radmo3/memgate)
+  - Paper: [Remembering with Foresight: Pseudo-Query Guided Memory for Streaming Video Understanding](https://arxiv.org/abs/2611.36475)
+  - Paper: [MMPact: Autonomous Multimodal Context Compaction for LLM Agents](https://arxiv.org/abs/2611.36644) [![GitHub Repo stars](https://img.shields.io/github/stars/UCSB-NLP-Chang/MMPact)](https://github.com/UCSB-NLP-Chang/MMPact)
+  - Paper: [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) [![GitHub Repo stars](https://img.shields.io/github/stars/Litong-Liu/MemRSI)](https://github.com/Litong-Liu/MemRSI)
+
 - **[2026.11.25]**
   - Paper: [State Space Attention: Learning Context-Dependent Memory Retention](https://arxiv.org/abs/2611.33625) [![GitHub Repo stars](https://img.shields.io/github/stars/Ege-Cakar/State-Space-Attention)](https://github.com/Ege-Cakar/State-Space-Attention)
   - Paper: [Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models](https://arxiv.org/abs/2611.33687)
@@ -233,10 +592,6 @@ If you find our repository and survey useful for your research, please consider 
   - Paper: [KaleidoKV: Rearranging Evidence for Efficient KV Cache Reuse in Offline RAG Inference](https://arxiv.org/abs/2611.19253)
   - Paper: [SMELL: Sparsity-aware Memory Efficient Federated Fine-tuning for Long-context LLMs](https://arxiv.org/abs/2611.19349)
   - Paper: [Read Boundaries in Agent Memory: Consistency, Completeness, and Repair](https://arxiv.org/abs/2611.19264)
-
-### Month Papers
-
-<details><summary>Month Papers</summary>
 
 - **[2026.11.13]**
   - Paper: [Bilateral Log-Linear Attention](https://arxiv.org/abs/2611.18974)
@@ -384,119 +739,6 @@ If you find our repository and survey useful for your research, please consider 
   - Paper: [Cache Locally, Recompute Selectively for Streaming Video Understanding](https://arxiv.org/abs/2610.29229)
   - Paper: [Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents](https://arxiv.org/abs/2610.29869)
   - Paper: [MemoryTax: The Bitter Lesson of Agent Memory](https://arxiv.org/abs/2610.29823)
-
-- **[2026.10.20]**
-  - Paper: [Scan or Index? Large Evidence Coverage, Answer Quality, and Cost in Long-Document RAG](https://arxiv.org/abs/2610.28957)
-  - Paper: [Cache Engineering for Agents](https://arxiv.org/abs/2610.28577) [![GitHub Repo stars](https://img.shields.io/github/stars/thu-nics/AKV)](https://github.com/thu-nics/AKV)
-  - Paper: [Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity](https://arxiv.org/abs/2610.28441) [![GitHub Repo stars](https://img.shields.io/github/stars/skylight-org/SSA-Paper-Code)](https://github.com/skylight-org/SSA-Paper-Code)
-  - Paper: [Harness Self-Evolution for Long-Horizon Terminal Agents](https://arxiv.org/abs/2610.27435)
-  - Paper: [Local Inference of LLMs on Long Contexts: A Data Systems Perspective](https://arxiv.org/abs/2610.28223)
-
-- **[2026.10.19]**
-  - Paper: [KEEP-Bench: Evaluating Evidence Preservation in Context Compression](https://arxiv.org/abs/2610.26827)
-  - Paper: [LEAPS: Long-context Evaluation of Adaptive Pattern Learning and State Tracking](https://arxiv.org/abs/2610.25919)
-  - Paper: [TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning](https://arxiv.org/abs/2610.26754) [![GitHub Repo stars](https://img.shields.io/github/stars/tokengate-models/TokenGate)](https://github.com/tokengate-models/TokenGate)
-  - Paper: [Kronecker Delta Rule for Long Context Linear Attention](https://arxiv.org/abs/2610.26834) [![GitHub Repo stars](https://img.shields.io/github/stars/NX-AI/KronLSTM)](https://github.com/NX-AI/KronLSTM)
-  - Paper: [MemT-1.0: Towards Memory-Native Evolution](https://arxiv.org/abs/2610.26825)
-
-- **[2026.10.18]**
-  - Paper: [DiaLong: Benchmarking Reminiscence in Long-Context Dialogues](https://arxiv.org/abs/2610.25463)
-  - Paper: [The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering](https://arxiv.org/abs/2610.26951) [![GitHub Repo stars](https://img.shields.io/github/stars/debobanerjee/LC-EBG)](https://github.com/debobanerjee/LC-EBG)
-  - Paper: [Improving the Expressive Power of Hybrid Sequence Models via Multi-Hop Retrieval](https://arxiv.org/abs/2610.25250)
-  - Paper: [Bud ContextCompact 2.0: Context Compaction for Agent Success and Accuracy with Small Language Models and Constrained Context Windows](https://arxiv.org/abs/2610.25516)
-  - Paper: [From Label Priors to Task Evidence: Efficient Long-Video Frame Selection via Bayesian GRPO](https://arxiv.org/abs/2610.25418)
-  - Paper: [MemBubble: Benchmarking How Agent Memory Shapes LLM Response Diversity](https://arxiv.org/abs/2610.25127)
-
-- **[2026.10.17]**
-  - Paper: [TideKV: Delayed KV Eviction via Layer-Wise Chunked Prefill for Memory-Efficient Long-Context LLM Inference](https://arxiv.org/abs/2610.24499)
-  - Paper: [HABIT-Bench: Evaluating Habit Induction from Longitudinal Weak Evidence in Agent Memory](https://arxiv.org/abs/2610.24520)
-
-- **[2026.10.16]**
-  - Paper: [Towards Looped Models Done Right, Part I: Topology, Input Injection, Recurrent-State Design](https://arxiv.org/abs/2610.23036) [![GitHub Repo stars](https://img.shields.io/github/stars/ifm-ai/xllm-loop)](https://github.com/ifm-ai/xllm-loop)
-  - Paper: [DLite: History-free Speculative Decoding for Agentic AI](https://arxiv.org/abs/2610.23787)
-
-- **[2026.10.15]**
-  - Paper: [GACC-Bench: Benchmarking Goal-Adaptive Context Compression Ability across Large Language Models](https://arxiv.org/abs/2610.21893)
-  - Paper: [Beyond Context Length: Characterising the Difficulty of Long-Context Reasoning](https://arxiv.org/abs/2610.22067)
-  - Paper: [DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction](https://arxiv.org/abs/2610.22130) [![GitHub Repo stars](https://img.shields.io/github/stars/AozhongZhang/DropKV)](https://github.com/AozhongZhang/DropKV)
-  - Paper: [Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries](https://arxiv.org/abs/2610.22273)
-  - Paper: [From Long Context to Selective Memory:A Survey of Memory-Centric Compression for Large Language Models](https://arxiv.org/abs/2610.21165)
-
-- **[2026.10.14]**
-  - Paper: [DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding](https://arxiv.org/abs/2610.19849)
-  - Paper: [Beyond State Capacity: Why Retrieval Breaks in Mamba](https://arxiv.org/abs/2610.19709) [![GitHub Repo stars](https://img.shields.io/github/stars/schwartz-lab-NLP/beyond_state_capacity)](https://github.com/schwartz-lab-NLP/beyond_state_capacity)
-  - Paper: [Cortex: Consolidating Context into Parametric Memory](https://arxiv.org/abs/2610.20399)
-  - Paper: [Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents](https://arxiv.org/abs/2610.20927) [![GitHub Repo stars](https://img.shields.io/github/stars/GuanghuiMin/sjc)](https://github.com/GuanghuiMin/sjc)
-  - Paper: [BizAgentBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business](https://arxiv.org/abs/2610.20424) [![GitHub Repo stars](https://img.shields.io/github/stars/ant-intl/BizAgentBench)](https://github.com/ant-intl/BizAgentBench)
-
-- **[2026.10.13]**
-  - Paper: [VideoJev: System One Model for Video Understanding and Interaction](https://arxiv.org/abs/2610.18615) [![GitHub Repo stars](https://img.shields.io/github/stars/MCG-NJU/VideoJev)](https://github.com/MCG-NJU/VideoJev) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/VideoJev/)
-  - Paper: [DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning](https://arxiv.org/abs/2610.18862) [![GitHub Repo stars](https://img.shields.io/github/stars/leoluolol/DoubtLess)](https://github.com/leoluolol/DoubtLess)
-  - Paper: [Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents](https://arxiv.org/abs/2610.18784) [![GitHub Repo stars](https://img.shields.io/github/stars/Ethannju/carryon)](https://github.com/Ethannju/carryon) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://ethannju.github.io/carryon)
-  - Paper: [FrameScout: Scouting Query-Relevant Frames for Long Video Understanding](https://arxiv.org/abs/2610.23975) [![GitHub Repo stars](https://img.shields.io/github/stars/Hubert-1102/FrameScout)](https://github.com/Hubert-1102/FrameScout)
-  - Paper: [Joint Subspace Sparse Attention for Efficient Long-Context Decoding](https://arxiv.org/abs/2610.19026)
-
-- **[2026.10.12]**
-  - Paper: [FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation](https://arxiv.org/abs/2610.17191) [![GitHub Repo stars](https://img.shields.io/github/stars/zekun-shi/freesolo)](https://github.com/zekun-shi/freesolo)
-  - Paper: [Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding](https://arxiv.org/abs/2610.16118) [![GitHub Repo stars](https://img.shields.io/github/stars/ZelD0n/framepack-U)](https://github.com/ZelD0n/framepack-U) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://zeld0n.github.io/framepack-U/)
-
-- **[2026.10.11]**
-  - Paper: [History Replays Itself: Unleashing Long-Context Capability in Linear Attention](https://arxiv.org/abs/2610.15715) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://nanboli.github.io/notebank-page)
-  - Paper: [Apertus 1.5: From Open Text Models to Open Multimodal Reasoners](https://arxiv.org/abs/2610.15542)
-
-- **[2026.10.10]**
-  - Paper: [SPARE: Shared Perception and Adaptive Retrieval of Evidence for Streaming Video Understanding](https://arxiv.org/abs/2610.14671)
-  - Paper: [SAFE-KV: Causal Suffix Repair for Behavior-Preserving Non-Prefix KV Cache Reuse in RAG](https://arxiv.org/abs/2610.15186) [![GitHub Repo stars](https://img.shields.io/github/stars/XingjianZhang-dev/safe-kv)](https://github.com/XingjianZhang-dev/safe-kv)
-  - Paper: [KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization](https://arxiv.org/abs/2610.14448)
-
-- **[2026.10.09]**
-  - Paper: [Constructing Pareto Frontiers of Optimal Reasoning Termination Methods for Overthinking in Reasoning Models](https://arxiv.org/abs/2610.13570)
-  - Paper: [REMORY: Learning Residual Memory for Context Compaction](https://arxiv.org/abs/2610.11287) [![GitHub Repo stars](https://img.shields.io/github/stars/1ring2rta/Remory)](https://github.com/1ring2rta/Remory)
-
-- **[2026.10.08]**
-  - Paper: [FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?](https://arxiv.org/abs/2610.12427)
-  - Paper: [From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-Term Dialogue](https://arxiv.org/abs/2610.11314) [![GitHub Repo stars](https://img.shields.io/github/stars/Silent-Rain02/CogMem)](https://github.com/Silent-Rain02/CogMem)
-  - Paper: [Thinking Inertia: LLMs Keep Thinking When Told Not To](https://arxiv.org/abs/2610.11765) [![GitHub Repo stars](https://img.shields.io/github/stars/thinking-inertia/code)](https://github.com/thinking-inertia/code) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thinking-inertia.github.io)
-  - Paper: [V-CoLA: Vision Token Compression with Linear Attention](https://arxiv.org/abs/2610.11251)
-
-- **[2026.10.07]**
-  - Paper: [VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding](https://arxiv.org/abs/2610.10183)
-  - Paper: [Mechanics of Long-Context Hybrid Models Part 1.1: From Hybrid Attention to Hybrid Position](https://arxiv.org/abs/2610.10114)
-
-- **[2026.10.06]**
-  - Paper: [UNREAL: Unifying Retrieval and Long-Context with a Single Model](https://arxiv.org/abs/2610.08463)
-
-- **[2026.10.05]**
-  - Paper: [ReMem: Streaming Video Understanding With Long Context Retention](https://arxiv.org/abs/2610.05940)
-  - Paper: [Behavior-Preserving KV Cache Compression](https://arxiv.org/abs/2610.06479)
-  - Paper: [Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/abs/2610.06597)
-
-- **[2026.10.03]**
-  - Paper: [WavePrune: One period is often enough for RoPE](https://arxiv.org/abs/2610.06963) [![GitHub Repo stars](https://img.shields.io/github/stars/ducatiqwq/WavePrune)](https://github.com/ducatiqwq/WavePrune)
-  - Paper: [Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency](https://arxiv.org/abs/2610.04318)
-
-- **[2026.10.02]**
-  - Paper: [LongSocialBench: Do Long-Context LLMs Understand Online Discussion Threads?](https://arxiv.org/abs/2610.04118)
-
-- **[2026.10.01]**
-  - Paper: [OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction](https://arxiv.org/abs/2610.01762) [![GitHub Repo stars](https://img.shields.io/github/stars/MCG-NJU/OneStreamer)](https://github.com/MCG-NJU/OneStreamer) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://mcg-nju.github.io/OneStreamer/)
-  - Paper: [How Much Can Language Models Gain from Test-Time Computation?](https://arxiv.org/abs/2610.01110)
-
-- **[2026.09.30]**
-  - Paper: [ReLiveGym: Evaluating Long-Lived Agents over Weeks of Replayed Reality](https://arxiv.org/abs/2610.00710) [![GitHub Repo stars](https://img.shields.io/github/stars/SaharaLabsAI/ReLiveGym)](https://github.com/SaharaLabsAI/ReLiveGym)
-  - Paper: [RoPE at the End of Its Rope? Theory, Diagnosis, and Mitigation of Long-Context Failures](https://arxiv.org/abs/2609.39929)
-  - Paper: [Persistent Context Graphs for Efficient Memory Compaction in LLM Agents](https://arxiv.org/abs/2609.40118)
-  - Paper: [SparseEngine: Sparse-First Inference Engine](https://arxiv.org/abs/2609.39068) [![GitHub Repo stars](https://img.shields.io/github/stars/CURRENTF/SparseEngine)](https://github.com/CURRENTF/SparseEngine)
-  - Paper: [Switching Linear Attention](https://arxiv.org/abs/2609.39034) [![GitHub Repo stars](https://img.shields.io/github/stars/lindermanlab/switching-linear-attention)](https://github.com/lindermanlab/switching-linear-attention)
-
-- **[2026.09.29]**
-  - Paper: [LongHarness Bench: Stress-Testing Language Model Harnesses for Long-Context Reasoning](https://arxiv.org/abs/2609.38137)
-  - Paper: [Triadic Linear Attention: Three-Dimensional Recurrent States for Long-Context Sequence Modeling](https://arxiv.org/abs/2609.36529) [![GitHub Repo stars](https://img.shields.io/github/stars/OliverSieberling/TriadicLinearAttention)](https://github.com/OliverSieberling/TriadicLinearAttention)
-  - Paper: [PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence](https://arxiv.org/abs/2609.37712)
-  - Paper: [Beyond the Timeline: Augmenting Long-Video Memory with Grounded Entity Biographies](https://arxiv.org/abs/2609.38155) [![GitHub Repo stars](https://img.shields.io/github/stars/rhfeiyang/GEB)](https://github.com/rhfeiyang/GEB)
-  - Paper: [WUSH-KV: KV Cache Quantization with Data-Adaptive Transforms](https://arxiv.org/abs/2609.38121)
-  - Paper: [APM-Bench: Benchmarking Cross-session Persistent Memory for Egocentric Streaming Video Assistants](https://arxiv.org/abs/2609.37559) [![GitHub Repo stars](https://img.shields.io/github/stars/Jianguo-Huang11/APM-Bench)](https://github.com/Jianguo-Huang11/APM-Bench)
-  - Paper: [VideoLoop: Looped Working Memory Against Semantic Thrashing in Long-Form Video Agents](https://arxiv.org/abs/2609.38119)
 
 </details>
 

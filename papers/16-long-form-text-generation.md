@@ -45,6 +45,12 @@
 
 18. [**Shared Worlds, Private Minds: Structured Memory for Long-Form Writing as World Creation.**](https://arxiv.org/abs/2609.32401) _Qiuyu Tian, Xiaowen Gu, Hang Su, Jianghan Chao, Haojie Yin, Fan Guo, Xin Zhang, Jinjing Shen, Ewing Luo, Youyong Kong, Yingce Xia, Zequn Liu._ Arxiv 2026.
 
+19. [**Long-Form Knowledge Graph-to-Text Generation.**](https://arxiv.org/abs/2612.09093) _Elena Chistova, Ilya Sochenkov, Ivan Smirnov._ Arxiv 2026.
+
+20. [**Stepwise Semantic Uncertainty in Long-Form Language Generation.**](https://arxiv.org/abs/2612.16743) _Laetitia S. Frost, Eyke Hüllermeier, Alireza Javanmardi._ Arxiv 2026.
+
+21. [**Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling.**](https://arxiv.org/abs/2612.21802) _Chen Zhao, Yahui Zhao, Hongyu Li, Qilong Huang, Daqin Chen, Zhuoliang Kang, Xiaoming Wei, Ying Tai._ Arxiv 2026.
+
 #### 16.2 Training / Preference / RL for Long Generation
 
 1. [**Language Models can Self-Lengthen to Generate Long Texts.**](https://arxiv.org/abs/2410.23933) _Shanghaoran Quan, Tianyi Tang, Bowen Yu, An Yang, Dayiheng Liu, Bofei Gao, Jianhong Tu, Yichang Zhang, Jingren Zhou, Junyang Lin._ Arxiv 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Self-Lengthen)](https://github.com/QwenLM/Self-Lengthen)

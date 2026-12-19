@@ -464,6 +464,12 @@
 
 51. [**EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams.**](https://arxiv.org/abs/2611.25849) _Zhengru Fang, Zehao Liu, Mingyu Tsoi, Yaoyu Zhu, Junlong Li, Fengmao Lv, Sijie Cheng, Yuanliang Sun, Fang Yang, Jun Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/egowitness/EgoWitness)](https://github.com/egowitness/EgoWitness) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://egowitness.github.io/)
 
+52. [**StreamDR: Benchmarking Deep Research on Streaming Video.**](https://arxiv.org/abs/2611.41405) _Duowen Chen, Xudong Xie, Teng Yihua, Jihao Wu, Minghui Liao, Dandan Tu, Yan Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/DuowenC/StreamDR)](https://github.com/DuowenC/StreamDR)
+
+53. [**From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs.**](https://arxiv.org/abs/2612.09789) _Meng Luo, Zikang Zhou, Shanqing Xu, Shize Zhang, Bobo Li, Hao Fei, Mong-Li Lee, Wynne Hsu._ NeurIPS 2026.
+
+54. [**Learning to Reason over Long-Horizon Personal Visual Data.**](https://arxiv.org/abs/2612.15482) _Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thaoshibe.github.io/multimodal-personal-agent/)
+
 #### 18.3 Agentic Long-Horizon Benchmarks
 
 1. [**Watching, Reasoning, and Searching: A Video Deep Research Benchmark on Open Web for Agentic Video Reasoning.**](https://arxiv.org/abs/2601.06943) _Chengwen Liu, Xiaomin Yu, Zhuoyue Chang, Zhe Huang, Shuo Zhang, Heng Lian, Kunyi Wang, Rui Xu, Sen Hu, Jianheng Hou, Hao Peng, Chengwei Qin, Xiaobin Hu, Hong Peng, Ronghao Chen, Huacan Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/QuantaAlpha/VideoDR-Benchmark)](https://github.com/QuantaAlpha/VideoDR-Benchmark)
@@ -568,6 +574,38 @@
 
 51. [**EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams.**](https://arxiv.org/abs/2611.34400) _Wei Chen, Xiaodong Lu, Weihao Shen, Gongxun Li, Xingyu Guo, Qihang Sun, Fuwei Zhang, Zhao Zhang, Yikun Ban, Shuang Li, Deqing Wang, Fuzhen Zhuang._ Arxiv 2026.
 
+52. [**LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control.**](https://arxiv.org/abs/2611.35645) _Ye Hu, Jiawei Wang._ Arxiv 2026.
+
+53. [**PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution.**](https://arxiv.org/abs/2611.36134) _Lang Cao, Hanbing Liu._ Arxiv 2026.
+
+54. [**Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments.**](https://arxiv.org/abs/2611.37136) _Qiyi Wang, Weigao Sun, Junpeng Zhao, Keda Li, Junhan Shi, Xiao Lin, Yiran Zhong, Zifeng Cheng, Zhiwei Jiang, Qing Gu, Steven Hoi._ Arxiv 2026.
+
+55. [**WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants.**](https://arxiv.org/abs/2611.38397) _Amir Mousavi, Leslie Neely, John Davis, John Quarles._ Arxiv 2026.
+
+56. [**JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces.**](https://arxiv.org/abs/2611.40844) _Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, Liangwei Yang, Zechen Li, Yuchen Wu, Haozhen Zhang, Yu Wang, Yuanchen Bei, Yue Zhou, Siqi Zhu, Henry Peng Zou, Jiahong Liu, Xinni Zhang, Paul Martin, Joseph Marvin Imperial, Yuyang Luo, Xiongxiao Xu, Baixiang Huang, Shanglin Wu, Lucas Resck, Yibo Wang, Yuqing Liu, Langzhou He, Chengze Li, Yuxin Tian, Kening Zheng, Enze Ma, et al.._ NeurIPS 2026.
+
+57. [**OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory.**](https://arxiv.org/abs/2611.41580) _Junhan Shi, Qiyi Wang, Zhenning Shi, Xiongwei Wu, Ming Ma, Baoqi Pei, Yong Jiang, Qing Li, Weigao Sun, Yiran Zhong, Steven Hoi._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/jshmshijh/OmniMemBench)](https://github.com/jshmshijh/OmniMemBench) [![Static Badge](https://img.shields.io/badge/Data-blue)](https://huggingface.co/datasets/jshmsjh/OmniMemBench)
+
+58. [**FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work.**](https://arxiv.org/abs/2611.41685) _Zheng Jiang, Fang Niu, Yong Yan, Fangzhou Xiong, Xinjie Lin, Yuzhao Peng, Deyao Hong, Houde Qian, Huan-ang Gao, Lifeng Sun._ Arxiv 2026.
+
+59. [**GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games.**](https://arxiv.org/abs/2612.05164) _Xiaoran Shang, Zhenyu Wu, Zonglin Li, Tianyao Cai, Qizhi Pei, Jinjie Gu, Feng Zhao, Lijun Wu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xrose3159/GameStation)](https://github.com/xrose3159/GameStation)
+
+60. [**NetHack+: A Configurable Environment for Long-Horizon Agent Research.**](https://arxiv.org/abs/2612.06161) _Jonathan Liu, Alex L. Zhang, Seth Karten._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/liujonathan24/NetHack-hub)](https://github.com/liujonathan24/NetHack-hub)
+
+61. [**Beyond Source Records: Benchmarking Memory Control in LLM Agents.**](https://arxiv.org/abs/2612.06827) _Xuewen Wang, Ziao Chen, Jiaying Lei, Zhengyang Lu, Qianhong Wen, Junhao Chen, Qiang Huang, Rui Qian, Sizhu Wu._ Arxiv 2026.
+
+62. [**DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?.**](https://arxiv.org/abs/2612.10884) _Dongyang Fan, Alex Gronskiy, JP Vasseur, Besmira Nushi._ Arxiv 2026.
+
+63. [**Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It.**](https://arxiv.org/abs/2612.11030) _Haoyu Wang, Zhiyu Yang, Zhen Wang, Hanqing Wang, Kaichen Huang, Shuo Wang, Bo An._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/R0k1e/vendor-onboarding)](https://github.com/R0k1e/vendor-onboarding)
+
+64. [**CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents.**](https://arxiv.org/abs/2612.15367) _Jinhao Chen, Xinyu Li, Qinyi Jiang, Tianyu Wo._ AAAI 2027.
+
+65. [**Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents.**](https://arxiv.org/abs/2612.18117) _Chenyu Wang, Junkai Chen, Zhongkai Xue, Zhetao Guo, Shu Wu._ AAAI 2027. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://beyond-recall.github.io/)
+
+66. [**LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation.**](https://arxiv.org/abs/2612.26010) _Ruichao Mao, Teng Guo, Zhihao Liao, Hanxiu Chen, Zhou Fang, Hao Wang, Binghui Dong, Kui Liu, Zhubin Gu, Xingmin Zhu._ Arxiv 2026.
+
+67. [**Ageval: Composable and Durable Framework for Evaluating Long-Running Agents.**](https://arxiv.org/abs/2612.28044) _Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ZJU-REAL/ageval)](https://github.com/ZJU-REAL/ageval) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://zju-real.github.io/ageval/en/)
+
 #### 18.4 Long Reasoning / Long Generation Benchmarks
 
 1. [**Lost-in-the-Middle in Long-Text Generation: Synthetic Dataset, Evaluation Framework, and Mitigation.**](https://arxiv.org/abs/2503.06868) _Junhao Zhang, Richong Zhang, Fanshuang Kong, Ziyang Miao, Yanhan Ye, Yaowei Zheng._ Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/OnlyAR/RAL-Writer)](https://github.com/OnlyAR/RAL-Writer)
@@ -622,3 +660,5 @@
 11. [**Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load.**](https://arxiv.org/abs/2610.36095) _Hennadii Kutomanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kutomanovhennadii/instruction-capacity)](https://github.com/kutomanovhennadii/instruction-capacity)
 
 12. [**Degradation of Language Models under Controlled Load: Synchronization, Rule Execution and Misfires on the Background.**](https://arxiv.org/abs/2611.27404) _Hennadii Kutomanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kutomanovhennadii/instruction-capacity)](https://github.com/kutomanovhennadii/instruction-capacity)
+
+13. [**From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation.**](https://arxiv.org/abs/2612.01078) _Jiyang Guan, Zhixuan Chu, Yong Xie, Jialing Tao, Hui Xue, Kui Ren._ Arxiv 2026.

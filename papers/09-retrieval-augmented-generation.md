@@ -112,6 +112,8 @@
 
 13. [**RRM: Experience-Driven Reflective Retrieval Memory for Long-Horizon Multimodal Reasoning.**](https://arxiv.org/abs/2607.28156) _Jingxiang Fan, Junbao Zhuo, Bochao Zou._ Arxiv 2026.
 
+14. [**CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval.**](https://arxiv.org/abs/2612.14996) _Yucan Guo, Saiping Guan, Miao Su, Long Bai, Zhongni Hou, Yufei Zhang, Xiaolong Jin, Jiafeng Guo, Xueqi Cheng._ Arxiv 2026.
+
 #### 9.4 RAG Pipelines: Chunk Caches & KV Reuse
 
 1. [**Attendre: Wait To Attend By Retrieval With Evicted Queries in Memory-Based Transformers for Long Context Processing.**](https://arxiv.org/abs/2401.04881) _Zi Yang, Nan Hua._ Arxiv 2024.
@@ -198,6 +200,8 @@
 32. [**LMEG-Doc: Layout-Grounded Multi-View Evidence Graphs for Multimodal Long-Document Retrieval.**](https://arxiv.org/abs/2611.18901) _Changcheng Fu, Xiao Liu, Qi Yu, Yage Wang, Derek Young, Giri Iyengar._ Arxiv 2026.
 
 33. [**Structure-Exploiting Hierarchical Retrieval for Long Narrative Documents: A Precision-Oriented Alternative to Learned Abstraction Trees.**](https://arxiv.org/abs/2611.29966) _Rohit Singh, Nathaniel Weems._ Arxiv 2026.
+
+34. [**J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking.**](https://arxiv.org/abs/2612.29110) _Minghan Li, Eric Gaussier._ ECIR 2027.
 
 #### 9.6 RAG Surveys & Evaluation
 

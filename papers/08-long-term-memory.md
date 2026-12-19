@@ -40,6 +40,12 @@
 
 15. [**ChronoDossier: Long-Form Personas as Temporal Memory Representations.**](https://arxiv.org/abs/2611.25407) _Noah Sturgill, Jinho D. Choi._ Arxiv 2026.
 
+16. [**Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge.**](https://arxiv.org/abs/2612.03541) _Jiajun Zhu, Kai Zhang, Yalong He, Meikai Bao, Ye Liu, Renyu Zhu, Runze Wu._ Arxiv 2026.
+
+17. [**Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems.**](https://arxiv.org/abs/2612.06745) _Rongsheng Zhang, Ruofan Hu, Weijie Chen, Jiji Tang, Shengyang Xu, Junnan Ren, Tangjie Lv, Tao Jin, Zhou Zhao._ EMNLP 2026 Findings. [![GitHub Repo stars](https://img.shields.io/github/stars/Collab-Gen/RoleMemo)](https://github.com/Collab-Gen/RoleMemo)
+
+18. [**Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents.**](https://arxiv.org/abs/2612.14626) _Qixuan Sun, Yue Que, Bowei He, Li Yifei, Wenchang Situ, Dihang Yang, Qinglong Yang, Jin Guo, Chen Ma._ Arxiv 2026.
+
 #### 8.2 Parametric, Augmented & Hierarchical Memory
 
 1. [**Unleashing Infinite-Length Input Capacity for Large-scale Language Models with Self-Controlled Memory System.**](https://arxiv.org/abs/2304.13343) _Xinnian Liang, Bing Wang, Hui Huang, Shuangzhi Wu, Peihao Wu, Lu Lu, Zejun Ma, Zhoujun Li._ Arxiv 2023. [![GitHub Repo stars](https://img.shields.io/github/stars/wbbeyourself/SCM4LLMs)](https://github.com/wbbeyourself/SCM4LLMs)
@@ -100,6 +106,12 @@
 28. [**Instant Weight-Space Consolidation for Long-Term Memory in LLMs.**](https://arxiv.org/abs/2611.20759) _Manan Suri, Dinesh Manocha._ Arxiv 2026.
 
 29. [**MemOnce: A Scalable Memory Architecture for Large Language Models.**](https://arxiv.org/abs/2611.27973) _Chang Nie, Chaoyou Fu, Songlin Liu, Yiqing Hu, Caifeng Shan._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://clare-nie.github.io/MemOnce)
+
+30. [**PRISM: A Personalized Dual-Memory Self-Evolving Framework.**](https://arxiv.org/abs/2611.41123) _Qijia Zhuang, Xueming Han, Jiaheng Liu, Yuyao Zhang, Fanyu Meng, Junlan Feng, Yuxiang Ren._ Arxiv 2026.
+
+31. [**Mem-$\infty$: Test-time Evolving Memory Embedding Models.**](https://arxiv.org/abs/2612.05129) _Guibin Zhang, Chuanrui Hu, Yafeng Deng, Shuicheng Yan._ Arxiv 2026.
+
+32. [**Fast Weight External Memory.**](https://arxiv.org/abs/2612.27029) _Samuel Yuan, Hongning Wang, Kaku Benti._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM)](https://github.com/sdkyuanpanda/FWEM)
 
 #### 8.3 Agentic & Working Memory
 
@@ -242,3 +254,41 @@
 69. [**MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management.**](https://arxiv.org/abs/2611.26427) _Xuyang Liu, Chenwen Lu, Junxi Wang, Siyu Ren, Xinying Lin, Siteng Huang, Hongli Sun, Linfeng Zhang, Honggang Chen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xuyang-liu16/MemFolder)](https://github.com/xuyang-liu16/MemFolder)
 
 70. [**Leto: Utility-Centric Agent Memory.**](https://arxiv.org/abs/2611.33005) _Shuguang Chen, Salman Paracha._ Arxiv 2026.
+
+71. [**TIMA: Test-Time Internalization for Agentic Memory.**](https://arxiv.org/abs/2611.35707) _Xiaohang Sui, Yongjian Fu, Yizhe Zhao, Sheng Yue, Ju Ren._ Arxiv 2026.
+
+72. [**Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models.**](https://arxiv.org/abs/2611.36401) _Radhika Motwani._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Radmo3/memgate)](https://github.com/Radmo3/memgate)
+
+73. [**MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution.**](https://arxiv.org/abs/2611.36706) _Litong Liu, Tianxin Wei, Yuanchen Bei, Sikai Cheng, Xuying Ning, Zihao Li, Zhining Liu, Jiaru Zou, Haonan Wang, Zhenrui Yue, Dongqi Fu, Jianhui Sun, Haixu Ma, Yao Zhang, Qifei Wang, Ruiyi Li, Serena Li, Xiangjun Fan, Bo Peng, Weiwei Li, Lizhu Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Litong-Liu/MemRSI)](https://github.com/Litong-Liu/MemRSI)
+
+74. [**MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization.**](https://arxiv.org/abs/2611.37442) _Rui Ding, Yuren Mao, Yunjun Gao._ Arxiv 2026.
+
+75. [**When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift.**](https://arxiv.org/abs/2611.40585) _Dawei Ren, Yan Zhang._ Arxiv 2026.
+
+76. [**DUNE: Keeping Derived Memories Consistent with Changing Facts.**](https://arxiv.org/abs/2612.03740) _Kexin Ma, Meng Zhang, Shenglin Chen, Changwu Zhang, Shixuan Liu, Ruochun Jin._ Arxiv 2026.
+
+77. [**LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents.**](https://arxiv.org/abs/2612.04831) _Yi Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/LongmemOS/longmemos-benchmarks)](https://github.com/LongmemOS/longmemos-benchmarks)
+
+78. [**E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries.**](https://arxiv.org/abs/2612.05645) _Haoyue Zhang, Zeyu Liu, Jinghe Zhao, Hualei Zhang, Jie Zhang, Song Guo._ Arxiv 2026.
+
+79. [**Agent Memory Scaling Laws for Verified Trainium Kernel Generation.**](https://arxiv.org/abs/2612.04978) _Simran Kaur, Evan Becker, Benjamin Bowman, Aditya Golatkar, Alessandro Achille, Wei Xia, Stefano Soatto._ Arxiv 2026.
+
+80. [**EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization.**](https://arxiv.org/abs/2612.08451) _Hongjun Liu, Shuyu Chen, Kaiser Sun, Ruohao Li, Chen Zhao._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/HolaYan/EffiMem_Code)](https://github.com/HolaYan/EffiMem_Code)
+
+81. [**Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents.**](https://arxiv.org/abs/2612.10320) _Zhenyu Lei, Jundong Li._ Arxiv 2026.
+
+82. [**FlashMEM: Bridging Agent Memory and Efficient LLM Inference.**](https://arxiv.org/abs/2612.11982) _Huanming Shen, Mengyao Xu, Jiahao Wang, Yifan Zhang, Hongtao Chen, Chen Lin, Peilin LI, Ziwei Yuan, Yongwei Wu, Mingxing Zhang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kvcache-ai/FlashMEM)](https://github.com/kvcache-ai/FlashMEM)
+
+83. [**Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies.**](https://arxiv.org/abs/2612.14093) _Chandan Rajah._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/crajah/post-graph-rag)](https://github.com/crajah/post-graph-rag) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://crajah.github.io/post-graph-rag/)
+
+84. [**Learning to Write Contextualized Visual Memories for Personal AI Agents.**](https://arxiv.org/abs/2612.15489) _Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thaoshibe.github.io/multimodal-personal-agent/)
+
+85. [**WorkMem: Evolving Workspace Memory for Long-Horizon Agents.**](https://arxiv.org/abs/2612.20547) _Zirui Tang, Le Zhou, Qinya Li, Xuanhe Zhou, Fan Wu._ Arxiv 2026.
+
+86. [**MemForage: Learning to Forage in Structured Memory via Reinforcement Learning.**](https://arxiv.org/abs/2612.23512) _Naen Xu, Wanqing Cui, Yibo Hu, Shixin Hong, Hengyu An, Meiguang Jin, Junfeng Ma, Chunyi Zhou, Yuyuan Li, Tianyu Du._ AAAI 2027.
+
+87. [**CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers.**](https://arxiv.org/abs/2612.24625) _Enhao Huang, Kaichun Hu, Yiming Li, Mengze Hong, Di Jiang, Wangze Ni, Zhan Qin, Kui Ren._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/EonHao/CertMem)](https://github.com/EonHao/CertMem)
+
+88. [**Memory Enables Continual Improvement of Biomedical AI Agents.**](https://arxiv.org/abs/2612.24873) _Chen Jin, Kexin Xu, Hossein A. Rahmani, Mozhgan Saeidi, Colleen McGregor, Chloe Hyun-Jung Lee, David Fawkner-Corbett, Chaeeun Lee, Meng Zhou, Liqun Zhao, Jamie Albert Park, Yishu Malhotra, Amrutha Saseendran, Emine Yilmaz, Dino Oglic, Tom Diethe, Chris Rands, Sergio Arredondo, Greet De Baets, Daniel Muthas, Daniel J. B. Marks, Daniel C. Alexander, Mihaela van der Schaar, Agne Antanaviciute, Ryutaro Tanno, Philip Teare._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://astrazeneca.github.io/dime-web/)
+
+89. [**MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management.**](https://arxiv.org/abs/2612.29028) _Yukai Wu, Yunpeng Huan, Shuai Zheng, Hongguang Zhu, Zhenfeng Zhu, Chuangchuang Tan, Yao Zhao, Kunlun He._ Arxiv 2026.
