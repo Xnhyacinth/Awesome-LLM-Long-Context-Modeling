@@ -143,6 +143,7 @@ If you find our repository and survey useful for your research, please consider 
   - Paper: [Fast Weight External Memory](https://arxiv.org/abs/2612.27029) [![GitHub Repo stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM)](https://github.com/sdkyuanpanda/FWEM)
   - Paper: [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://arxiv.org/abs/2612.26075) [![GitHub Repo stars](https://img.shields.io/github/stars/PolyU-VCLab/StreamDuo)](https://github.com/PolyU-VCLab/StreamDuo) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://polyu-vclab.github.io/StreamDuo-page/)
   - Paper: [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](https://arxiv.org/abs/2612.26210) [![GitHub Repo stars](https://img.shields.io/github/stars/Visionary-Laboratory/SceneCompiler)](https://github.com/Visionary-Laboratory/SceneCompiler) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://visionary-laboratory.github.io/SceneCompiler/)
+  - Paper: [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) [![GitHub Repo stars](https://img.shields.io/github/stars/Danielxu0208/EviLoom)](https://github.com/Danielxu0208/EviLoom)
 
 - **[2026.12.15]**
   - Paper: [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651)
