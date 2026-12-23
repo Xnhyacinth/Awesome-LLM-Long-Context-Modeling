@@ -23,25 +23,15 @@ The CI workflow `.github/workflows/pr-check.yml` runs Markdown lint and README s
 - There is no build system or test suite; most work is Markdown editing.
 - Add new papers surgically. Do not rewrite nearby content unless required to fix numbering or date grouping.
 
-## Paper Update Workflow
+## Adding a paper
 
-When adding a new paper:
-
-1. Read the arXiv abstract page first to get:
-   - exact title
-   - full author list
-   - arXiv `v1` submission date
-   - conference status if explicitly stated
-2. Search for:
-   - official GitHub repository
-   - official project homepage
-3. Update in these places:
-   - `README.md` → `## 📢 News` (by arXiv v1 date)
-   - the best-matching chapter file under `papers/` (append at end of the target subsection)
-   - if you add a new subsection heading (`####` / `#####`), also update the `<!-- chapter-toc -->` block at the top of that chapter file
-   - if you add a new top-level chapter (rare), also update Contents and the Papers chapter groups in `README.md`
-4. Keep numbering continuous inside the target subsection.
-5. Do not change existing items except for necessary numbering, date-group cleanup, or obvious formatting fixes.
+Verify the exact title, author list and arXiv v1 date from the abstract page.
+Check official repository and homepage links. Record conference status only
+when explicitly supported. Update README News by v1 date and append to the
+matching chapter subsection with continuous numbering. For a new subsection
+update its chapter TOC. For a new chapter update both README Contents and
+Papers groups. Preserve existing entries except necessary renumbering,
+date-group cleanup or obvious formatting fixes.
 
 ## News Rules
 

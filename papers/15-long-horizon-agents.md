@@ -232,6 +232,22 @@
 
 110. [**Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries.**](https://arxiv.org/abs/2612.23859) _Chenghao Sun, Yingcheng Shi, Yongbin Li, Xinmin Liu, Yihong Dong, Jibao Xie, Xander Xu, Hu Wei, Shiwen Ni, Min Yang, Yu Ding._ Arxiv 2026.
 
+111. [**Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks.**](https://arxiv.org/abs/2612.29807) _Ehsan Latif, Hormoz Shahrzad, Babak Hodjat, Risto Miikkulainen, Elliot Meyerson._ Arxiv 2026.
+
+112. [**AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents.**](https://arxiv.org/abs/2612.31645) _Yuzhe Lu, Like Hui, Youzhi Luo, Linbo Liu, Siheng Xiong, Yawei Wang, Qing Ping, Danylo Vashchilenko, Panpan Xu, Jun Huan._ Arxiv 2026.
+
+113. [**InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use.**](https://arxiv.org/abs/2612.32891) _Yihan Xia, Lele Geng, Zibin Lin, Deen Ma, Jingwen Tong, Fang Liu, Taotao Wang._ Arxiv 2026.
+
+114. [**Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment.**](https://arxiv.org/abs/2612.34425) _Yifan Song, Zhicheng Yang, Yihong Luo, Jing Tang._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/yfsong00/MemCredit)](https://github.com/yfsong00/MemCredit)
+
+115. [**HoloAgent-1 Technical Report.**](https://arxiv.org/abs/2612.35204) _Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, Boyang Yu, Zhijie Ni, Liu Liu, Yucheng Wang, Zhizhong Su._ Arxiv 2026.
+
+116. [**LEAH: Jointly Training LLM Agents to Act and Revise Their Harness.**](https://arxiv.org/abs/2612.36154) _Jiangweizhi Peng, Adel Elmahdy, Jiaxiang Li, Ruida Zhou, George Cheng, Taha Kass-Hout, Cao Xiao, Mingyi Hong._ Arxiv 2026.
+
+117. [**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent.**](https://arxiv.org/abs/2612.37194) _Yufei Chen, Yukun Zhao, Lingyong Yan, Shuaiqiang Wang, Dawei Yin, Pengjie Ren, Zhumin Chen, Maarten de Rijke, Zhaochun Ren._ Arxiv 2026.
+
+118. [**Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning.**](https://arxiv.org/abs/2612.37570) _Shengda Fan, Zihao Tang, Shengze Huang, Murong Ma, Haizhen Huang, Weiwei Deng, Yeyun Gong, Jian Jiao, Yankai Lin._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/FocalRL)](https://github.com/microsoft/FocalRL)
+
 #### 15.2 Video-Centric Agents
 
 1. [**DreamFactory: Pioneering Multi-Scene Long Video Generation with a Multi-Agent Framework.**](https://arxiv.org/abs/2408.11788) _Zhifei Xie, Daniel Tang, Dingwei Tan, Jacques Klein, Tegawend F. Bissyand, Saad Ezzini._ Arxiv 2024.
@@ -285,3 +301,5 @@
 25. [**VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding.**](https://arxiv.org/abs/2611.35465) _Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://wywywang.github.io/VideoNPC-demo)
 
 26. [**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding.**](https://arxiv.org/abs/2612.07981) _Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu, Aleksei Timofeev, Zhe Gan, Yu-Xiong Wang, Liang-Yan Gui._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/AlfredLyu/PIVOT)](https://github.com/AlfredLyu/PIVOT)
+
+27. [**VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents.**](https://arxiv.org/abs/2612.30006) _Kangsan Kim, Bhagyashree Puranik, Rohit Gupta, Jayakrishnan Unnikrishnan._ Arxiv 2026.

@@ -90,6 +90,12 @@
 
 40. [**IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition.**](https://arxiv.org/abs/2612.24572) _Zhongping Ji._ Arxiv 2026.
 
+41. [**On the Long-Range Decay of RoPE Inner Products.**](https://arxiv.org/abs/2612.34444) _Or Zilberman, Saharon Rosset._ Arxiv 2026.
+
+42. [**Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings.**](https://arxiv.org/abs/2612.34766) _Dejan Dodić, Srđan Jovković, Dejan Blagojević._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/serious017/twi-lm)](https://github.com/serious017/twi-lm)
+
+43. [**Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps.**](https://arxiv.org/abs/2612.34777) _Haokun Zhou._ Arxiv 2026.
+
 #### 6.2 YaRN / NTK / Position Interpolation
 
 1. [**Extending Context Window of Large Language Models via Positional Interpolation.**](https://arxiv.org/abs/2306.15595) _Shouyuan Chen, Sherman Wong, Liangjian Chen, Yuandong Tian._ Arxiv 2023.
@@ -182,7 +188,7 @@
 
 35. [**Self-Guided Test-Time Training for Long-Context LLMs.**](https://arxiv.org/abs/2607.09415) _Xinyu Zhu, Zhe Xu, Xiaohan Wei, Yunchen Pu, Fei Tian, Chonglin Sun, Kaushik Rangadurai, Hua Zhi, Frank Shyu, Sandeep Pandey, Luke Simon, Yu Meng, Xi Liu._ Arxiv 2026.
 
-36. [**Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE.**](https://arxiv.org/abs/2607.07740) _Haozhan Tang, Zerui Wang, Yuxian Gu, Song Han, Han Cai._ Arxiv 2026.
+36. [**Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE.**](https://arxiv.org/abs/2607.07740) _Haozhan Tang, Zerui Wang, Yuxian Gu, Song Han, Han Cai._ NeurIPS 2026.
 
 37. [**EndPrompt: Efficient Long-Context Extension via Terminal Anchoring.**](https://arxiv.org/abs/2605.14589) _Han Tian, Luxuan Chen, Xinran Chen, Rui Kong, Fang Wang, Jiamin Chen, Jinman Zhao, Yuchen Li, Jiashu Zhao, Shuaiqiang Wang, Haoyi Xiong, Dawei Yin._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/clx1415926/EndPrompt)](https://github.com/clx1415926/EndPrompt)
 
@@ -192,16 +198,14 @@
 
 40. [**Randomized YaRN Improves Length Generalization for Long-Context Reasoning.**](https://arxiv.org/abs/2606.23687) _Manas Mehta, Fangcong Yin, Greg Durrett._ EMNLP 2026 Findings.
 
-41. [**Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE.**](https://arxiv.org/abs/2607.07740) _Haozhan Tang, Zerui Wang, Yuxian Gu, Song Han, Han Cai._ NeurIPS 2026.
+41. [**Query-Guided RoPE Modulation for Lost-in-the-Middle Mitigation in Long-Context LLMs.**](https://arxiv.org/abs/2611.09554) _Peiyu Zhang, Heng Ping, Shinibali Bhattacharyya, Anwesan Pal, Nikos Kanakaris, Kevin Cheang, Shixuan Li, Wei Yang, Paul Bogdan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/iZHpy/QGPM)](https://github.com/iZHpy/QGPM)
 
-42. [**Query-Guided RoPE Modulation for Lost-in-the-Middle Mitigation in Long-Context LLMs.**](https://arxiv.org/abs/2611.09554) _Peiyu Zhang, Heng Ping, Shinibali Bhattacharyya, Anwesan Pal, Nikos Kanakaris, Kevin Cheang, Shixuan Li, Wei Yang, Paul Bogdan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/iZHpy/QGPM)](https://github.com/iZHpy/QGPM)
+42. [**Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs.**](https://arxiv.org/abs/2611.15029) _Gaurav Sarkar, Syed Affan Daimi._ Arxiv 2026.
 
-43. [**Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs.**](https://arxiv.org/abs/2611.15029) _Gaurav Sarkar, Syed Affan Daimi._ Arxiv 2026.
+43. [**Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve.**](https://arxiv.org/abs/2611.28638) _Qingsen Ma, Dianyun Wang, Jiahong Liu, Irwin King._ Arxiv 2026.
 
-44. [**Make Position Uninformative: Exchangeable Self-Distillation Flattens the Lost-in-the-Middle Curve.**](https://arxiv.org/abs/2611.28638) _Qingsen Ma, Dianyun Wang, Jiahong Liu, Irwin King._ Arxiv 2026.
+44. [**Large Learning Rates Impair Length Generalization.**](https://arxiv.org/abs/2611.35584) _Anil Kamber, Rahul Parhi._ Arxiv 2026.
 
-45. [**Large Learning Rates Impair Length Generalization.**](https://arxiv.org/abs/2611.35584) _Anil Kamber, Rahul Parhi._ Arxiv 2026.
+45. [**Explaining Length Extrapolation Across Attention Architectures.**](https://arxiv.org/abs/2611.40623) _Xinying Hu, Xiang Hu, Xinyu Wei, Kewei Tu._ Arxiv 2026.
 
-46. [**Explaining Length Extrapolation Across Attention Architectures.**](https://arxiv.org/abs/2611.40623) _Xinying Hu, Xiang Hu, Xinyu Wei, Kewei Tu._ Arxiv 2026.
-
-47. [**Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids.**](https://arxiv.org/abs/2612.18111) _Vansh Bhatia, Mehdi Rezagholizadeh, Aref Jafari, Vikram Appia, Zhenyu Gu, Emad Barsoum._ Arxiv 2026.
+46. [**Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids.**](https://arxiv.org/abs/2612.18111) _Vansh Bhatia, Mehdi Rezagholizadeh, Aref Jafari, Vikram Appia, Zhenyu Gu, Emad Barsoum._ Arxiv 2026.

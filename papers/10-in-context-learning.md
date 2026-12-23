@@ -38,3 +38,5 @@
 18. [**Video models are in-context learners.**](https://arxiv.org/abs/2611.40122) _Andreas Hochlehnert, Thaddäus Wiedemer, Paul Hayes, Thomas Kipf, Been Kim, Robert Geirhos._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://video-in-context-learning.github.io)
 
 19. [**Multimodal Temporal Alignment for Video In-Context Learning.**](https://arxiv.org/abs/2612.07131) _Yuan Sheng, Huixia Ben, Shuo Wang._ MMM 2027.
+
+20. [**Experience Prompting: In-context Adaptation to Object Physics in Video Models.**](https://arxiv.org/abs/2612.34022) _Zitian Tang, Jerry Xia, Yinghua Zhou, Evan Luo, Maria Yan Ma, Adwith Mukherjee, Zilai Zeng, Nate Gillman, Chen Sun._ Arxiv 2026.

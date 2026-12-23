@@ -186,6 +186,8 @@
 
 29. [**KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents.**](https://arxiv.org/abs/2612.22802) _Wenhui Sun, Ming Zhao, Jianhua Lu._ Arxiv 2026.
 
+30. [**BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression.**](https://arxiv.org/abs/2612.36074) _Jinhua Cui, Sitong Wang, Shiqiang Nie, Song Liu, Debin Liu, Laurence T. Yang._ Arxiv 2026.
+
 ##### 3.1.4 Layer-Budget / Merge / Hybrid Eviction
 
 1. [**GRKV: Global Regression for Training-Free KV Cache Compression in Long-Context LLMs.**](https://arxiv.org/abs/2605.31105) _Junjie Peng, You Wu, Haoyi Wu, Jialong Han, Xiaohua Xie, Kewei Tu, Jianhuang Lai._ Arxiv 2026.
@@ -351,6 +353,10 @@
 81. [**RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds.**](https://arxiv.org/abs/2611.28171) _Kewei Lian, Jiayi Zhai, Anji Liu._ Arxiv 2026.
 
 82. [**NoHairCache: Calibrate-Once KV Cache Eviction with One Power-Law Exponent.**](https://arxiv.org/abs/2611.29006) _Shuyang Xiang._ Arxiv 2026.
+
+83. [**OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos.**](https://arxiv.org/abs/2612.30684) _Zhiruo Zhou, Zelin Li, Xiwen Chen, Kangkang Dong, Xiaojun Zhu, Houde Liu._ Arxiv 2026.
+
+84. [**ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning.**](https://arxiv.org/abs/2612.33367) _Hengbo Xu, Shengjie Jin, Yujie Guo, Tiancheng Xing, Zhiwu Lu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xxhhbbbb/ViFlow-KV)](https://github.com/xxhhbbbb/ViFlow-KV)
 
 #### 3.2 Quantization / Compression
 
@@ -548,6 +554,16 @@
 97. [**Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression.**](https://arxiv.org/abs/2612.27765) _Jun He, Deying Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/openkedge/pdds)](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression)
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://currentf.github.io/papers/deltakv-residual-kv-cache-compression.html)
 
+98. [**LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization.**](https://arxiv.org/abs/2612.30101) _Miao Sun, Umit Yusuf Ogras, Partha Pratim Pande._ Arxiv 2026.
+
+99. [**EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding.**](https://arxiv.org/abs/2612.30841) _Xiaobo Zhao, Peng Yuan Zhou, Daniel E. Lucani._ Arxiv 2026.
+
+100. [**Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads.**](https://arxiv.org/abs/2612.31856) _Yubo Gao, Junyan Zhang, Hong Chen, Yujie Bai, Haotian Wu, Yibo Yan, Xuming Hu._ Arxiv 2026.
+
+101. [**RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone.**](https://arxiv.org/abs/2612.32443) _Yuval Shemla, Eldar Kleiner, Edo Liberty, Alexandr Andoni._ Arxiv 2026.
+
+102. [**Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention.**](https://arxiv.org/abs/2612.33628) _Yanxi Xu._ Arxiv 2026.
+
 #### 3.3 Offloading / Hierarchical Cache
 
 1. [**InstInfer: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference.**](https://arxiv.org/abs/2409.04992) _Xiurui Pan, Endian Li, Qiao Li, Shengwen Liang, Yizhou Shan, Ke Zhou, Yingwei Luo, Xiaolin Wang, Jie Zhang._ Arxiv 2024.
@@ -625,6 +641,30 @@
 37. [**Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading.**](https://arxiv.org/abs/2612.22688) _Yikang Yue, Yuqi Xue, Chen Wang, Alaa Youssef, Jian Huang._ Arxiv 2026.
 
 38. [**StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache.**](https://arxiv.org/abs/2612.35527) _Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/iPPLab/StrideKV)](https://github.com/iPPLab/StrideKV)
+
+39. [**Reducing KV Cache Restoration Stalls in LLM Serving.**](https://arxiv.org/abs/2612.29939) _Hyunmok Choi, Younghun Go, Jaerim Park, Minchul Kang, Chuck Yoo, Gyeongsik Yang._ Arxiv 2026.
+
+40. [**Obligo: Serving Hybrid LLM Agents via Recovery Obligations.**](https://arxiv.org/abs/2612.30793) _Shanfeng Huang, Zhou Fang, Song Xiao, Hai Du._ Arxiv 2026.
+
+41. [**CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading.**](https://arxiv.org/abs/2612.31771) _Yangming Zhang, Siyi Wu, Yuanbin Man, Miao Yin._ Arxiv 2026.
+
+42. [**MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving.**](https://arxiv.org/abs/2612.31925) _Chengru Yang, Yinhe Chen, Youhui Bai, Ning Zhao, Chengjie Tang, Xingye You, Yuhang Wang, Zewen Jin, Guoyu Wang, Biao Wang, Pengcheng Wang, Chen Sun, Xia Zhu, Zhe Chen, Cheng Li._ Arxiv 2026.
+
+43. [**Infmem: Unified and Adaptive Memory Management for LLM Inference.**](https://arxiv.org/abs/2612.32023) _Yufei Gao, Shaoting Feng, Yi Pan, Kan Zhu, Ziren Wang, Baris Kasikci, Stephanie Wang._ Arxiv 2026.
+
+44. [**Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling.**](https://arxiv.org/abs/2612.33167) _Zewen Huang, Xiangwen Zhuge, Yingkun Hu, Zheng Yang, Yunhao Liu._ Arxiv 2026.
+
+45. [**NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage.**](https://arxiv.org/abs/2612.33383) _Benjamin Reidys, Shaobo Li, Yirui Eric Zhou, Jian Huang._ Arxiv 2026.
+
+46. [**Compressed KV Cache Migration for Low-Latency Edge LLM Handover.**](https://arxiv.org/abs/2612.33777) _Seunghun Lee, Jihong Park, Ce Zheng, Hyuncheol Park._ Arxiv 2026.
+
+47. [**ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back.**](https://arxiv.org/abs/2612.34404) _Chanyoung Moon, Jinwoo Jeong, Jeongseob Ahn._ Arxiv 2026.
+
+48. [**StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains.**](https://arxiv.org/abs/2612.35240) _Ziming Mao, Zhongjie Chen, Jiaxiang Yu, William X. Zheng, Yifan Qiao, Yang Zhou, Scott Shenker, Ion Stoica._ Arxiv 2026.
+
+49. [**KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances.**](https://arxiv.org/abs/2612.36911) _Ya Zhang, Junyi Zhang, Yangming Xu._ Arxiv 2026.
+
+50. [**Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes.**](https://arxiv.org/abs/2612.36934) _Achref Rebai, Marco Canini._ Arxiv 2026.
 
 #### 3.4 Architectural KV Reduction & Cache Sharing
 
@@ -742,3 +782,17 @@
 57. [**CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving.**](https://arxiv.org/abs/2612.26616) _Hao Yin, Yichen Wang, Fangyong Jin, Hanrui Zhang, Junping Zhao._ Arxiv 2026.
 
 58. [**A Compiler for Position-independent KV Cache Reuse.**](https://arxiv.org/abs/2612.28635) _Leonardo Hernandez Cano, Jacob LoRocco, Hendrik Strobelt, Armando Solar-Lezama, Nathan Fulton._ Arxiv 2026.
+
+59. [**Video KV Cache Compression via Coverage-Aware Selection.**](https://arxiv.org/abs/2612.31482) _Kunwoong Kim, JB Kim, Suhyeok Jang, Woomin Song, Sihyun Yu, Daewon Choi, Jinwoo Shin._ Arxiv 2026.
+
+60. [**Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse.**](https://arxiv.org/abs/2612.32638) _Yi Zhong, Jinlong Pang, Cheng-Wei Ching, Chaeeun Kim, Rui Zhang, Chen Qian, Liting Hu._ ICLR 2027.
+
+61. [**Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents.**](https://arxiv.org/abs/2612.34363) _Zixuan Chen, Haiping Wang, Yuxin Qi, Zirui Wan, Hao Wang, Hao Mei._ Arxiv 2026.
+
+62. [**FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving.**](https://arxiv.org/abs/2612.34721) _Chunyang Zhao._ Arxiv 2026.
+
+63. [**KV Thickets: Task Experts from Random Prefix-Cache Perturbations.**](https://arxiv.org/abs/2612.37173) _Liyao Wu, Gutao Tao, Ruixuan Zhang, Daming Cao, Chonghan Liu, Jiahao Zheng, Chongyang Gao, Yiguo Qiao, Xu Yang._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/xxraincandyxx/KV-Thickets)](https://github.com/xxraincandyxx/KV-Thickets)
+
+64. [**Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers.**](https://arxiv.org/abs/2612.37426) _Xiaoyu Li, Chiwun Yang, Penghao Jiang, Zheng Gao, Jiaojiao Jiang._ Arxiv 2026.
+
+65. [**AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference.**](https://arxiv.org/abs/2612.37607) _Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/hungchun0201/attunekv-release)](https://github.com/hungchun0201/attunekv-release)

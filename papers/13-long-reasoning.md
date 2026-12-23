@@ -160,6 +160,18 @@
 74. [**Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models.**](https://arxiv.org/abs/2612.11290) _Yee Zhing Liew, Anwar P. P. Abdul Majeed, Andrew Huey Ping Tan._ AAAI 2027.
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thinking-inertia.github.io)
 
+75. [**Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning.**](https://arxiv.org/abs/2612.30824) _Haoyu Wang, Guangyuan Dong, Xiaoguang Zhu, Jiachen Luo, Haoran Liu, Liang He._ Arxiv 2026.
+
+76. [**Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning.**](https://arxiv.org/abs/2612.31065) _Haosheng Chen, Yun Hua, Xiangfeng Xu, Wenhao Li, Xiangfeng Wang._ Arxiv 2026.
+
+77. [**Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering.**](https://arxiv.org/abs/2612.31769) _Vincenzo Venerito, Giuseppe Lopalco, Sergio Del Vescovo, Sabina Tangaro, Florenzo Iannone._ Arxiv 2026.
+
+78. [**Same Cap, Twice the Tokens: When Published Tables Can and Cannot Certify Cost-Matched Rankings.**](https://arxiv.org/abs/2612.34992) _Chongyi Wang, Jiarui Zhu, Jianing Liang, Jiacheng Qv, Xiaoting Ye, Jianshan Yang, Yipeng Yu._ Arxiv 2026.
+
+79. [**PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents.**](https://arxiv.org/abs/2612.35059) _Enbo Wang, Xinpeng Liu, Bing Xu, Hailong Cao, Conghui Zhu, Tiejun Zhao, Muyun Yang, Wenhao Jiang._ Arxiv 2026.
+
+80. [**Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding.**](https://arxiv.org/abs/2612.35187) _John T. Halloran._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/johnhalloran321/sand-steer)](https://github.com/johnhalloran321/sand-steer)
+
 #### 13.2 Policy / Reward Optimization for Long Reasoning
 
 1. [**OpenRFT: Adapting Reasoning Foundation Model for Domain-specific Tasks with Reinforcement Fine-Tuning.**](https://arxiv.org/abs/2412.16849) _Yuxiang Zhang, Yuqi Yang, Jiangming Shu, Yuhang Wang, Jinlin Xiao, Jitao Sang._ Arxiv 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/ADaM-BJTU/OpenRFT)](https://github.com/ADaM-BJTU/OpenRFT)
@@ -250,6 +262,10 @@
 12. [**Improving Test-Time Scaling with Adaptive Looped Transformers.**](https://arxiv.org/abs/2609.35748) _Yichen You, Tianyu Fu, Aosong Feng, Xingtai Lv, Xuefei Ning, Ning Ding, Yu Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/thu-nics/TaH)](https://github.com/thu-nics/TaH)
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://fuvty.github.io/thinking_yard_project_page/projects/tah2/)
 
+13. [**Learning to Scale at Test Time: RL from LLM Feedback Loops.**](https://arxiv.org/abs/2612.32382) _Hong Lu, Tinghong Chen, Jiazheng Li, Shusheng Xu, Tongkai Yang, Hongzhou Lin, Jingzhao Zhang._ Arxiv 2026.
+
+14. [**Energy-Optimal Test-Time Scaling: Latency vs. Power Tradeoffs in Sequential and Parallel Scaling.**](https://arxiv.org/abs/2612.32885) _Jared Fernandez, Faryn Campbell, Clara Na, Amanda Bertsch, Yonatan Bisk, Emma Strubell._ ICLR 2027.
+
 #### 13.4 Latent & Multimodal Reasoning
 
 1. [**Language Models are Hidden Reasoners: Unlocking Latent Reasoning Capabilities via Self-Rewarding.**](https://arxiv.org/abs/2411.04282) _Haolin Chen, Yihao Feng, Zuxin Liu, Weiran Yao, Akshara Prabhakar, Shelby Heinecke, Ricky Ho, Phil Mui, Silvio Savarese, Caiming Xiong, Huan Wang._ Arxiv 2024. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/SalesforceAIResearch/LaTRO)](https://github.com/SalesforceAIResearch/LaTRO)
@@ -295,6 +311,8 @@
 21. [**Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles.**](https://arxiv.org/abs/2612.15943) _Amirhossein Abaskohi, Yuhang He, Neel Joshi, Peter West, Giuseppe Carenini, Vibhav Vineet._ Arxiv 2026.
 
 22. [**Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents.**](https://arxiv.org/abs/2612.24034) _Ines Riahi, Abduljalil Radman, Jorma Laaksonen._ Arxiv 2026.
+
+23. [**Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes.**](https://arxiv.org/abs/2612.31836) _Minghan Wang, Hao Yang, Ye Bai, Thuy-Trang Vu, Ehsan Shareghi, Gholamreza Haffari._ Arxiv 2026.
 
 #### 13.5 Long-CoT Training, Distillation & Analysis
 

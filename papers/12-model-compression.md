@@ -40,6 +40,8 @@
 
 16. [**Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization.**](https://arxiv.org/abs/2612.21533) _Yongkang Yang, Yi Liu, Yangrong Hu, Peijie Dong, Angqing Jiang, Zhiyuan Fan, Zhao Zhang, Hong Zhang._ Arxiv 2026.
 
+17. [**FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models.**](https://arxiv.org/abs/2612.33476) _Qihong Lin, Zongzuo Wang, Huabing Yan._ Arxiv 2026.
+
 #### 12.2 Distillation / Pruning
 
 1. [**DSFormer: Effective Compression of Text-Transformers by Dense-Sparse Weight Factorization.**](https://arxiv.org/abs/2312.13211) _Rahul Chand, Yashoteja Prabhu, Pratyush Kumar._ Arxiv 2023.
@@ -139,3 +141,9 @@
 48. [**AutoCompress: Automated Hardware-Guided Model Compression.**](https://arxiv.org/abs/2611.08290) _Sheldon Liang, Ali Taghibakhshi, Saurav Muralidharan, Sharath Turuvekere Sreenivas, Ashwath Aithal, Pavlo Molchanov, Nima Tajbakhsh._ Arxiv 2026.
 
 49. [**Uncovering the Agentic Cost of Low-Rank Compression.**](https://arxiv.org/abs/2612.27611) _Daniel Agyei Asante, Yang Li._ Arxiv 2026.
+
+50. [**Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models.**](https://arxiv.org/abs/2612.33368) _Doyoon Kim, Donghyun Oh, Minjae Oh, Yohan Jo, Namhoon Lee._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/LOG-postech/scout)](https://github.com/LOG-postech/scout)
+
+51. [**Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students.**](https://arxiv.org/abs/2612.34239) _Da-Yi Wu, Xuyang Wu._ Arxiv 2026.
+
+52. [**Agentic Optimization for Hardware-Aware Large Language Model Compression.**](https://arxiv.org/abs/2612.36110) _Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt, Deming Chen._ Arxiv 2026.

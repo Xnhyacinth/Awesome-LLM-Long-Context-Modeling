@@ -46,6 +46,10 @@
 
 18. [**Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents.**](https://arxiv.org/abs/2612.14626) _Qixuan Sun, Yue Que, Bowei He, Li Yifei, Wenchang Situ, Dihang Yang, Qinglong Yang, Jin Guo, Chen Ma._ Arxiv 2026.
 
+19. [**When Does Reranking Resolve Conflicts in Conversational Memory?**](https://arxiv.org/abs/2612.30091) _Jinhu Qi, Wentao Zhang, Bingguang Hao, Irwin King._ Arxiv 2026.
+
+20. [**Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs.**](https://arxiv.org/abs/2612.33143) _HuangSheng Gan._ Arxiv 2026.
+
 #### 8.2 Parametric, Augmented & Hierarchical Memory
 
 1. [**Unleashing Infinite-Length Input Capacity for Large-scale Language Models with Self-Controlled Memory System.**](https://arxiv.org/abs/2304.13343) _Xinnian Liang, Bing Wang, Hui Huang, Shuangzhi Wu, Peihao Wu, Lu Lu, Zejun Ma, Zhoujun Li._ Arxiv 2023. [![GitHub Repo stars](https://img.shields.io/github/stars/wbbeyourself/SCM4LLMs)](https://github.com/wbbeyourself/SCM4LLMs)
@@ -112,6 +116,10 @@
 31. [**Mem-$\infty$: Test-time Evolving Memory Embedding Models.**](https://arxiv.org/abs/2612.05129) _Guibin Zhang, Chuanrui Hu, Yafeng Deng, Shuicheng Yan._ Arxiv 2026.
 
 32. [**Fast Weight External Memory.**](https://arxiv.org/abs/2612.27029) _Samuel Yuan, Hongning Wang, Kaku Benti._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/sdkyuanpanda/FWEM)](https://github.com/sdkyuanpanda/FWEM)
+
+33. [**MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates.**](https://arxiv.org/abs/2612.32931) _Chenxu Zhang, Weihan Peng, Pingwei Sun, Jianchao Tan, Han Luo, Xincheng Wei, Jiaxin Guo, Yiyan Peng, Kefeng Zhang, Yuchen Xie, Xunliang Cai._ Arxiv 2026.
+
+34. [**Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers.**](https://arxiv.org/abs/2612.36815) _Yu Wang, Bowen Qin, Xinle Wu, Yao Lu, Jiaheng Lu._ ICDE 2027.
 
 #### 8.3 Agentic & Working Memory
 
@@ -294,3 +302,33 @@
 89. [**MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management.**](https://arxiv.org/abs/2612.29028) _Yukai Wu, Yunpeng Huan, Shuai Zheng, Hongguang Zhu, Zhenfeng Zhu, Chuangchuang Tan, Yao Zhao, Kunlun He._ Arxiv 2026.
 
 90. [**EviLoom: Query-Time Evidence Weaving from Multimodal Memory.**](https://arxiv.org/abs/2612.26268) _Dannong Xu, Xinjiang Wang, Jinglu Wang, Zongyu Guo, Yan Lu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Danielxu0208/EviLoom)](https://github.com/Danielxu0208/EviLoom)
+
+91. [**AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents.**](https://arxiv.org/abs/2612.30089) _Rui Zhang._ ICLR 2027.
+
+92. [**IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory.**](https://arxiv.org/abs/2612.30095) _Yilin Zhang, Chunyu Wei, Yueguo Chen._ Arxiv 2026.
+
+93. [**MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay.**](https://arxiv.org/abs/2612.30181) _Leikun Liang, Guoshuai Wang, Yushan Han, Xingsheng He, Qifang Zhao, Xiaoxiao Xu, Lin Qu._ Arxiv 2026.
+
+94. [**DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents.**](https://arxiv.org/abs/2612.30799) _Haoyu Wang, Guangyuan Dong, Liang He, Shijia Xu, Hao Tang._ Arxiv 2026.
+
+95. [**Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support.**](https://arxiv.org/abs/2612.30884) _Ming Xu, Yiding Sun, Linfang Shang, Lingxiang Hu, Ning Zheng, Wei Xu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/shibing624/memhub)](https://github.com/shibing624/memhub)
+
+96. [**Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents.**](https://arxiv.org/abs/2612.32088) _Munan Ning, Hao Li, Li Yuan._ Arxiv 2026.
+
+97. [**Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents.**](https://arxiv.org/abs/2612.33999) _Yurui Chang, Zhengyuan Shen, Han Xie, Yunyi Zhang, Soumya Sanyal, Zheng Qi, Harper Hua, Eti Rastogi, Sheng Guan, Shuai Wang, Jonathan Wu._ Arxiv 2026.
+
+98. [**T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory.**](https://arxiv.org/abs/2612.34037) _Jinying Xiao, Bin Ji, Jianling Li, Xiaopeng Li, Shasha Li, Xiaodong Liu, Jun Ma, Luxiang Guo, Jie Yu._ AAAI 2027.
+
+99. [**Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents.**](https://arxiv.org/abs/2612.34056) _Jinying Xiao, Bin Ji, Xiaopeng Li, Jianling Li, Xiaodong Liu, Jun Ma, Chao Wang._ AAAI 2027.
+
+100. [**SOLM: Self-Organizing Lattice Memory for LLM Agents.**](https://arxiv.org/abs/2612.34169) _Asrith Dasari._ Arxiv 2026.
+
+101. [**RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory.**](https://arxiv.org/abs/2612.34253) _Seonho An, Min-Soo Kim._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/asmath472/RepeatMem)](https://github.com/asmath472/RepeatMem)
+
+102. [**TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval.**](https://arxiv.org/abs/2612.36145) _Yu-Shu Chen, Yu-Jung Liang, Pengtao Xie._ Arxiv 2026.
+
+103. [**BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory.**](https://arxiv.org/abs/2612.36217) _Jianhong Xin, Jake Schulte, Vinod Durairaj, Gary Chen, Rajeev Ranjan, Terry Ding, Juan Pablo De la Cruz Weinstein._ Arxiv 2026.
+
+104. [**A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents.**](https://arxiv.org/abs/2612.36782) _Guokai Chen, Haoran Li, Annan Li, Dou Shen, Xiaomin Yuan, Jinhui Ren._ AAMAS 2027 Findings.
+
+105. [**Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents.**](https://arxiv.org/abs/2612.37536) _Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu, Hao Wei, Xiaoyong Chen, Qiyu Wu, Dong Li, Yan Zheng, Jianye Hao._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://www.memoraxai.com/)

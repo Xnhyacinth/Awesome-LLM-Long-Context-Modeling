@@ -71,6 +71,8 @@
 
 3. [**Video-LMM Post-Training: A Deep Dive into Video Reasoning with Large Multimodal Models.**](https://arxiv.org/abs/2510.05034) _Yolo Yunlong Tang, Jing Bi, Pinxin Liu, Zhenyu Pan, Zhangyun Tan, Qianxiang Shen, Jiani Liu, Hang Hua, Junjia Guo, Yunzhong Xiao, Chao Huang, Zhiyuan Wang, Susan Liang, Xinyi Liu, Yizhi Song, Yuhe Nie, Jia-Xing Zhong, Bozheng Li, Daiqing Qi, Ziyun Zeng, Ali Vosoughi, Luchuan Song, Zeliang Zhang, Daiki Shimada, Han Liu, Jiebo Luo, Chenliang Xu._ Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/yunlong10/Awesome-Video-LMM-Post-Training)](https://github.com/yunlong10/Awesome-Video-LMM-Post-Training)
 
+4. [**Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges.**](https://arxiv.org/abs/2612.31527) _Pranshu Chaurasia, Bhupati Bhupen Singh Mohanta, Rohan Antony Viji, Nilanjan Adhikari, Praveen Kumar Gupta, Prashant Kumar Gupta._ Arxiv 2026.
+
 #### 1.4 Reasoning / Long CoT Surveys
 
 1. [**Towards Reasoning Era: A Survey of Long Chain-of-Thought for Reasoning Large Language Models.**](https://arxiv.org/abs/2503.09567) _Qiguang Chen, Libo Qin, Jinhao Liu, Dengyun Peng, Jiannan Guan, Peng Wang, Mengkang Hu, Yuhang Zhou, Te Gao, Wanxiang Che._ Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/LightChen233/Awesome-Long-Chain-of-Thought-Reasoning)](https://github.com/LightChen233/Awesome-Long-Chain-of-Thought-Reasoning)

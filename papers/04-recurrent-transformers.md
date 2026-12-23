@@ -137,3 +137,19 @@
 65. [**Don't Restart the Loop: Carrying State in Looped Diffusion Language Models.**](https://arxiv.org/abs/2612.24815) _Emmanouil Angelis, Tobias Höppe, Vincent Pauline, Kalyan Varma Nadimpalli, Stefan Bauer._ Arxiv 2026.
 
 66. [**Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models.**](https://arxiv.org/abs/2612.25599) _Siqi Zhu, Zhanyang Jin, Suozhi Huang, Jiaxuan You._ Arxiv 2026.
+
+67. [**Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation.**](https://arxiv.org/abs/2612.32448) _Marine Cases-Thomas._ Arxiv 2026.
+
+68. [**Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers.**](https://arxiv.org/abs/2612.32628) _Yihao Fang, Boxing Chen._ Arxiv 2026.
+
+69. [**Expanding Language Models: An Alternative Path for Test-Time Scaling.**](https://arxiv.org/abs/2612.33003) _Siddhartha Datta, Ashton Anderson, Richard Zemel._ Arxiv 2026.
+
+70. [**When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers.**](https://arxiv.org/abs/2612.33405) _Haonan Xiao, Chunlin Li._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/haonan-xiao/looped-overthinking)](https://github.com/haonan-xiao/looped-overthinking)
+
+71. [**The Depth Tax: How Looped Language Models Spend Recurrence Across Languages.**](https://arxiv.org/abs/2612.35043) _Harshitha Chollangi, Sri Surya Sameer Vaddhiparthy, SVSLN Surya Suhas Vaddhiparthy._ Arxiv 2026.
+
+72. [**Post-Training Loops Work in Hybrid LLMs.**](https://arxiv.org/abs/2612.35102) _Binghui Xie, Yangkai Wei, Peiran Dong, Tianyi Zhang, Haoxiang Yang, Qixiong Jiang, Yifan Chang, Zexi Li, Kaiwen Zhou, Yinchuan Li._ Arxiv 2026.
+
+73. [**OmegaLoop: Towards Scalable Deep Looping in Language Models.**](https://arxiv.org/abs/2612.35519) _Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, Zhenghai Chen, Peixu Wang, Hua Wu, Haifeng Wang._ Arxiv 2026.
+
+74. [**Looping Can Improve LLM Self-Assessment.**](https://arxiv.org/abs/2612.36998) _Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi._ Arxiv 2026.

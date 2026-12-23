@@ -355,6 +355,10 @@
 
 170. [**GraphNIAH: A Benchmark for Long-Context Reasoning over Real-World Graphs.**](https://arxiv.org/abs/2610.41704) _Minh-Nam Tran, Abulhair Saparov._ Arxiv 2026.
 
+171. [**Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream.**](https://arxiv.org/abs/2612.29956) _Yide Lin, for the WhiteMoonsoil Omega-Lab Research Team._ Arxiv 2026.
+
+172. [**EmoLongBench: Evaluating Emotional Support Across Long Conversations.**](https://arxiv.org/abs/2612.36213) _Yuxiang Chu, Ziheng Li, Mengxi Xiao, Yu Song, Erjun Xiao._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/DZP-Intelligence/EmoLongBench)](https://github.com/DZP-Intelligence/EmoLongBench)
+
 #### 18.2 Long-Context Multimodal & Video Benchmarks
 
 1. [**MileBench: Benchmarking MLLMs in Long Context.**](https://arxiv.org/abs/2404.18532) _Dingjie Song, Shunian Chen, Guiming Hardy Chen, Fei Yu, Xiang Wan, Benyou Wang._ Arxiv 2024. [![GitHub Repo stars](https://img.shields.io/github/stars/MileBench/MileBench)](https://github.com/MileBench/MileBench)
@@ -469,6 +473,10 @@
 53. [**From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs.**](https://arxiv.org/abs/2612.09789) _Meng Luo, Zikang Zhou, Shanqing Xu, Shize Zhang, Bobo Li, Hao Fei, Mong-Li Lee, Wynne Hsu._ NeurIPS 2026.
 
 54. [**Learning to Reason over Long-Horizon Personal Visual Data.**](https://arxiv.org/abs/2612.15482) _Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros, Yong Jae Lee, Yuheng Li._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://thaoshibe.github.io/multimodal-personal-agent/)
+
+55. [**Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences.**](https://arxiv.org/abs/2612.32646) _Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi, Minseok Kang, Dongha Lee, Jinyoung Yeo._ Arxiv 2026.
+
+56. [**Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?**](https://arxiv.org/abs/2612.37119) _Lidong Zou, Lidong Lu, Jiaxin Lv, Xinyi Mao, Liangrui Dong, Zhenquan Li, Tong Lu, Guo Chen._ Arxiv 2026.
 
 #### 18.3 Agentic Long-Horizon Benchmarks
 
@@ -606,6 +614,22 @@
 
 67. [**Ageval: Composable and Durable Framework for Evaluating Long-Running Agents.**](https://arxiv.org/abs/2612.28044) _Junhao Zhuo, Yuchen Yan, Luhao Zhu, Xinyin Ma, Kaitao Song, Xudong Cai, Xinyu Dong, Weiming Lu, Jun Xiao, Yueting Zhuang, Yongliang Shen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ZJU-REAL/ageval)](https://github.com/ZJU-REAL/ageval) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://zju-real.github.io/ageval/en/)
 
+68. [**AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark.**](https://arxiv.org/abs/2612.30825) _Zhonghao Li, Zhao Shan, Yuyao Zhang, Lihong Zhao, Yansong Bai, Shulin Lan, Chen Yang, Fanyu Meng, Junlan Feng, Liehuang Zhu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Lee-AI-Security/AgenttackBench)](https://github.com/Lee-AI-Security/AgenttackBench)
+
+69. [**Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers.**](https://arxiv.org/abs/2612.31191) _Ruihua Luo, Yuan Guo, Jiaxuan Li, Yilong Chen, Jiani Wu, Jie Xu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ruihuabunny/ALE-factory)](https://github.com/ruihuabunny/ALE-factory)
+
+70. [**Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents.**](https://arxiv.org/abs/2612.32428) _Marvin Danig._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Achiral-AI/cognoscenti)](https://github.com/Achiral-AI/cognoscenti)
+
+71. [**Rethinking Data Generation for Long-Horizon Tool Calling.**](https://arxiv.org/abs/2612.32892) _Inderjeet Nair, Lu Wang, Mark Dredze, David S. Rosenberg, Sebastian Gehrmann._ Arxiv 2026.
+
+72. [**AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory.**](https://arxiv.org/abs/2612.33038) _Qingchuan Lyu, Qinyong Wang._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/QCLyu/agentforgetbench)](https://github.com/QCLyu/agentforgetbench)
+
+73. [**QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce.**](https://arxiv.org/abs/2612.33267) _Jiaxuan Shen, Yupei Yang, Xuefeng Li, Huanhuan Li, Wenxia Li, Lin Yang, Wanxi Deng, Chong Ma, Shikui Tu._ Arxiv 2026.
+
+74. [**Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?**](https://arxiv.org/abs/2612.34986) _Deepesh Sonar._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/Deepnar/ice)](https://github.com/Deepnar/ice)
+
+75. [**DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?**](https://arxiv.org/abs/2612.37611) _Yuanyi Wang, Xuhuan Li, Pengkai Wang, Yifan Yang, Botao Yang, Xijun Xiang, Congkai Xie, Fangwei Zuo, Guanghao Zhu, Jingwei Shi, Jingyi Li, Pengxiang Li, Qi Zhou, Songmiao Wang, Su Lu, Yanggan Gu, Yuhang Liu, Yuyang Cheng, Zeyu Liu, Zhen Hu, Zhen Li, Zheng Liu, Zhenquan Yao, Zhitian Hou, Jianmin Wu, Hongxia Yang†._ Arxiv 2026.
+
 #### 18.4 Long Reasoning / Long Generation Benchmarks
 
 1. [**Lost-in-the-Middle in Long-Text Generation: Synthetic Dataset, Evaluation Framework, and Mitigation.**](https://arxiv.org/abs/2503.06868) _Junhao Zhang, Richong Zhang, Fanshuang Kong, Ziyang Miao, Yanhan Ye, Yaowei Zheng._ Arxiv 2025. [![GitHub Repo stars](https://img.shields.io/github/stars/OnlyAR/RAL-Writer)](https://github.com/OnlyAR/RAL-Writer)
@@ -662,3 +686,5 @@
 12. [**Degradation of Language Models under Controlled Load: Synchronization, Rule Execution and Misfires on the Background.**](https://arxiv.org/abs/2611.27404) _Hennadii Kutomanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/kutomanovhennadii/instruction-capacity)](https://github.com/kutomanovhennadii/instruction-capacity)
 
 13. [**From Dilution to Alignment: Understanding and Mitigating Long-Context Safety Degradation.**](https://arxiv.org/abs/2612.01078) _Jiyang Guan, Zhixuan Chu, Yong Xie, Jialing Tao, Hui Xue, Kui Ren._ Arxiv 2026.
+
+14. [**Diagnosing and Repairing Output Degeneration in Video Large Language Models.**](https://arxiv.org/abs/2612.32359) _Yuxin Cao, Wei Song, Xuefei Yin, Jin Song Dong._ Arxiv 2026.

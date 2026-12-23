@@ -186,5 +186,21 @@
 
 95. [**Zebra-Instella-1M: Million-Token Context for Upcycled Hybrid MoE Models on AMD Instinct™ MI355X GPUs.**](https://rocm.blogs.amd.com/artificial-intelligence/zebra-instella-1m/README.html) _Vansh Bhatia, Aref Jafari, Mehdi Rezagholizadeh, Vikram Appia, Zhenyu Gu, Emad Barsoum._ Blog 2026.
 
+96. [**A Better Harness Can Unlock Smaller Models.**](https://huggingface.co/blog/adaptionlabs/a-better-harness-can-unlock-smaller-models) _Dhruv Naik, Sudip Roy, Brittnee Anderson._ Blog 2026.
+
+97. [**One Model, Two Service-Level Objectives: Wide Expert Parallelism for GLM-5.3-FP8 on AMD Instinct™ MI300X GPU.**](https://rocm.blogs.amd.com/artificial-intelligence/glm53-wideep-mi300x/README.html) _Mohit Deopujari, Pradeep Sakhamoori, Janet Tseng, Ravi Gupta, Shiksha Patel, Eliot Li._ Blog 2026.
+
+98. [**Muse Glimmer 1.5 on vLLM: From DGX Spark to the Datacenter.**](https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5) _vLLM Team and Inferact._ Blog 2026.
+
+99. [**Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters.**](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) _xx, Leonie Monigatti, Tarek Dakhran, Yuri Khrustalev._ Blog 2026.
+
+100. [**Muse Glimmer 1.5 30B on LiteRT-LM: 720K context on a 24 GB RTX 4090, single model file across platforms.**](https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm) _Jingjiang Li, Weiyi Wang, SF._ Blog 2026.
+
+101. [**Optimizing MiniMax-M3.1 Serving on AMD Instinct™ MI355X GPUs with Pipeline Parallelism in SGLang.**](https://rocm.blogs.amd.com/artificial-intelligence/m3.1flash-sglang-speculative/README.html) _Minchao Sun, Sabre Shao, Ning Ding, Qili Huang, Lily Liang._ Blog 2026.
+
+102. [**Exploiting Activation Sparsity in Amazon Ergo.**](https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity) _Roberto L. Castro (Red Hat)._ Blog 2026.
+
+103. [**Kimi K3.2 Flash.**](https://www.kimi.com/blog/kimi-k3-2-flash) _Kimi Team._ Blog 2026.
+
 <!-- ### Other Awesome Lists
 _ [LCLM-Survey](https://github.com/LCLM-Space/LCLM-Survey)_  A collection of papers and resources related to Long Context Language Modeling. -->

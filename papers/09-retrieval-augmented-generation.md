@@ -63,6 +63,10 @@
 
 25. [**StitchRAG: Constructing Compact and Evidence-Preserving Contexts for RAG with Diffusion-Based Stitching.**](https://arxiv.org/abs/2611.22766) _Minsang Kim, Junpyo Lim, Heeje Cho, Seungjun Baek._ Arxiv 2026.
 
+26. [**KNIT: Recovering the Passage That Top-k Truncation Cuts.**](https://arxiv.org/abs/2612.30020) _Zongye Lyu, Yu Liu, Lizhen Qu._ Arxiv 2026.
+
+27. [**Recursive Label-Driven Retrieval for Multi-Hop Question Answering.**](https://arxiv.org/abs/2612.37322) _Sara Mazaheri, Ali Dadashzadeh, Arash Niroomand Alankesh, Renata Dividino._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/mehrshaad/REGLAR)](https://github.com/mehrshaad/REGLAR)
+
 #### 9.2 Long-Context vs RAG: Comparison & Hybrid
 
 1. [**Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading.**](https://arxiv.org/abs/2310.05029) _Howard Chen, Ramakanth Pasunuru, Jason Weston, Asli Celikyilmaz._ Arxiv 2023.
@@ -114,6 +118,16 @@
 
 14. [**CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval.**](https://arxiv.org/abs/2612.14996) _Yucan Guo, Saiping Guan, Miao Su, Long Bai, Zhongni Hou, Yufei Zhang, Xiaolong Jin, Jiafeng Guo, Xueqi Cheng._ Arxiv 2026.
 
+15. [**PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG.**](https://arxiv.org/abs/2612.31845) _Senem Işık, Nina Mishra, Supriya Nagesh, Amin Saberi, Tal Wagner._ Arxiv 2026.
+
+16. [**ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation.**](https://arxiv.org/abs/2612.33760) _Justin Hoffman, Xing Fang._ Arxiv 2026.
+
+17. [**HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing.**](https://arxiv.org/abs/2612.34002) _Ruoxiao Sun, Xiaobao Wang, Zhiliang Xia, Bingdao Feng, Dongxiao He, Longbiao Wang._ AAAI 2027.
+
+18. [**A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark.**](https://arxiv.org/abs/2612.34231) _Sojung Lucia Kim, Hyungil Lee, Joonmo Ahn._ Arxiv 2026.
+
+19. [**HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval.**](https://arxiv.org/abs/2612.36907) _Shuning Tang, Wei Peng, Xu Liu, Tingsong Jiang, Yang Yang, Benrong Zhang, Peng Wu, Wen Yao._ Arxiv 2026.
+
 #### 9.4 RAG Pipelines: Chunk Caches & KV Reuse
 
 1. [**Attendre: Wait To Attend By Retrieval With Evicted Queries in Memory-Based Transformers for Long Context Processing.**](https://arxiv.org/abs/2401.04881) _Zi Yang, Nan Hua._ Arxiv 2024.
@@ -133,6 +147,8 @@
 8. [**CoinRAG: Contextualized Information Nugget KV Cache Reuse for Long-Context RAG.**](https://arxiv.org/abs/2608.07458) _Gyuwan Kim, Cheoneum Park, Tao Yang._ Arxiv 2026.
 
 9. [**SAFE-KV: Causal Suffix Repair for Behavior-Preserving Non-Prefix KV Cache Reuse in RAG.**](https://arxiv.org/abs/2610.15186) _Xingjian Zhang._ AACL-IJCNLP 2026 Findings. [![GitHub Repo stars](https://img.shields.io/github/stars/XingjianZhang-dev/safe-kv)](https://github.com/XingjianZhang-dev/safe-kv)
+
+10. [**Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation.**](https://arxiv.org/abs/2612.30830) _Songwei Dong, Zihan Chen, Peng Wang, Cong Shen._ TMLR 2026.
 
 #### 9.5 Retriever, Indexing & RAG Optimization
 
@@ -203,6 +219,16 @@
 
 34. [**J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking.**](https://arxiv.org/abs/2612.29110) _Minghan Li, Eric Gaussier._ ECIR 2027.
 
+35. [**ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation.**](https://arxiv.org/abs/2612.32148) _Fabian Karl, Florian Matthes._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/FKarl/anchor)](https://github.com/FKarl/anchor)
+
+36. [**Do RAG pipelines benefit from query-biased snippets?**](https://arxiv.org/abs/2612.33889) _Jonathan J. Ross, Bevan Koopman, Guido Zuccon._ ECIR 2027.
+
+37. [**Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution.**](https://arxiv.org/abs/2612.34997) _Yixuan Tang, Yi Yang._ Arxiv 2026.
+
+38. [**Online Retriever Selection from Large Pools under Partial Feedback.**](https://arxiv.org/abs/2612.35104) _Makbule Gulcin Ozsoy._ Arxiv 2026.
+
+39. [**MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters.**](https://arxiv.org/abs/2612.37124) _Dongxu Yang, Yuyu Luo, Youmin Chen, Ying Zhao, Xiaojian Liao._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/deeplethe/mag)](https://github.com/deeplethe/mag) [![Static Badge](https://img.shields.io/badge/Model-blue)](https://huggingface.co/DeepLethe/MAG-4B)
+
 #### 9.6 RAG Surveys & Evaluation
 
 1. [**A Survey on RAG Meets LLMs: Towards Retrieval-Augmented Large Language Models.**](https://arxiv.org/abs/2405.06211) _Yujuan Ding, Wenqi Fan, Liangbo Ning, Shijie Wang, Hengyun Li, Dawei Yin, Tat-Seng Chua, Qing Li._ Arxiv 2024.
@@ -222,3 +248,15 @@
 8. [**The Bottleneck Is Retrieval, Not Reading: Diagnosing Evidence-Based Generation with RAG for Long Context Question Answering.**](https://arxiv.org/abs/2610.26951) _Debopriyo Banerjee, Owais Aijaz, Ahmer Tabassum, Zhuohan Xie, Preslav Nakov, Veselin Stoyanov._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/debobanerjee/LC-EBG)](https://github.com/debobanerjee/LC-EBG)
 
 9. [**Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect.**](https://arxiv.org/abs/2611.30181) _Chenming Tang, Haolin Li, Yiran Li, Zixian Yang, Lizhu Zhai, Rui Sun, Qizhou Huang, Yunfang Wu._ Arxiv 2026.
+
+10. [**Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs.**](https://arxiv.org/abs/2612.34434) _Steffen Castle, Maximilian Dustin Nasert, Christopher Ebert, Leonhard Hennig, Sebastian Möller, Nils Feldhus._ ICLR 2027.
+
+11. [**When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation.**](https://arxiv.org/abs/2612.34833) _Emanuela Gallinelli, Federico Emre Gualano, Fabio Massimo Zanzotto._ Arxiv 2026.
+
+12. [**RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling.**](https://arxiv.org/abs/2612.35420) _Callin M. Switzer, Juan Pablo De la Cruz Weinstein._ Arxiv 2026.
+
+13. [**Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks.**](https://arxiv.org/abs/2612.35738) _Anjishnu Kumar, Rahul Atul Bhope, Piyush Behre, Omar Zia Khan, Ankur Gupta._ ECIR 2027.
+
+14. [**The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation.**](https://arxiv.org/abs/2612.35915) _Suchitra Roy, Suprio Ray._ Arxiv 2026.
+
+15. [**Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds.**](https://arxiv.org/abs/2612.36181) _Zongye Lyu._ Arxiv 2026.

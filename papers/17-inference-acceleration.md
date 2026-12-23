@@ -103,6 +103,30 @@
 
 46. [**LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models.**](https://arxiv.org/abs/2612.26350) _Wenshuai Yao, Yuannuo Feng, Yizhe Chen, Wenyong Zhou._ Arxiv 2026.
 
+47. [**SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding.**](https://arxiv.org/abs/2612.30324) _Won Young Jhoo, Youngjae Cho, Jongsuk Kim._ ICLR 2027.
+
+48. [**Spec-MK: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel.**](https://arxiv.org/abs/2612.30452) _Wenxin Dong, Hui Xu, Mingqing Hu, Xuewu Jiao, Lin Liu._ Arxiv 2026.
+
+49. [**Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving.**](https://arxiv.org/abs/2612.31105) _Jaeyeong Park, Changjo Lee, Myeonggyun Han._ Arxiv 2026.
+
+50. [**Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding.**](https://arxiv.org/abs/2612.31111) _Chenyu Wang, Yi Liu, Baoqing Li, Min Tu._ Arxiv 2026.
+
+51. [**QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding.**](https://arxiv.org/abs/2612.31275) _Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo, De-Chuan Zhan, Han-Jia Ye._ Arxiv 2026.
+
+52. [**Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding.**](https://arxiv.org/abs/2612.32635) _Farhoud Jafari Kaleibar, Amr M. Zaki, Honggeun Ji, Marin Litoiu._ Arxiv 2026.
+
+53. [**Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models.**](https://arxiv.org/abs/2612.33353) _Runguo Li, Zixiang Ni._ Arxiv 2026.
+
+54. [**Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B.**](https://arxiv.org/abs/2612.33910) _Li Wan, Wentao Lu, Jesse Clark._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ai-celeris/vllm-uno)](https://github.com/ai-celeris/vllm-uno)
+
+55. [**Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU.**](https://arxiv.org/abs/2612.34918) _Stef Cuyckens, Robin Geens, Chao Fang, Marian Verhelst._ Arxiv 2026.
+
+56. [**Speculative Decoding Already Knows Where Your Model Is Unsure.**](https://arxiv.org/abs/2612.35041) _Sri Surya Sameer Vaddhiparthy, Harshitha Chollangi, SVSLN Surya Suhas Vaddhiparthy._ Arxiv 2026.
+
+57. [**Just-in-Time Speculative Decoding.**](https://arxiv.org/abs/2612.35758) _Ayoub Hammal, Pierre Zweigenbaum, Caio Corro._ Arxiv 2026.
+
+58. [**FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding.**](https://arxiv.org/abs/2612.37709) _Marianne Arriola, Yonggan Fu, Nicolai Oswald, Jindong Jiang, Nima Fathi, Shih-Yang Liu, Qi Cheng, Ali Taghibakhshi, Rui Pan, Xin Li, Volodymyr Kuleshov, Pavlo Molchanov._ Arxiv 2026.
+
 #### 17.2 Quantization-Aware Long-Context Inference
 
 1. [**Rotate, Clip, and Partition: Towards W2A4KV4 Quantization by Integrating Rotation and Learnable Non-uniform Quantizer.**](https://arxiv.org/abs/2502.15779) _Euntae Choi, Sumin Song, Woosang Lim, Sungjoo Yoo._ Arxiv 2025.
@@ -242,6 +266,14 @@
 
 39. [**Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement.**](https://arxiv.org/abs/2612.17562) _Jiayang Shi, Zhichao Sun, Tao Ji, Tao Gui, Qi Zhang, Xuanjing Huang._ Arxiv 2026.
 
+40. [**Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory.**](https://arxiv.org/abs/2612.31869) _Gunjan Jha, Anshul Jha, Jeeho Ryoo, Eugene John._ Arxiv 2026.
+
+41. [**SSP: Self-Speculative Prefill.**](https://arxiv.org/abs/2612.33266) _Jing Zhang, Zuqi Zhang, Yifeng Yuan, Wei-Han Yu, Ka-Fai Un, Jiawei Xu._ Arxiv 2026.
+
+42. [**REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches.**](https://arxiv.org/abs/2612.34146) _Qian Xu, Feng Zhang, Wenhao Li, Yuhao Shen, Jinyang Wu, Yifei Xia, Haofeng Xu, Kun Chen, Jun Zhang, Mengsi Lyu, Zhou You, Ruidi Zhu, Lingxiao Wang, Tiezhu Gao, Yonghua Lin, Zhuo Chen, Xiaoyong Du._ ICLR 2027.
+
+43. [**Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors.**](https://arxiv.org/abs/2612.34744) _Simon Haepers, Robin Geens, Chao Fang, Marian Verhelst._ Arxiv 2026.
+
 #### 17.4 System & Serving Optimization
 
 1. [**EPIC: Efficient Position-Independent Context Caching for Serving Large Language Models.**](https://arxiv.org/abs/2410.15332) _Junhao Hu, Wenrui Huang, Haoyi Wang, Weidong Wang, Tiancheng Hu, Qin Zhang, Hao Feng, Xusheng Chen, Yizhou Shan, Tao Xie._ Arxiv 2024.
@@ -341,3 +373,43 @@
 48. [**Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents.**](https://arxiv.org/abs/2612.28038) _Haoxuan Jia, Yingguang Yang, Yang Liu, Shang Luo, Chenhao Wu, Yangming Li, Yancheng Chen, Kefu Xu, Congjing Ran, Hao Peng, Philip S. Yu, Bin Chong._ Arxiv 2026.
 
 49. [**Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving.**](https://arxiv.org/abs/2612.29390) _Akshat Valse, Mahdi Samani, Ali Jannesari._ Arxiv 2026.
+
+50. [**Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate.**](https://arxiv.org/abs/2612.31723) _Luv Verma._ Arxiv 2026.
+
+51. [**ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving.**](https://arxiv.org/abs/2612.31797) _Eunyeong Cho, Jinha Chung, Jehyeon Bang, Minsoo Rhu._ Arxiv 2026.
+
+52. [**Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration.**](https://arxiv.org/abs/2612.31839) _Yu Zhao, Shihao Zhou, Boyu Liu, Zaige Fei, Han Tian, Di Chai, Dian Shen, Junxue Zhang._ Arxiv 2026.
+
+53. [**Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs.**](https://arxiv.org/abs/2612.32117) _Hailong Zou, Taohong Han, Maoliang Li, Yuze Lei, Jiayu Chen, Zihao Zheng, Jiawei Yang, Xiang Chen._ Arxiv 2026.
+
+54. [**MoE-Suika: Reusing Quantized Draft Weights for Lossless MoE Expert Offloading.**](https://arxiv.org/abs/2612.32217) _Peirui Liu, Jiacheng Liu, Han Yang, Haozhe Wei, Wenfeng Wang, Xiaofeng Hou._ Arxiv 2026.
+
+55. [**Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference.**](https://arxiv.org/abs/2612.32537) _Michael Gschwind, Julien Demouth, Carlo del Mundo, Trenton Starkey, Mike Houston._ Arxiv 2026.
+
+56. [**SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity.**](https://arxiv.org/abs/2612.32668) _Yufan Du, Yuhang Du, Chengxuan Wang, Zishen Wan, Shan Yu, Xuanfei Ren, Zifan He, Zijian Ding, Blaise Tine, Jason Cong._ Arxiv 2026.
+
+57. [**RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs.**](https://arxiv.org/abs/2612.32713) _Yiming Xiang, Haiyang Shi, Jiaxin Shan, Emmett Witchel, Liguang Xie._ Arxiv 2026.
+
+58. [**CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving.**](https://arxiv.org/abs/2612.33453) _Desen Sun, Sihang Liu._ Arxiv 2026.
+
+59. [**Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs.**](https://arxiv.org/abs/2612.33869) _Haoyu Gong, Zhaokang Ke, David Du._ Arxiv 2026.
+
+60. [**How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence.**](https://arxiv.org/abs/2612.33896) _Jioh Jung._ Arxiv 2026.
+
+61. [**Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding.**](https://arxiv.org/abs/2612.34111) _Zengzipeng Tang, Yuxuan Sun, Jialin Dong, Sheng Zhou, Zhisheng Niu._ Arxiv 2026.
+
+62. [**Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference.**](https://arxiv.org/abs/2612.35034) _Siddhant Ray, Ganesh Ananthanarayanan, Xenofon Foukas, Sanjeev Mehrotra, Bozidar Radunovic, Nick Feamster, Junchen Jiang._ Arxiv 2026.
+
+63. [**Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable.**](https://arxiv.org/abs/2612.35423) _Jerry Bao._ Arxiv 2026.
+
+64. [**CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents.**](https://arxiv.org/abs/2612.35695) _Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh._ Arxiv 2026.
+
+65. [**H-OPT: Drafting Beyond Verification for Expert Caching in MoE Inference.**](https://arxiv.org/abs/2612.35846) _Omar, Yunzhao, Z. Jonny, Y. Charlie._ Arxiv 2026.
+
+66. [**Duet: Harmonizing Compute and Memory Demands for LLM Decoding.**](https://arxiv.org/abs/2612.35933) _Cong Guo, Xuanzeng Song, Bowen Duan, Haoxuan Shan, Chiyue Wei, Yuzhe Fu, Adnan Aziz, Hai Li, Yiran Chen._ HPCA 2027.
+
+67. [**When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs.**](https://arxiv.org/abs/2612.35957) _Anshu Raina, Rajesh Poornachandran, Yanyuan Qin, Kailash Gogineni, Ravi Gupta, Shiksha Patel, Peyman Razaghi, Lorri Rao, Yao Fu, Meena Arunachalam, Zhenyu Gu, Emad Barsoum._ Arxiv 2026.
+
+68. [**LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference.**](https://arxiv.org/abs/2612.36251) _Gang Liu, Guizhe Zhang, Junyan Hu, Jianguo Chen, Lixin Duan._ ICCD 2026.
+
+69. [**SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving.**](https://arxiv.org/abs/2612.36498) _Hyejung Hwang, Jaeyoung Sim, Yuhsing Li, Ganghyun Kim, Chaerim Lim, Rathijit Sen, Jinkyu Jeong, Sangming Jung, Dongwook Kim, Takki Yu, Kwanghyun Park._ INFOCOM 2027.

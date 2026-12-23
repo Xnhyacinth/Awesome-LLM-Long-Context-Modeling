@@ -130,6 +130,8 @@
 
 57. [**DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression.**](https://arxiv.org/abs/2612.28907) _Yixiang Tang, Qi Hao, Pengyang Wang._ Arxiv 2026.
 
+58. [**Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models.**](https://arxiv.org/abs/2612.31834) _Rugved Katole, Koyun Chen, Thomas Shore._ Arxiv 2026.
+
 ##### 11.1.2 Soft Prompt / Gist / Latent Compression
 
 1. [**Adapting Language Models to Compress Contexts.**](https://arxiv.org/abs/2305.14788) _Alexis Chevalier, Alexander Wettig, Anirudh Ajith, Danqi Chen._ Arxiv 2023. [![GitHub Repo stars](https://img.shields.io/github/stars/princeton-nlp/AutoCompressors)](https://github.com/princeton-nlp/AutoCompressors)
@@ -201,6 +203,10 @@
 34. [**In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents.**](https://arxiv.org/abs/2610.41291) _Xuning He, Kai Fan, Runyu Zhang, Binghuan Wang, Yuxiang Zhang, Xue Jiang, Yihong Dong._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/RISE-X-Lab/Agentic-Soft-Token)](https://github.com/RISE-X-Lab/Agentic-Soft-Token)
 
 35. [**Tools Need Not Speak in Text: Latent Context Compression for Agents.**](https://arxiv.org/abs/2611.06500) _Yuetong Liu, Zhehao Zhou, Yitong Zhang, Haorui Chen, Jia Li._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/THU-Agent/Coca-cola)](https://github.com/THU-Agent/Coca-cola)
+
+36. [**MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation.**](https://arxiv.org/abs/2612.32455) _Jianhan Liao, Fanhu Zeng, Yu Bao, Yikang Li._ ICLR 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/SII-ljh/MANTA)](https://github.com/SII-ljh/MANTA)
+
+37. [**LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference.**](https://arxiv.org/abs/2612.34279) _Elisabeth Fink._ Arxiv 2026. [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://huggingface.co/spaces/emfink/LinTreeGemma1B)
 
 ##### 11.1.3 Visual & Multimodal Token Compression
 
@@ -291,6 +297,30 @@
 43. [**Beyond Heuristics: Learning to Compress Visual Tokens for Video Large Language Models.**](https://arxiv.org/abs/2611.36139) _Xiao Zhang, Wang Zeng, Sheng Jin, Yunzhe Liu, Wentao Liu, Chen Qian, Shichao Kan._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/xiaozhang79/COMPACT)](https://github.com/xiaozhang79/COMPACT)
 
 44. [**Omni-modal Compression can be Surprisingly Simple.**](https://arxiv.org/abs/2611.39519) _Zhiyuan Liang, Pengcheng Wang, Jianyu Zhang, Jiashu Yang, Wangbo Zhao, Yang You._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/jerryliang24/Simple-Omni-Compression)](https://github.com/jerryliang24/Simple-Omni-Compression) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://jerryliang24.github.io/SOC/)
+
+45. [**Progressive Spatial-to-Semantic Visual Token Pruning for Efficient VLM Inference.**](https://arxiv.org/abs/2612.32007) _Huy-Hoang Vo, Quoc-Viet Nguyen, Khanh-Duy Nguyen, Min-Te Sun, Kazuya Sakai, Wei-Shinn Ku._ Arxiv 2026.
+
+46. [**PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models.**](https://arxiv.org/abs/2612.32705) _Tien Dang, Truong-Son Hy._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/HySonLab/pathmamba-vlm)](https://github.com/HySonLab/pathmamba-vlm)
+
+47. [**Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models.**](https://arxiv.org/abs/2612.32775) _Xiao Liang, Wenjie Yang, Yuyu Guo, Lei Lei, Linchao Zhu, Hang Yu._ Arxiv 2026.
+
+48. [**Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs.**](https://arxiv.org/abs/2612.33695) _Hugo Malard, Michel Olvera, Prem Seetharaman, Slim Essid, Gaël Richard, Juan Pablo Bello, Stéphane Lathuilière._ Arxiv 2026.
+
+49. [**BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs.**](https://arxiv.org/abs/2612.33950) _Mengyu Wu, Cheng Cui, Ting Sun, Suyin Liang, Yi Liu._ AAAI 2027.
+
+50. [**CARVE: Coverage-Aware Reduction of Visual Tokens with Attention Correction for Efficient VLM Inference.**](https://arxiv.org/abs/2612.34370) _Pu Chen, Jingkai Ying, Yinhuan Huang, Zhijin Qin._ AAAI 2027.
+
+51. [**The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning.**](https://arxiv.org/abs/2612.34553) _Chaehee Song, Seokil Ham, Wonjun Lee, Changick Kim._ AAAI 2027. [![GitHub Repo stars](https://img.shields.io/github/stars/chssong/relevance-trap)](https://github.com/chssong/relevance-trap) [![Static Badge](https://img.shields.io/badge/Homepage-blue)](https://chssong.github.io/relevance-trap/)
+
+52. [**Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs.**](https://arxiv.org/abs/2612.34850) _Shuai Wang, Shitong Shao, Qi Xuan, Zhaowei Zhu, Jiaheng Wei._ NeurIPS 2026.
+
+53. [**Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models.**](https://arxiv.org/abs/2612.35462) _Roy Abel, Shimon Ullman._ Arxiv 2026.
+
+54. [**What Matters in Query-Agnostic Visual Token Compression.**](https://arxiv.org/abs/2612.35508) _George Pavlidis, Vasileios Arampatzakis, Vasileios Sevetlidis._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/gpavlid/visual-token-compression-study)](https://github.com/gpavlid/visual-token-compression-study)
+
+55. [**OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning.**](https://arxiv.org/abs/2612.36580) _Naiming Liu, Zhiheng Wu, Weixiang Xu, Tong Wang, Bowen Liu, Pengpeng Shao, Ying Ma._ Arxiv 2026.
+
+56. [**Info-Store: Multimodal Information Stores for Long Context Compression.**](https://arxiv.org/abs/2612.37363) _Anastasios Tsetsilas, Soroush Seifi, Rahaf Aljundi._ Arxiv 2026.
 
 ##### 11.1.4 RAG / KV-Aware Compression
 

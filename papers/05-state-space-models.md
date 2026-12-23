@@ -141,3 +141,7 @@
 69. [**How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory.**](https://arxiv.org/abs/2612.28608) _Kirill Dubovikov, Martin Takáč, Salem Lahlou._ Arxiv 2026.
 
 70. [**Kwen: From Post-Trained Qwen to Fixed-State Recurrence.**](https://arxiv.org/abs/2612.28848) _Jiajun Huang, Chengyuan Li, Feiyu Yin, TungYu Yeung._ Arxiv 2026.
+
+71. [**ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM.**](https://arxiv.org/abs/2612.32186) _Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai._ Arxiv 2026.
+
+72. [**DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone.**](https://arxiv.org/abs/2612.36106) _Vaibhav Singh, Pierre-André Noël, Torsten Scholak, Eugene Belilovsky, Oleksiy Ostapenko._ Arxiv 2026.

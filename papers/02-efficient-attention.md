@@ -313,6 +313,16 @@
 
 151. [**On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score.**](https://arxiv.org/abs/2612.28503) _Quang Nguyen, Cong Tran._ Arxiv 2026.
 
+152. [**MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention.**](https://arxiv.org/abs/2612.30315) _Xiangzhong Ye, Qiuzhen Lin, Xiangtao Li, Ka-Chun Wong._ Arxiv 2026.
+
+153. [**CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models.**](https://arxiv.org/abs/2612.31652) _Dongfang Zhao._ Arxiv 2026.
+
+154. [**SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee.**](https://arxiv.org/abs/2612.33740) _Debopam Sanyal, Pranav Maneriker, Divya Kothandaraman, Hongjie Chen, Fan Du, Joshua Kimball, Alexey Tumanov._ Arxiv 2026.
+
+155. [**DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving.**](https://arxiv.org/abs/2612.35756) _Chao Fei, Panos Kalnis._ Arxiv 2026.
+
+156. [**GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing.**](https://arxiv.org/abs/2612.37542) _Hong Liu, Junhan Shi, Lin Niu, Yi Su, Yuan Cheng, Guanghua Yu, Jianchen Zhu._ Arxiv 2026.
+
 #### 2.2 Linear Attention
 
 1. [**Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.**](https://arxiv.org/abs/2006.16236) _Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, François Fleuret._ ICML 2020. [![GitHub Repo stars](https://img.shields.io/github/stars/idiap/fast-transformers)](https://github.com/idiap/fast-transformers)
@@ -463,6 +473,10 @@
 
 74. [**FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding.**](https://arxiv.org/abs/2612.28739) _Sangheon Lee, Hyuk-Jae Lee._ Arxiv 2026.
 
+75. [**Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging.**](https://arxiv.org/abs/2612.30355) _Lele Yang, Muxi Diao, Zhonghao Yan, Jiankang Chen, Bin Wen, Tingting Gao, Wentao Zhang, Kongming Liang, Zhanyu Ma, Weiran Xu._ Arxiv 2026.
+
+76. [**HALO: Hybrid Attention-Linear Block Diffusion Language Models.**](https://arxiv.org/abs/2612.33231) _Zeyuan Yang, Yuyan Zhou, Yuxuan Song, Hongli Yu, Wei-Ying Ma, Hao Zhou._ Arxiv 2026.
+
 #### 2.3 Memory / IO-Aware Kernels
 
 Memory- and IO-aware exact attention kernels (FlashAttention family, PagedAttention, RingAttention, blockwise / tree attention) and architectural kernel-level decoding optimizations are collected here.
@@ -496,6 +510,10 @@ Memory- and IO-aware exact attention kernels (FlashAttention family, PagedAttent
 14. [**cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs.**](https://arxiv.org/abs/2611.36424) _Joshua Park, Jingze Cui, Sherry Jiang, Mengyu Guo, Anerudhan Gopal, Vedaanta Agarwalla, Timmy Liu, Yu-Jung Chen, Yang Xu._ Arxiv 2026.
 
 15. [**Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell.**](https://arxiv.org/abs/2612.14177) _Aman Urumbekov._ Arxiv 2026.
+
+16. [**FlashAttention Backward Pass on a NoC-Connected Core Grid.**](https://arxiv.org/abs/2612.30497) _Bazyli Klockiewicz._ Arxiv 2026.
+
+17. [**SFFS: Sparse FlashAttention with FP8 Softmax.**](https://arxiv.org/abs/2612.36450) _Hui Dong, Haowei Wen, Yanzhao Li, Zhiyuan Zhang, Mingen Zheng, Hui Wang._ Arxiv 2026.
 
 #### 2.4 Latent / Alternative Attention
 
