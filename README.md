@@ -111,6 +111,9 @@ If you find our repository and survey useful for your research, please consider 
 
 ### Week Papers
 
+- **[2026.12.21]**
+  - Paper: [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527) [![GitHub Repo stars](https://img.shields.io/github/stars/iPPLab/StrideKV)](https://github.com/iPPLab/StrideKV)
+
 - **[2026.12.17]**
   - Paper: [Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression](https://arxiv.org/abs/2612.27765) [![GitHub Repo stars](https://img.shields.io/github/stars/openkedge/pdds)](https://github.com/openkedge/pdds/tree/aod-kv-compression-v1.3/aod-kv-compression)
   - Paper: [BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet](https://arxiv.org/abs/2612.27978)

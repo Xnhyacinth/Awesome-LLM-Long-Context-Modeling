@@ -624,6 +624,8 @@
 
 37. [**Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading.**](https://arxiv.org/abs/2612.22688) _Yikang Yue, Yuqi Xue, Chen Wang, Alaa Youssef, Jian Huang._ Arxiv 2026.
 
+38. [**StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache.**](https://arxiv.org/abs/2612.35527) _Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/iPPLab/StrideKV)](https://github.com/iPPLab/StrideKV)
+
 #### 3.4 Architectural KV Reduction & Cache Sharing
 
 1. [**Reducing Transformer Key-Value Cache Size with Cross-Layer Attention.**](https://arxiv.org/abs/2405.12981) _William Brandon, Mayank Mishra, Aniruddha Nrusimha, Rameswar Panda, Jonathan Ragan Kelly._ Arxiv 2024.
