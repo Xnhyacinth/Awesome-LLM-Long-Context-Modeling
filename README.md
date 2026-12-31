@@ -111,6 +111,9 @@ If you find our repository and survey useful for your research, please consider 
 
 ### Week Papers
 
+- **[2026.12.29]**
+  - Paper: [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794) [![GitHub Repo stars](https://img.shields.io/github/stars/ZhixuDu/ROLM)](https://github.com/ZhixuDu/ROLM)
+
 - **[2026.12.22]**
   - Paper: [BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression](https://arxiv.org/abs/2612.36074)
   - Paper: [DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone](https://arxiv.org/abs/2612.36106)

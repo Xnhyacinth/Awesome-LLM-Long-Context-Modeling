@@ -188,6 +188,8 @@
 
 30. [**BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression.**](https://arxiv.org/abs/2612.36074) _Jinhua Cui, Sitong Wang, Shiqiang Nie, Song Liu, Debin Liu, Laurence T. Yang._ Arxiv 2026.
 
+31. [**Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models.**](https://arxiv.org/abs/2612.46794) _Zhixu Du, Yuhan Cheng, Hancheng Ye, Dongting Li, Mingyuan Ma, Hai (Helen) Li, Yiran Chen._ Arxiv 2026. [![GitHub Repo stars](https://img.shields.io/github/stars/ZhixuDu/ROLM)](https://github.com/ZhixuDu/ROLM)
+
 ##### 3.1.4 Layer-Budget / Merge / Hybrid Eviction
 
 1. [**GRKV: Global Regression for Training-Free KV Cache Compression in Long-Context LLMs.**](https://arxiv.org/abs/2605.31105) _Junjie Peng, You Wu, Haoyi Wu, Jialong Han, Xiaohua Xie, Kewei Tu, Jianhuang Lai._ Arxiv 2026.
